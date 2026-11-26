@@ -1,0 +1,51 @@
+# Legal APIs
+
+Python examples for DataGuru's legal APIs. Each one links to a runnable script in the [GitHub repository](https://github.com/dataguru-cc/dataguru-python/tree/main/examples) and to the API's page on dataguru.cc.
+
+## California Attorneys API
+
+Search licensed attorneys of the State Bar of California by bar number, name, location, practice area or law school. Returns license status, admission date, contact details, practice areas, languages, certified specialties and disciplinary history.
+
+- API page: [https://dataguru.cc/apis/california-attorneys/](https://dataguru.cc/apis/california-attorneys/)
+- Endpoint: `GET https://api.dataguru.cc/api/v1/california/attorneys`
+- Price: $0.001 per record returned ($1.00 per 1,000)
+- Example: [examples/legal/california-attorneys](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/legal/california-attorneys)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "california-attorneys",
+            last_name="Smith",
+            city="San Francisco",
+            page_size=5,
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `bar_number` | string | no | State Bar number, e.g. 115321. |
+| `city` | string | no | City of the registered address, e.g. Los Angeles. |
+| `first_name` | string | no | First name or its beginning. |
+| `last_name` | string | no | Last name or its beginning, e.g. Smi. |
+| `law_school` | string | no | Part of the law school name, e.g. Stanford. |
+| `page` | integer | no | Page number (default 1). |
+| `page_size` | integer | no | Results per page, 1-100 (default 20). |
+| `practice_area` | string | no | Exact practice area as listed by the State Bar, e.g. Immigration. |
+| `q` | string | no | Free-text search across name, firm, city, practice areas, law school and bar number. |
+| `state` | string | no | Two-letter state of the registered address, e.g. CA. |
+| `zip` | string | no | ZIP code or its beginning, e.g. 900. |

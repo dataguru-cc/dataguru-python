@@ -1,0 +1,32 @@
+site_name: DataGuru Python SDK
+site_url: https://dataguru-python.readthedocs.io/
+site_description: Official Python client and runnable examples for DataGuru's web data APIs.
+repo_url: https://github.com/dataguru-cc/dataguru-python
+repo_name: dataguru-cc/dataguru-python
+edit_uri: ""
+theme:
+  name: material
+  features:
+    - content.code.copy
+    - navigation.sections
+markdown_extensions:
+  - tables
+  - admonition
+  - pymdownx.highlight
+  - pymdownx.superfences
+extra:
+  homepage: https://dataguru.cc
+nav:
+  - Home: index.md
+  - API examples:
+      - Apps & Software: apis/apps-software.md
+      - Document Processing: apis/document-processing.md
+      - E-Commerce: apis/e-commerce.md
+      - Finance: apis/finance.md
+      - Jobs & B2B: apis/jobs-b2b.md
+      - Legal: apis/legal.md
+      - Real Estate: apis/real-estate.md
+      - Research & Public Records: apis/research-public-records.md
+      - Search Engine: apis/search-engine.md
+      - Social Media: apis/social-media.md
+      - Travel: apis/travel.md

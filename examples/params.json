@@ -1,0 +1,1041 @@
+{
+ "1688-product-details": {
+  "brand": "1688",
+  "params": {
+   "product_url": "https://detail.1688.com/offer/940552377308.html"
+  }
+ },
+ "1688-product-search": {
+  "brand": "1688",
+  "params": {
+   "query": "手机壳"
+  }
+ },
+ "airbnb-details": {
+  "brand": "Airbnb",
+  "chain": {
+   "api": "airbnb-search",
+   "params": {
+    "query": "Orlando"
+   },
+   "match": "https://www\\.airbnb\\.com/rooms/\\d+",
+   "param": "target"
+  }
+ },
+ "airbnb-hotels": {
+  "brand": "Airbnb",
+  "params": {
+   "destination": "Paris, France"
+  }
+ },
+ "airbnb-reviews": {
+  "brand": "Airbnb",
+  "chain": {
+   "api": "airbnb-search",
+   "params": {
+    "query": "Orlando"
+   },
+   "match": "https://www\\.airbnb\\.com/rooms/\\d+",
+   "param": "target"
+  }
+ },
+ "airbnb-search": {
+  "brand": "Airbnb",
+  "params": {
+   "query": "Orlando"
+  }
+ },
+ "alibaba-product-details": {
+  "brand": "Alibaba",
+  "params": {
+   "product_url": "https://www.alibaba.com/product-detail/Us-Warehouse-Direct-Sales-Noise-Cancelling_1602004873313.html"
+  }
+ },
+ "alibaba-product-search": {
+  "brand": "Alibaba",
+  "params": {
+   "query": "wireless headphones"
+  }
+ },
+ "aliexpress-product-search": {
+  "brand": "AliExpress",
+  "params": {
+   "query": "bluetooth headphones"
+  }
+ },
+ "amazon-bestsellers": {
+  "brand": "Amazon",
+  "params": {
+   "category": "electronics"
+  }
+ },
+ "amazon-keyword-search": {
+  "brand": "Amazon",
+  "params": {
+   "query": "wireless mouse"
+  }
+ },
+ "amazon-products-search": {
+  "brand": "Amazon",
+  "params": {
+   "product_url": "https://www.amazon.com/Logitech-Wireless-Mouse-M185-Swift/dp/B004YAVF8I/ref=sr_1_1?dib=eyJ2IjoiMSJ9.0P4JRjoVwDFJUHZ3_u9cSo_V4-jIdvCoPNXHypowr5O9-zUqgykAycFSZ1yfRT88jlFn4I084fPzsvDCu0IIMVLziVY368NBA1lGyKAG7hK4bl34clMOuh4MSmZh1OF8Ip0pwslRtJrG7vwSpfCydTgUSDAKCUl_lgsrS1EhXRI_FeyTegbQVdeGq-hnR60SSn3TKwn1mEz5ibY2uAXFrJPTxlq-9O_KJYeij8xc7Rk.JoAR_4SslfT9bcafqePe5JVvppGjTf-wNvteZBPWUDQ&dib_tag=se&keywords=wireless+mouse&qid=1795005554&sr=8-1"
+  }
+ },
+ "arxiv-paper-details": {
+  "brand": "arXiv",
+  "params": {
+   "paper_url": "https://arxiv.org/abs/1706.03762"
+  }
+ },
+ "arxiv-paper-search": {
+  "brand": "arXiv",
+  "params": {
+   "query": "attention transformer"
+  }
+ },
+ "asos-product-details": {
+  "brand": "ASOS",
+  "params": {
+   "product_url": "https://www.asos.com/us/collusion/collusion-wide-leg-chambray-denim-jeans-in-rinse-wash/prd/210425806"
+  }
+ },
+ "asos-product-search": {
+  "brand": "ASOS",
+  "params": {
+   "query": "wide leg jeans"
+  }
+ },
+ "bestbuy-product-details": {
+  "brand": "Best Buy",
+  "params": {
+   "product_url": "https://www.bestbuy.com/product/apple-airpods-4-white/JJGCQ83JQ5"
+  }
+ },
+ "booking-hotel-details": {
+  "brand": "Booking.com",
+  "params": {
+   "hotel_url": "https://www.booking.com/hotel/sg/marina-bay-sands.html"
+  }
+ },
+ "booking-hotel-search": {
+  "brand": "Booking.com",
+  "params": {
+   "query": "Singapore"
+  }
+ },
+ "brave-web-search": {
+  "brand": "Brave Search",
+  "params": {
+   "query": "what is dns"
+  }
+ },
+ "california-attorneys": {
+  "brand": "CA State Bar",
+  "params": {
+   "last_name": "Smith",
+   "city": "San Francisco",
+   "page_size": 5
+  }
+ },
+ "capterra-software-details": {
+  "brand": "Capterra",
+  "params": {
+   "product_url": "https://www.capterra.com/p/61368/Salesforce/"
+  }
+ },
+ "capterra-software-search": {
+  "brand": "Capterra",
+  "params": {
+   "query": "https://www.capterra.com/project-management-software/"
+  }
+ },
+ "coingecko-coin-details": {
+  "brand": "CoinGecko",
+  "params": {
+   "coin_url": "https://www.coingecko.com/en/coins/bitcoin"
+  }
+ },
+ "coingecko-coin-listings": {
+  "brand": "CoinGecko",
+  "params": {}
+ },
+ "coinmarketcap-coin-details": {
+  "brand": "CoinMarketCap",
+  "params": {
+   "coin_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  }
+ },
+ "coinmarketcap-coin-listings": {
+  "brand": "CoinMarketCap",
+  "params": {}
+ },
+ "companieshouse-company-details": {
+  "brand": "Companies House",
+  "params": {
+   "company_url": "https://find-and-update.company-information.service.gov.uk/company/00002065"
+  }
+ },
+ "companieshouse-company-search": {
+  "brand": "Companies House",
+  "params": {
+   "query": "bp"
+  }
+ },
+ "costco-product-details": {
+  "brand": "Costco",
+  "params": {
+   "product_url": "https://www.costco.com/p/-/costco-shop-card/10024438"
+  }
+ },
+ "courtlistener-opinion-search": {
+  "brand": "CourtListener",
+  "params": {
+   "query": "antitrust"
+  }
+ },
+ "crunchbase-organization-details": {
+  "brand": "Crunchbase",
+  "params": {
+   "organization_url": "https://www.crunchbase.com/organization/stripe"
+  }
+ },
+ "crunchbase-organization-search": {
+  "brand": "Crunchbase",
+  "params": {
+   "query": "stripe"
+  }
+ },
+ "discord-search": {
+  "brand": "Discord",
+  "params": {
+   "query": "gaming"
+  }
+ },
+ "discord-server": {
+  "brand": "Discord",
+  "params": {
+   "target": "midjourney"
+  }
+ },
+ "doordash-restaurant-details": {
+  "brand": "DoorDash",
+  "params": {
+   "restaurant_url": "https://www.doordash.com/store/starbelly-san-francisco-2324/"
+  }
+ },
+ "doordash-restaurant-search": {
+  "brand": "DoorDash",
+  "params": {
+   "city": "San Francisco, CA"
+  }
+ },
+ "ebay-product-details": {
+  "brand": "eBay",
+  "chain": {
+   "api": "ebay-search",
+   "params": {
+    "query": "macbook pro"
+   },
+   "match": "https://www\\.ebay\\.com/itm/\\d+",
+   "param": "product_url"
+  }
+ },
+ "ebay-search": {
+  "brand": "eBay",
+  "params": {
+   "query": "macbook pro"
+  }
+ },
+ "etsy-product-details": {
+  "brand": "Etsy",
+  "params": {
+   "product_url": "https://www.etsy.com/listing/1301860928/personalized-leather-duffle-bag-handmade"
+  }
+ },
+ "etsy-product-search": {
+  "brand": "Etsy",
+  "params": {
+   "query": "leather duffle bag"
+  }
+ },
+ "expedia-hotel-details": {
+  "brand": "Expedia",
+  "params": {
+   "hotel_url": "https://www.expedia.com/Paris-Hotels-Novotel-Paris-Centre-Bercy.h9732.Hotel-Information"
+  }
+ },
+ "expedia-hotel-search": {
+  "brand": "Expedia",
+  "params": {
+   "query": "Singapore"
+  }
+ },
+ "fiverr-gig-details": {
+  "brand": "Fiverr",
+  "params": {
+   "gig_url": "https://www.fiverr.com/thedesignaffair/design-minimalist-logo-design"
+  }
+ },
+ "fiverr-gig-search": {
+  "brand": "Fiverr",
+  "params": {
+   "query": "logo design"
+  }
+ },
+ "flipkart-product-details": {
+  "brand": "Flipkart",
+  "params": {
+   "product_url": "https://www.flipkart.com/apple-iphone-17-black-256-gb/p/itmc61b40459dd98?pid=MOBHQV9YCUG4ZQZK"
+  }
+ },
+ "flipkart-product-search": {
+  "brand": "Flipkart",
+  "params": {
+   "query": "iphone"
+  }
+ },
+ "glassdoor-company-interviews": {
+  "brand": "Glassdoor",
+  "params": {
+   "company_url": "https://www.glassdoor.com/Interview/Google-Interview-Questions-E9079.htm"
+  }
+ },
+ "glassdoor-company-reviews": {
+  "brand": "Glassdoor",
+  "params": {
+   "company_url": "https://www.glassdoor.com/Reviews/Google-Reviews-E9079.htm"
+  }
+ },
+ "glassdoor-company-salaries": {
+  "brand": "Glassdoor",
+  "params": {
+   "company_url": "https://www.glassdoor.com/Salary/Google-Salaries-E9079.htm"
+  }
+ },
+ "google-flights-details": {
+  "brand": "Google Flights",
+  "params": {
+   "flight_or_airline": "Emirates",
+   "origin": "Islamabad",
+   "destination": "Dubai"
+  }
+ },
+ "google-flights-search": {
+  "brand": "Google Flights",
+  "params": {
+   "destination": "Dubai",
+   "origin": "Islamabad"
+  }
+ },
+ "google-images": {
+  "brand": "Google Images",
+  "params": {
+   "url": "https://www.google.com/search?q=golden+retriever&udm=2"
+  }
+ },
+ "google-news": {
+  "brand": "Google News",
+  "params": {
+   "query": "artificial intelligence"
+  }
+ },
+ "google-search": {
+  "brand": "Google Search",
+  "params": {
+   "query": "what is dns"
+  }
+ },
+ "google-shopping": {
+  "brand": "Google Shopping",
+  "params": {
+   "query": "Sony WH-1000XM5"
+  }
+ },
+ "googlepatents-patent-details": {
+  "brand": "Google Patents",
+  "params": {
+   "patent_url": "https://patents.google.com/patent/US5812678A/en"
+  }
+ },
+ "googlepatents-patent-search": {
+  "brand": "Google Patents",
+  "params": {
+   "query": "noise cancellation headphones"
+  }
+ },
+ "googlescholar-article-search": {
+  "brand": "Google Scholar",
+  "params": {
+   "query": "attention is all you need"
+  }
+ },
+ "googlescholar-author-details": {
+  "brand": "Google Scholar",
+  "params": {
+   "author_url": "https://scholar.google.com/citations?user=JicYPdAAAAAJ"
+  }
+ },
+ "grubhub-restaurant-details": {
+  "brand": "Grubhub",
+  "params": {
+   "restaurant_url": "https://www.grubhub.com/restaurant/joes-pizza-the-greenwich-village-institution-124-fulton-st-new-york/1090397"
+  }
+ },
+ "grubhub-restaurant-search": {
+  "brand": "Grubhub",
+  "params": {
+   "query": "pizza",
+   "address": "New York, NY"
+  }
+ },
+ "homedepot-product-details": {
+  "brand": "Home Depot",
+  "params": {
+   "product_url": "https://www.homedepot.com/p/DEWALT-20V-MAX-Cordless-1-2-in-Drill-Driver-2-20V-1-3Ah-Batteries-Charger-and-Bag-DCD771C2/204279858"
+  }
+ },
+ "homedepot-product-search": {
+  "brand": "Home Depot",
+  "params": {
+   "query": "dewalt drill"
+  }
+ },
+ "instagram-comments": {
+  "brand": "Instagram",
+  "params": {
+   "post_url": "https://www.instagram.com/p/Dfc1mYxFevS/"
+  }
+ },
+ "instagram-post": {
+  "brand": "Instagram",
+  "params": {
+   "post_url": "https://www.instagram.com/p/Dfc1mYxFevS/"
+  }
+ },
+ "instagram-profile": {
+  "brand": "Instagram",
+  "params": {
+   "profile_url": "https://www.instagram.com/nasa/"
+  }
+ },
+ "investing-market-search": {
+  "brand": "Investing.com",
+  "params": {
+   "query": "apple"
+  }
+ },
+ "investing-stock-details": {
+  "brand": "Investing.com",
+  "params": {
+   "stock_url": "https://www.investing.com/equities/apple-computer-inc"
+  }
+ },
+ "justia-lawyer-details": {
+  "brand": "Justia",
+  "chain": {
+   "api": "justia-lawyer-search",
+   "params": {
+    "state": "CA"
+   },
+   "match": "https://lawyers\\.justia\\.com/lawyer/[\\w%./?=&~-]+",
+   "param": "profile_url"
+  }
+ },
+ "justia-lawyer-search": {
+  "brand": "Justia",
+  "params": {
+   "state": "CA"
+  }
+ },
+ "kayak-cars": {
+  "brand": "Kayak",
+  "params": {
+   "location": "LAX"
+  }
+ },
+ "kayak-flight-details": {
+  "brand": "Kayak",
+  "params": {
+   "origin": "JFK",
+   "destination": "LAX"
+  }
+ },
+ "kayak-flights-search": {
+  "brand": "Kayak",
+  "params": {
+   "origin": "JFK",
+   "destination": "LAX"
+  }
+ },
+ "kayak-stay-details": {
+  "brand": "Kayak",
+  "chain": {
+   "api": "kayak-stays-search",
+   "params": {
+    "location": "New York"
+   },
+   "match": "https://www\\.kayak\\.com/[\\w%./?=&~-]+\\.ksp",
+   "param": "hotel_url"
+  }
+ },
+ "kayak-stays-search": {
+  "brand": "Kayak",
+  "params": {
+   "location": "New York"
+  }
+ },
+ "kick-category": {
+  "brand": "Kick",
+  "params": {
+   "category_slug": "grand-theft-auto-v"
+  }
+ },
+ "kick-profile": {
+  "brand": "Kick",
+  "params": {
+   "username": "xqc"
+  }
+ },
+ "kick-stream": {
+  "brand": "Kick",
+  "params": {}
+ },
+ "lazada-product-details": {
+  "brand": "Lazada",
+  "params": {
+   "product_url": "https://www.lazada.sg/products/pdp-i3302822313.html"
+  }
+ },
+ "lazada-product-search": {
+  "brand": "Lazada",
+  "params": {
+   "query": "xiaomi band"
+  }
+ },
+ "marketwatch-equity-etf": {
+  "brand": "MarketWatch",
+  "params": {
+   "target": "AAPL"
+  }
+ },
+ "mercadolibre-product-details": {
+  "brand": "Mercado Libre",
+  "params": {
+   "product_url": "https://www.mercadolibre.com.ar/apple-iphone-17-256-gb-lavanda-distribuidor-autorizado/p/MLA1055308835"
+  }
+ },
+ "mercadolibre-product-search": {
+  "brand": "Mercado Libre",
+  "params": {
+   "query": "iphone"
+  }
+ },
+ "monster-job-details": {
+  "brand": "Monster",
+  "chain": {
+   "api": "monster-job-search",
+   "params": {
+    "query": "product manager"
+   },
+   "match": "https://www\\.monster\\.com/job-openings/[\\w%./?=&~-]+",
+   "param": "job_url"
+  }
+ },
+ "monster-job-search": {
+  "brand": "Monster",
+  "params": {
+   "query": "product manager"
+  }
+ },
+ "opencorporates-company-details": {
+  "brand": "OpenCorporates",
+  "params": {
+   "company_url": "https://opencorporates.com/companies/gb/00002065"
+  }
+ },
+ "opentable-restaurant-details": {
+  "brand": "OpenTable",
+  "params": {
+   "restaurant_url": "https://www.opentable.com/r/the-original-ivy-west-end-london"
+  }
+ },
+ "opentable-restaurant-search": {
+  "brand": "OpenTable",
+  "params": {
+   "query": "italian new york"
+  }
+ },
+ "pacer-docket-details": {
+  "brand": "PACER",
+  "params": {
+   "docket_url": "https://www.courtlistener.com/docket/4214664/national-veterans-legal-services-program-v-united-states/"
+  }
+ },
+ "pacer-docket-search": {
+  "brand": "PACER",
+  "params": {
+   "query": "motion to dismiss",
+   "limit": 5
+  }
+ },
+ "pdf-parser": {
+  "brand": "PDF to JSON",
+  "file": true
+ },
+ "pitchbook-news-details": {
+  "brand": "PitchBook",
+  "params": {
+   "article_url": "https://pitchbook.com/news/articles/unicorn-startups-list-trends"
+  }
+ },
+ "pitchbook-news-latest": {
+  "brand": "PitchBook",
+  "params": {}
+ },
+ "pitchbook-profile-details": {
+  "brand": "PitchBook",
+  "params": {
+   "profile_url": "https://pitchbook.com/profiles/company/54782-29"
+  }
+ },
+ "pitchbook-profile-search": {
+  "brand": "PitchBook",
+  "params": {
+   "query": "stripe"
+  }
+ },
+ "pubmed-article-details": {
+  "brand": "PubMed",
+  "params": {
+   "article_url": "https://pubmed.ncbi.nlm.nih.gov/31452104/"
+  }
+ },
+ "pubmed-article-search": {
+  "brand": "PubMed",
+  "params": {
+   "query": "crispr gene therapy"
+  }
+ },
+ "reddit-comments": {
+  "brand": "Reddit",
+  "params": {
+   "url": "https://www.reddit.com/r/webdev/comments/1xz4eyx/does_anyone_else_look_back_so_fondly_on_the_days/"
+  }
+ },
+ "reddit-post": {
+  "brand": "Reddit",
+  "params": {
+   "url": "https://www.reddit.com/r/webdev/"
+  }
+ },
+ "redfin-apartments": {
+  "brand": "Redfin",
+  "params": {
+   "target": "Austin"
+  }
+ },
+ "redfin-property-details": {
+  "brand": "Redfin",
+  "chain": {
+   "api": "redfin-search",
+   "params": {
+    "query": "Austin"
+   },
+   "match": "https://www\\.redfin\\.com/[A-Z]{2}/[\\w%./?=&~-]+/home/\\d+",
+   "param": "property_url"
+  }
+ },
+ "redfin-search": {
+  "brand": "Redfin",
+  "params": {
+   "query": "Austin"
+  }
+ },
+ "resume-parser": {
+  "brand": "Resume Parser",
+  "file": true
+ },
+ "resy-restaurant-details": {
+  "brand": "Resy",
+  "params": {
+   "restaurant_url": "https://resy.com/cities/new-york-ny/venues/crazy-pizza"
+  }
+ },
+ "resy-restaurant-search": {
+  "brand": "Resy",
+  "params": {
+   "query": "pizza",
+   "city": "new-york-ny"
+  }
+ },
+ "rightmove-agents": {
+  "brand": "Rightmove",
+  "params": {
+   "location": "Manchester"
+  }
+ },
+ "rightmove-property-details": {
+  "brand": "Rightmove",
+  "chain": {
+   "api": "rightmove-search",
+   "params": {
+    "location": "Manchester"
+   },
+   "match": "https://www\\.rightmove\\.co\\.uk/properties/\\d+",
+   "param": "target"
+  }
+ },
+ "rightmove-search": {
+  "brand": "Rightmove",
+  "params": {
+   "location": "Manchester"
+  }
+ },
+ "secedgar-company-filings": {
+  "brand": "SEC EDGAR",
+  "params": {
+   "cik": "320193"
+  }
+ },
+ "secedgar-company-search": {
+  "brand": "SEC EDGAR",
+  "params": {
+   "query": "apple"
+  }
+ },
+ "seekingalpha-analysis": {
+  "brand": "Seeking Alpha",
+  "params": {
+   "target": "AAPL"
+  }
+ },
+ "seekingalpha-market-news": {
+  "brand": "Seeking Alpha",
+  "params": {}
+ },
+ "seekingalpha-stock-ideas": {
+  "brand": "Seeking Alpha",
+  "params": {}
+ },
+ "shopee-product-details": {
+  "brand": "Shopee",
+  "params": {
+   "product_url": "https://shopee.sg/🔥ready-stock🔥-Wireless-Mouse-2.4Ghz-Receiver-Optical-Adjustable-Silent-led-usb-Rechargeable-for-Laptop-notebook-鼠标-i.520130789.12815045869"
+  }
+ },
+ "skyscanner-car-service": {
+  "brand": "Skyscanner",
+  "params": {
+   "location": "JFK"
+  }
+ },
+ "skyscanner-flight-details": {
+  "brand": "Skyscanner",
+  "params": {
+   "destination": "LHR",
+   "origin": "DXB"
+  }
+ },
+ "skyscanner-flights-search": {
+  "brand": "Skyscanner",
+  "params": {
+   "destination": "JFK",
+   "origin": "DXB"
+  }
+ },
+ "target-product-details": {
+  "brand": "Target",
+  "params": {
+   "product_url": "https://www.target.com/p/apple-airpods-5-wireless-earbuds-with-active-noise-cancellation-and-wireless-charging-case/-/A-85978619"
+  }
+ },
+ "target-product-search": {
+  "brand": "Target",
+  "params": {
+   "query": "airpods"
+  }
+ },
+ "tiktok-post": {
+  "brand": "TikTok",
+  "params": {
+   "post_url": "https://www.tiktok.com/@khaby.lame/video/7681719358225239326"
+  }
+ },
+ "tiktok-profile": {
+  "brand": "TikTok",
+  "params": {
+   "profile_url": "https://www.tiktok.com/@tiktok"
+  }
+ },
+ "tiktok-search": {
+  "brand": "TikTok",
+  "params": {
+   "query": "cooking"
+  }
+ },
+ "tiktok-shop": {
+  "brand": "TikTok Shop",
+  "params": {
+   "product_url": "https://shop.tiktok.com/view/product/<product-id>"
+  },
+  "placeholder": true
+ },
+ "tradingview-custom-indicators": {
+  "brand": "TradingView",
+  "params": {}
+ },
+ "tradingview-technical-analysis": {
+  "brand": "TradingView",
+  "params": {
+   "target": "NASDAQ-AAPL"
+  }
+ },
+ "tradingview-trading-strategies": {
+  "brand": "TradingView",
+  "params": {}
+ },
+ "tripadvisor-attraction-details": {
+  "brand": "TripAdvisor",
+  "params": {
+   "attraction_url": "https://www.tripadvisor.com/Attraction_Review-g294265-d2149128-Reviews-Gardens_by_the_Bay-Singapore.html"
+  }
+ },
+ "tripadvisor-attraction-search": {
+  "brand": "TripAdvisor",
+  "params": {
+   "query": "Singapore"
+  }
+ },
+ "trulia-agents": {
+  "brand": "Trulia",
+  "params": {
+   "target": "Austin, TX"
+  }
+ },
+ "trulia-property-details": {
+  "brand": "Trulia",
+  "chain": {
+   "api": "trulia-search",
+   "params": {
+    "query": "Austin, TX"
+   },
+   "match": "https://www\\.trulia\\.com/home/[\\w%./?=&~-]+",
+   "param": "target"
+  }
+ },
+ "trulia-search": {
+  "brand": "Trulia",
+  "params": {
+   "query": "Austin, TX"
+  }
+ },
+ "trustradius-software-details": {
+  "brand": "TrustRadius",
+  "params": {
+   "product_url": "https://www.trustradius.com/products/hubspot-crm/reviews"
+  }
+ },
+ "trustradius-software-search": {
+  "brand": "TrustRadius",
+  "params": {
+   "query": "crm"
+  }
+ },
+ "twitch-category": {
+  "brand": "Twitch",
+  "params": {
+   "category_slug": "counter-strike"
+  }
+ },
+ "twitch-profile": {
+  "brand": "Twitch",
+  "params": {
+   "username": "ninja"
+  }
+ },
+ "twitch-stream": {
+  "brand": "Twitch",
+  "params": {}
+ },
+ "ubereats-restaurant-details": {
+  "brand": "Uber Eats",
+  "params": {
+   "restaurant_url": "https://www.ubereats.com/store/hinodeya-ramen-union-square/UnHxySs5TfWIbyv1PN0jxw"
+  }
+ },
+ "ubereats-restaurant-search": {
+  "brand": "Uber Eats",
+  "params": {
+   "address": "1 Market St, San Francisco, CA",
+   "query": "pizza"
+  }
+ },
+ "upwork-freelancer-details": {
+  "brand": "Upwork",
+  "chain": {
+   "api": "upwork-freelancer-search",
+   "params": {
+    "query": "react developer"
+   },
+   "match": "https://www\\.upwork\\.com/freelancers/[\\w%./?=&~-]+",
+   "param": "profile_url"
+  }
+ },
+ "upwork-freelancer-search": {
+  "brand": "Upwork",
+  "params": {
+   "query": "react developer"
+  }
+ },
+ "vrbo-details": {
+  "brand": "Vrbo",
+  "chain": {
+   "api": "vrbo-search",
+   "params": {
+    "destination": "Miami"
+   },
+   "match": "https://www\\.vrbo\\.com/\\d+",
+   "param": "target"
+  }
+ },
+ "vrbo-pricing-availability": {
+  "brand": "Vrbo",
+  "chain": {
+   "api": "vrbo-search",
+   "params": {
+    "destination": "Miami"
+   },
+   "match": "https://www\\.vrbo\\.com/\\d+",
+   "param": "target"
+  }
+ },
+ "vrbo-search": {
+  "brand": "Vrbo",
+  "params": {
+   "destination": "Miami"
+  }
+ },
+ "walmart-products-details": {
+  "brand": "Walmart",
+  "params": {
+   "product_url": "https://www.walmart.com/ip/New-Gourmia-1700W-6-Slice-Digital-Toaster-Oven-Air-Fryer-With-19-One-Touch-Presets-Stainless-Steel/1438286796?classType=VARIANT&athbdg=L1102"
+  }
+ },
+ "walmart-search": {
+  "brand": "Walmart",
+  "params": {
+   "query": "https://www.walmart.com/search?q=air+fryer"
+  }
+ },
+ "wayfair-product-details": {
+  "brand": "Wayfair",
+  "params": {
+   "product_url": "https://www.wayfair.com/furniture/pdp/ebern-designs-oliver-upholstered-sofa-w110562316.html"
+  }
+ },
+ "wayfair-product-search": {
+  "brand": "Wayfair",
+  "params": {
+   "query": "blue velvet armchair"
+  }
+ },
+ "x-profile": {
+  "brand": "X (Twitter)",
+  "params": {
+   "profile_url": "https://x.com/NASA"
+  }
+ },
+ "x-search": {
+  "brand": "X (Twitter)",
+  "params": {
+   "query": "openai"
+  }
+ },
+ "x-trends": {
+  "brand": "X (Twitter)",
+  "params": {}
+ },
+ "yahoo-finance-equity-etf": {
+  "brand": "Yahoo Finance",
+  "params": {
+   "target": "AAPL"
+  }
+ },
+ "yahoo-finance-financials": {
+  "brand": "Yahoo Finance",
+  "params": {
+   "target": "AAPL"
+  }
+ },
+ "yahoo-finance-valuation": {
+  "brand": "Yahoo Finance",
+  "params": {
+   "target": "AAPL"
+  }
+ },
+ "youtube-channel": {
+  "brand": "YouTube",
+  "params": {
+   "target": "@MrBeast"
+  }
+ },
+ "youtube-comments": {
+  "brand": "YouTube",
+  "params": {
+   "video_url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+   "limit": 10
+  }
+ },
+ "youtube-video": {
+  "brand": "YouTube",
+  "params": {
+   "target": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+  }
+ },
+ "zillow-agents": {
+  "brand": "Zillow",
+  "params": {
+   "target": "Austin, TX"
+  }
+ },
+ "zillow-property-details": {
+  "brand": "Zillow",
+  "chain": {
+   "api": "zillow-search",
+   "params": {
+    "query": "Austin"
+   },
+   "match": "https://www\\.zillow\\.com/homedetails/[\\w%./?=&~-]+",
+   "param": "target_input"
+  }
+ },
+ "zillow-search": {
+  "brand": "Zillow",
+  "params": {
+   "query": "Austin"
+  }
+ },
+ "zoominfo-company-search": {
+  "brand": "ZoomInfo",
+  "params": {
+   "query": "stripe"
+  }
+ },
+ "zoopla-property-details": {
+  "brand": "Zoopla",
+  "chain": {
+   "api": "zoopla-search",
+   "params": {
+    "query": "London"
+   },
+   "match": "https://www\\.zoopla\\.co\\.uk/(?:for-sale|to-rent)/details/\\d+",
+   "param": "target"
+  }
+ },
+ "zoopla-search": {
+  "brand": "Zoopla",
+  "params": {
+   "query": "London"
+  }
+ }
+}
