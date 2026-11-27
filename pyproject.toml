@@ -26,7 +26,8 @@ dependencies = ["httpx>=0.24,<1"]
 
 [project.urls]
 Homepage = "https://dataguru.cc"
-Documentation = "https://dataguru.cc/documentation/"
+Documentation = "https://dataguru-python.readthedocs.io/"
+"API reference" = "https://dataguru.cc/documentation/"
 "API catalog" = "https://dataguru.cc/apis"
 Dashboard = "https://dashboard.dataguru.cc"
 Source = "https://github.com/dataguru-cc/dataguru-python"

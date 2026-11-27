@@ -23,7 +23,7 @@ Get an API key from the [dashboard](https://dashboard.dataguru.cc). Each call is
 
 ## Examples
 
-The [`examples/`](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/) folder has a runnable script and a README for every one of the 163 DataGuru APIs, with parameters, response fields, price and a cURL equivalent. They are generated from the live catalog by [`scripts/generate_examples.py`](https://github.com/dataguru-cc/dataguru-python/tree/main/scripts/generate_examples.py).
+The [`examples/`](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/) folder has a runnable script and a README for every one of the 163 DataGuru APIs, with parameters, response fields, price and a cURL equivalent. They are generated from the live catalog by [`scripts/generate_examples.py`](https://github.com/dataguru-cc/dataguru-python/blob/main/scripts/generate_examples.py).
 
 Popular ones: [1688 Product Search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/1688-product-search/), [1688 Product Details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/1688-product-details/), [Amazon Keyword Search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/amazon-keyword-search/), [Amazon Product Details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/amazon-products-search/), [Walmart Search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/walmart-search/), [Shopee Product Details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/shopee-product-details/), [Google Search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/search-engine/google-search/), [TikTok Profile](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/tiktok-profile/), [Zillow Property Details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/real-estate/zillow-property-details/), [PDF to JSON](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/document-processing/pdf-parser/).
 
@@ -122,6 +122,7 @@ DataGuru(
 ## Links
 
 - Website and API catalog: https://dataguru.cc/apis/
+- SDK documentation and examples: https://dataguru-python.readthedocs.io/
 - API documentation: https://dataguru.cc/documentation/
 - MCP server for AI assistants (Claude, ChatGPT, Cursor): https://dataguru.cc/mcp/
 - Dashboard and API keys: https://dashboard.dataguru.cc
