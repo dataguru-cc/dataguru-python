@@ -120,6 +120,85 @@ DataGuru(
 
 `DataGuru` can be used as a context manager (`with DataGuru() as dg: ...`) and closes its connection pool on exit.
 
+## Scraper APIs by website
+
+Each website also has its own repo with examples in four styles (DataGuru SDK, `requests`, `asyncio` + `httpx` and Scrapy) for all of its APIs:
+
+| Website | APIs | Repo |
+| --- | --- | --- |
+| 1688 | 2 | [1688-scraper-api](https://github.com/dataguru-cc/1688-scraper-api) |
+| Airbnb | 4 | [airbnb-scraper-api](https://github.com/dataguru-cc/airbnb-scraper-api) |
+| Alibaba | 2 | [alibaba-scraper-api](https://github.com/dataguru-cc/alibaba-scraper-api) |
+| AliExpress | 1 | [aliexpress-scraper-api](https://github.com/dataguru-cc/aliexpress-scraper-api) |
+| Amazon | 3 | [amazon-scraper-api](https://github.com/dataguru-cc/amazon-scraper-api) |
+| arXiv | 2 | [arxiv-scraper-api](https://github.com/dataguru-cc/arxiv-scraper-api) |
+| ASOS | 2 | [asos-scraper-api](https://github.com/dataguru-cc/asos-scraper-api) |
+| Best Buy | 1 | [best-buy-scraper-api](https://github.com/dataguru-cc/best-buy-scraper-api) |
+| Booking.com | 2 | [booking-scraper-api](https://github.com/dataguru-cc/booking-scraper-api) |
+| Brave Search | 1 | [brave-search-scraper-api](https://github.com/dataguru-cc/brave-search-scraper-api) |
+| CA State Bar | 1 | [california-state-bar-scraper-api](https://github.com/dataguru-cc/california-state-bar-scraper-api) |
+| Capterra | 2 | [capterra-scraper-api](https://github.com/dataguru-cc/capterra-scraper-api) |
+| CoinGecko | 2 | [coingecko-scraper-api](https://github.com/dataguru-cc/coingecko-scraper-api) |
+| CoinMarketCap | 2 | [coinmarketcap-scraper-api](https://github.com/dataguru-cc/coinmarketcap-scraper-api) |
+| Companies House | 2 | [companies-house-scraper-api](https://github.com/dataguru-cc/companies-house-scraper-api) |
+| Costco | 1 | [costco-scraper-api](https://github.com/dataguru-cc/costco-scraper-api) |
+| CourtListener | 1 | [courtlistener-scraper-api](https://github.com/dataguru-cc/courtlistener-scraper-api) |
+| Crunchbase | 2 | [crunchbase-scraper-api](https://github.com/dataguru-cc/crunchbase-scraper-api) |
+| Discord | 2 | [discord-scraper-api](https://github.com/dataguru-cc/discord-scraper-api) |
+| DoorDash | 2 | [doordash-scraper-api](https://github.com/dataguru-cc/doordash-scraper-api) |
+| eBay | 2 | [ebay-scraper-api](https://github.com/dataguru-cc/ebay-scraper-api) |
+| Etsy | 2 | [etsy-scraper-api](https://github.com/dataguru-cc/etsy-scraper-api) |
+| Expedia | 2 | [expedia-scraper-api](https://github.com/dataguru-cc/expedia-scraper-api) |
+| Fiverr | 2 | [fiverr-scraper-api](https://github.com/dataguru-cc/fiverr-scraper-api) |
+| Flipkart | 2 | [flipkart-scraper-api](https://github.com/dataguru-cc/flipkart-scraper-api) |
+| Glassdoor | 3 | [glassdoor-scraper-api](https://github.com/dataguru-cc/glassdoor-scraper-api) |
+| Google Flights | 2 | [google-flights-scraper-api](https://github.com/dataguru-cc/google-flights-scraper-api) |
+| Google Patents | 2 | [google-patents-scraper-api](https://github.com/dataguru-cc/google-patents-scraper-api) |
+| Google Scholar | 2 | [google-scholar-scraper-api](https://github.com/dataguru-cc/google-scholar-scraper-api) |
+| Google Search | 4 | [google-search-scraper-api](https://github.com/dataguru-cc/google-search-scraper-api) |
+| Grubhub | 2 | [grubhub-scraper-api](https://github.com/dataguru-cc/grubhub-scraper-api) |
+| Home Depot | 2 | [home-depot-scraper-api](https://github.com/dataguru-cc/home-depot-scraper-api) |
+| Instagram | 3 | [instagram-scraper-api](https://github.com/dataguru-cc/instagram-scraper-api) |
+| Investing.com | 2 | [investing-com-scraper-api](https://github.com/dataguru-cc/investing-com-scraper-api) |
+| Justia | 2 | [justia-scraper-api](https://github.com/dataguru-cc/justia-scraper-api) |
+| Kayak | 5 | [kayak-scraper-api](https://github.com/dataguru-cc/kayak-scraper-api) |
+| Kick | 3 | [kick-scraper-api](https://github.com/dataguru-cc/kick-scraper-api) |
+| Lazada | 2 | [lazada-scraper-api](https://github.com/dataguru-cc/lazada-scraper-api) |
+| MarketWatch | 1 | [marketwatch-scraper-api](https://github.com/dataguru-cc/marketwatch-scraper-api) |
+| Mercado Libre | 2 | [mercado-libre-scraper-api](https://github.com/dataguru-cc/mercado-libre-scraper-api) |
+| Monster | 2 | [monster-scraper-api](https://github.com/dataguru-cc/monster-scraper-api) |
+| OpenCorporates | 1 | [opencorporates-scraper-api](https://github.com/dataguru-cc/opencorporates-scraper-api) |
+| OpenTable | 2 | [opentable-scraper-api](https://github.com/dataguru-cc/opentable-scraper-api) |
+| PACER | 2 | [pacer-scraper-api](https://github.com/dataguru-cc/pacer-scraper-api) |
+| PitchBook | 4 | [pitchbook-scraper-api](https://github.com/dataguru-cc/pitchbook-scraper-api) |
+| PubMed | 2 | [pubmed-scraper-api](https://github.com/dataguru-cc/pubmed-scraper-api) |
+| Reddit | 2 | [reddit-scraper-api](https://github.com/dataguru-cc/reddit-scraper-api) |
+| Redfin | 3 | [redfin-scraper-api](https://github.com/dataguru-cc/redfin-scraper-api) |
+| Resy | 2 | [resy-scraper-api](https://github.com/dataguru-cc/resy-scraper-api) |
+| Rightmove | 3 | [rightmove-scraper-api](https://github.com/dataguru-cc/rightmove-scraper-api) |
+| SEC EDGAR | 2 | [sec-edgar-scraper-api](https://github.com/dataguru-cc/sec-edgar-scraper-api) |
+| Seeking Alpha | 3 | [seeking-alpha-scraper-api](https://github.com/dataguru-cc/seeking-alpha-scraper-api) |
+| Shopee | 1 | [shopee-scraper-api](https://github.com/dataguru-cc/shopee-scraper-api) |
+| Skyscanner | 3 | [skyscanner-scraper-api](https://github.com/dataguru-cc/skyscanner-scraper-api) |
+| Target | 2 | [target-scraper-api](https://github.com/dataguru-cc/target-scraper-api) |
+| TikTok | 4 | [tiktok-scraper-api](https://github.com/dataguru-cc/tiktok-scraper-api) |
+| TradingView | 3 | [tradingview-scraper-api](https://github.com/dataguru-cc/tradingview-scraper-api) |
+| TripAdvisor | 2 | [tripadvisor-scraper-api](https://github.com/dataguru-cc/tripadvisor-scraper-api) |
+| Trulia | 3 | [trulia-scraper-api](https://github.com/dataguru-cc/trulia-scraper-api) |
+| TrustRadius | 2 | [trustradius-scraper-api](https://github.com/dataguru-cc/trustradius-scraper-api) |
+| Twitch | 3 | [twitch-scraper-api](https://github.com/dataguru-cc/twitch-scraper-api) |
+| Uber Eats | 2 | [uber-eats-scraper-api](https://github.com/dataguru-cc/uber-eats-scraper-api) |
+| Upwork | 2 | [upwork-scraper-api](https://github.com/dataguru-cc/upwork-scraper-api) |
+| Vrbo | 3 | [vrbo-scraper-api](https://github.com/dataguru-cc/vrbo-scraper-api) |
+| Walmart | 2 | [walmart-scraper-api](https://github.com/dataguru-cc/walmart-scraper-api) |
+| Wayfair | 2 | [wayfair-scraper-api](https://github.com/dataguru-cc/wayfair-scraper-api) |
+| X (Twitter) | 3 | [twitter-scraper-api](https://github.com/dataguru-cc/twitter-scraper-api) |
+| Yahoo Finance | 3 | [yahoo-finance-scraper-api](https://github.com/dataguru-cc/yahoo-finance-scraper-api) |
+| YouTube | 3 | [youtube-scraper-api](https://github.com/dataguru-cc/youtube-scraper-api) |
+| Zillow | 3 | [zillow-scraper-api](https://github.com/dataguru-cc/zillow-scraper-api) |
+| ZoomInfo | 1 | [zoominfo-scraper-api](https://github.com/dataguru-cc/zoominfo-scraper-api) |
+| Zoopla | 2 | [zoopla-scraper-api](https://github.com/dataguru-cc/zoopla-scraper-api) |
+
 ## Links
 
 - Website and API catalog: https://dataguru.cc/apis/
