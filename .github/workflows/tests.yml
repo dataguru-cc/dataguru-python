@@ -16,6 +16,7 @@ jobs:
       - uses: astral-sh/setup-uv@v6
         with:
           python-version: ${{ matrix.python-version }}
+          activate-environment: true
       - run: uv pip install -e ".[dev]"
       - run: python -m pytest -q
       - name: Examples compile
