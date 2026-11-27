@@ -7,14 +7,16 @@ jobs:
   test:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
         python-version: ["3.9", "3.12", "3.13"]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      # uv installs any Python version, including ones the runner image no longer ships.
+      - uses: astral-sh/setup-uv@v6
         with:
           python-version: ${{ matrix.python-version }}
-      - run: pip install -e ".[dev]"
-      - run: pytest -q
+      - run: uv pip install -e ".[dev]"
+      - run: python -m pytest -q
       - name: Examples compile
         run: python -m compileall -q examples scripts
