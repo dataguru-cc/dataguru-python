@@ -29,7 +29,7 @@ See [`example.py`](example.py).
 
 ## Response
 
-Top-level fields: `job_id`, `title`, `url`, `company`, `location`, `locations`, `remote`, `salary`, `employment_types`, `date_posted`, `date_recency`, `short_description`, `apply_type`, `apply_url`, `promoted`, `description`, `description_html`, `company_description`, `company_logo`, `company_url`, `industry`, `reference_id`, `valid_through`, `status`, `created_date`, `modified_date`, plus `_metadata`.
+Top-level fields: `job_id`, `title`, `url`, `company`, `location`, `locations`, `workplace_type`, `remote`, `employment_types`, `date_posted`, `date_recency`, `short_description`, `description`, `apply_url`, `status`, `error`, plus `_metadata`.
 The shape below comes from the API's published schema. Values are type placeholders, not real data.
 
 ```json
@@ -43,40 +43,22 @@ The shape below comes from the API's published schema. Values are type placehold
     {
       "city": "string",
       "region": "string",
-      "postal_code": "string",
       "country": "string",
-      "display": "string",
-      "latitude": 0.0,
-      "longitude": 0.0
+      "display": "string"
     }
   ],
+  "workplace_type": "string",
   "remote": "string",
-  "salary": {
-    "min": 0.0,
-    "max": 0.0,
-    "currency": "USD",
-    "unit": "string"
-  },
   "employment_types": [
     "string"
   ],
   "date_posted": "string",
   "date_recency": "string",
   "short_description": "string",
-  "apply_type": "string",
-  "apply_url": "https://example.com/...",
-  "promoted": false,
   "description": "string",
-  "description_html": "string",
-  "company_description": "string",
-  "company_logo": "string",
-  "company_url": "https://example.com/...",
-  "industry": "string",
-  "reference_id": "1234567890",
-  "valid_through": "string",
+  "apply_url": "https://example.com/...",
   "status": "string",
-  "created_date": "2026-01-01T12:00:00Z",
-  "modified_date": "2026-01-01T12:00:00Z",
+  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

@@ -256,6 +256,153 @@ if __name__ == "__main__":
 | --- | --- | --- | --- |
 | `company_url` | string | yes | Glassdoor company URL (e.g. https://www.glassdoor.com/Salary/Google-Salaries-E9079.htm). The company's Reviews, Interview or Overview page URL also works. |
 
+## LinkedIn Company API
+
+Scrape a LinkedIn company page for name, website, industry, headquarters, size, employee count and affiliated pages.
+
+- API page: [https://dataguru.cc/apis/linkedin-company/](https://dataguru.cc/apis/linkedin-company/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/linkedin/company`
+- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Example: [examples/jobs-b2b/linkedin-company](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/linkedin-company)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "linkedin-company",
+            company_url="https://www.linkedin.com/company/stripe",
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `company_url` | string | yes | LinkedIn company URL or vanity slug, e.g. https://www.linkedin.com/company/stripe |
+
+## LinkedIn Job API
+
+Scrape a LinkedIn job posting for title, company, location, workplace type, seniority, employment type, applicants, compensation and description.
+
+- API page: [https://dataguru.cc/apis/linkedin-job/](https://dataguru.cc/apis/linkedin-job/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/linkedin/job`
+- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Example: [examples/jobs-b2b/linkedin-job](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/linkedin-job)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        # Replace the example value with a real one before running.
+        data = dg.call(
+            "linkedin-job",
+            job_url="https://www.linkedin.com/jobs/view/<job-id>",
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `job_url` | string | yes | LinkedIn job URL or numeric job id, e.g. https://www.linkedin.com/jobs/view/3984521781 |
+
+## LinkedIn Post API
+
+Scrape a public LinkedIn post or Pulse article for text, author, timestamp and reaction counts when available.
+
+- API page: [https://dataguru.cc/apis/linkedin-post/](https://dataguru.cc/apis/linkedin-post/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/linkedin/post`
+- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Example: [examples/jobs-b2b/linkedin-post](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/linkedin-post)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        # Replace the example value with a real one before running.
+        data = dg.call(
+            "linkedin-post",
+            post_url="https://www.linkedin.com/posts/<post-slug>",
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `post_url` | string | yes | LinkedIn post, feed update, or pulse article URL. |
+
+## LinkedIn Profile API
+
+Scrape a public LinkedIn profile for identity, about text, experience, education and published articles.
+
+- API page: [https://dataguru.cc/apis/linkedin-profile/](https://dataguru.cc/apis/linkedin-profile/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/linkedin/profile`
+- Price: $0.0025 per successful request ($2.50 per 1,000)
+- Example: [examples/jobs-b2b/linkedin-profile](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/linkedin-profile)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        # Replace the example value with a real one before running.
+        data = dg.call(
+            "linkedin-profile",
+            profile_url="https://www.linkedin.com/in/<profile>",
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `profile_url` | string | yes | Public LinkedIn profile URL or vanity slug, e.g. https://www.linkedin.com/in/williamhgates |
+
 ## Monster Job Details API
 
 Get the full details of a Monster.com job posting from its URL, including the job description, company, locations, salary, employment type, posting and expiry dates, and apply link.

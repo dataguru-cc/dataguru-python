@@ -1,6 +1,6 @@
 # DataGuru API examples
 
-Runnable Python examples for all 163 DataGuru APIs, generated from the live catalog by [`scripts/generate_examples.py`](../scripts/generate_examples.py). Each folder has an `example.py` and a README with the parameters, response shape, price and a cURL equivalent.
+Runnable Python examples for all 181 DataGuru APIs, generated from the live catalog by [`scripts/generate_examples.py`](../scripts/generate_examples.py). Each folder has an `example.py` and a README with the parameters, response shape, price and a cURL equivalent.
 
 ```bash
 pip install dataguru-sdk
@@ -12,8 +12,18 @@ python examples/e-commerce/1688-product-search/example.py
 
 | API | Price | Example |
 | --- | --- | --- |
+| [Apple App Store App Details](https://dataguru.cc/apis/applestore-app/) | $0.0022 | [apps-software/applestore-app](apps-software/applestore-app/) |
+| [Apple App Store Search](https://dataguru.cc/apis/applestore-search/) | $0.0012 | [apps-software/applestore-search](apps-software/applestore-search/) |
 | [Capterra Software Details](https://dataguru.cc/apis/capterra-software-details/) | $0.0022 | [apps-software/capterra-software-details](apps-software/capterra-software-details/) |
 | [Capterra Software Search](https://dataguru.cc/apis/capterra-software-search/) | $0.0022 | [apps-software/capterra-software-search](apps-software/capterra-software-search/) |
+| [GitHub AI Dataset & Documentation Collection](https://dataguru.cc/apis/github-dataset-collection/) | $0.0022 | [apps-software/github-dataset-collection](apps-software/github-dataset-collection/) |
+| [GitHub Developer Talent Sourcing & Profiles](https://dataguru.cc/apis/github-talent-sourcing/) | $0.0022 | [apps-software/github-talent-sourcing](apps-software/github-talent-sourcing/) |
+| [GitHub Repository Details & Metrics](https://dataguru.cc/apis/github-repo-details/) | $0.0022 | [apps-software/github-repo-details](apps-software/github-repo-details/) |
+| [Google Play Store App Details](https://dataguru.cc/apis/playstore-app/) | $0.0022 | [apps-software/playstore-app](apps-software/playstore-app/) |
+| [Google Play Store Search](https://dataguru.cc/apis/playstore-search/) | $0.0012 | [apps-software/playstore-search](apps-software/playstore-search/) |
+| [Product Hunt Leaderboard](https://dataguru.cc/apis/producthunt-leaderboard/) | $0.0012 | [apps-software/producthunt-leaderboard](apps-software/producthunt-leaderboard/) |
+| [Product Hunt Product Launch & Details](https://dataguru.cc/apis/producthunt-product/) | $0.0022 | [apps-software/producthunt-product](apps-software/producthunt-product/) |
+| [Stack Overflow & GitHub Developer Ecosystem](https://dataguru.cc/apis/stackoverflow-developer-ecosystem/) | $0.0055 | [apps-software/stackoverflow-developer-ecosystem](apps-software/stackoverflow-developer-ecosystem/) |
 | [TrustRadius Software Details](https://dataguru.cc/apis/trustradius-software-details/) | $0.0022 | [apps-software/trustradius-software-details](apps-software/trustradius-software-details/) |
 | [TrustRadius Software Search](https://dataguru.cc/apis/trustradius-software-search/) | $0.0012 | [apps-software/trustradius-software-search](apps-software/trustradius-software-search/) |
 
@@ -35,6 +45,7 @@ python examples/e-commerce/1688-product-search/example.py
 | [AliExpress Product Search](https://dataguru.cc/apis/aliexpress-product-search/) | $0.0018 | [e-commerce/aliexpress-product-search](e-commerce/aliexpress-product-search/) |
 | [Alibaba Product Details](https://dataguru.cc/apis/alibaba-product-details/) | $0.0022 | [e-commerce/alibaba-product-details](e-commerce/alibaba-product-details/) |
 | [Alibaba Product Search](https://dataguru.cc/apis/alibaba-product-search/) | $0.0012 | [e-commerce/alibaba-product-search](e-commerce/alibaba-product-search/) |
+| [Amazon Appstore](https://dataguru.cc/apis/amazon-appstore/) | $0.0012 | [e-commerce/amazon-appstore](e-commerce/amazon-appstore/) |
 | [Amazon Best Sellers](https://dataguru.cc/apis/amazon-bestsellers/) | $0.0012 | [e-commerce/amazon-bestsellers](e-commerce/amazon-bestsellers/) |
 | [Amazon Keyword Search](https://dataguru.cc/apis/amazon-keyword-search/) | $0.0012 | [e-commerce/amazon-keyword-search](e-commerce/amazon-keyword-search/) |
 | [Amazon Product Search](https://dataguru.cc/apis/amazon-products-search/) | $0.0012 | [e-commerce/amazon-products-search](e-commerce/amazon-products-search/) |
@@ -95,6 +106,10 @@ python examples/e-commerce/1688-product-search/example.py
 | [Glassdoor Company Interviews](https://dataguru.cc/apis/glassdoor-company-interviews/) | $0.0022 | [jobs-b2b/glassdoor-company-interviews](jobs-b2b/glassdoor-company-interviews/) |
 | [Glassdoor Company Reviews](https://dataguru.cc/apis/glassdoor-company-reviews/) | $0.0022 | [jobs-b2b/glassdoor-company-reviews](jobs-b2b/glassdoor-company-reviews/) |
 | [Glassdoor Company Salaries](https://dataguru.cc/apis/glassdoor-company-salaries/) | $0.0022 | [jobs-b2b/glassdoor-company-salaries](jobs-b2b/glassdoor-company-salaries/) |
+| [LinkedIn Company](https://dataguru.cc/apis/linkedin-company/) | $0.0022 | [jobs-b2b/linkedin-company](jobs-b2b/linkedin-company/) |
+| [LinkedIn Job](https://dataguru.cc/apis/linkedin-job/) | $0.0022 | [jobs-b2b/linkedin-job](jobs-b2b/linkedin-job/) |
+| [LinkedIn Post](https://dataguru.cc/apis/linkedin-post/) | $0.0022 | [jobs-b2b/linkedin-post](jobs-b2b/linkedin-post/) |
+| [LinkedIn Profile](https://dataguru.cc/apis/linkedin-profile/) | $0.0025 | [jobs-b2b/linkedin-profile](jobs-b2b/linkedin-profile/) |
 | [Monster Job Details](https://dataguru.cc/apis/monster-job-details/) | $0.0022 | [jobs-b2b/monster-job-details](jobs-b2b/monster-job-details/) |
 | [Monster Job Search](https://dataguru.cc/apis/monster-job-search/) | $0.02 | [jobs-b2b/monster-job-search](jobs-b2b/monster-job-search/) |
 | [PitchBook Latest News](https://dataguru.cc/apis/pitchbook-news-latest/) | $0.0012 | [jobs-b2b/pitchbook-news-latest](jobs-b2b/pitchbook-news-latest/) |
@@ -206,6 +221,9 @@ python examples/e-commerce/1688-product-search/example.py
 | [Google Flights Search](https://dataguru.cc/apis/google-flights-search/) | $0.0012 | [travel/google-flights-search](travel/google-flights-search/) |
 | [Grubhub Restaurant Details](https://dataguru.cc/apis/grubhub-restaurant-details/) | $0.0022 | [travel/grubhub-restaurant-details](travel/grubhub-restaurant-details/) |
 | [Grubhub Restaurant Search](https://dataguru.cc/apis/grubhub-restaurant-search/) | $0.0012 | [travel/grubhub-restaurant-search](travel/grubhub-restaurant-search/) |
+| [Hotels.com Deals](https://dataguru.cc/apis/hotels-com-deals/) | $0.02 | [travel/hotels-com-deals](travel/hotels-com-deals/) |
+| [Hotels.com Property Details](https://dataguru.cc/apis/hotels-com-details/) | $0.02 | [travel/hotels-com-details](travel/hotels-com-details/) |
+| [Hotels.com Search](https://dataguru.cc/apis/hotels-com-search/) | $0.02 | [travel/hotels-com-search](travel/hotels-com-search/) |
 | [Kayak Car Rentals](https://dataguru.cc/apis/kayak-cars/) | $0.02 | [travel/kayak-cars](travel/kayak-cars/) |
 | [Kayak Flight Details](https://dataguru.cc/apis/kayak-flight-details/) | $0.02 | [travel/kayak-flight-details](travel/kayak-flight-details/) |
 | [Kayak Flight Search](https://dataguru.cc/apis/kayak-flights-search/) | $0.02 | [travel/kayak-flights-search](travel/kayak-flights-search/) |

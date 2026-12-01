@@ -63,6 +63,12 @@
    "query": "bluetooth headphones"
   }
  },
+ "amazon-appstore": {
+  "brand": "Amazon",
+  "params": {
+   "product_url": "https://www.amazon.com/Netflix-Inc/dp/B005ZXWMUS"
+  }
+ },
  "amazon-bestsellers": {
   "brand": "Amazon",
   "params": {
@@ -79,6 +85,18 @@
   "brand": "Amazon",
   "params": {
    "product_url": "https://www.amazon.com/Logitech-Wireless-Mouse-M185-Swift/dp/B004YAVF8I/ref=sr_1_1?dib=eyJ2IjoiMSJ9.0P4JRjoVwDFJUHZ3_u9cSo_V4-jIdvCoPNXHypowr5O9-zUqgykAycFSZ1yfRT88jlFn4I084fPzsvDCu0IIMVLziVY368NBA1lGyKAG7hK4bl34clMOuh4MSmZh1OF8Ip0pwslRtJrG7vwSpfCydTgUSDAKCUl_lgsrS1EhXRI_FeyTegbQVdeGq-hnR60SSn3TKwn1mEz5ibY2uAXFrJPTxlq-9O_KJYeij8xc7Rk.JoAR_4SslfT9bcafqePe5JVvppGjTf-wNvteZBPWUDQ&dib_tag=se&keywords=wireless+mouse&qid=1795005554&sr=8-1"
+  }
+ },
+ "applestore-app": {
+  "brand": "Apple App Store",
+  "params": {
+   "target": "1232780281"
+  }
+ },
+ "applestore-search": {
+  "brand": "Apple App Store",
+  "params": {
+   "query": "notion"
   }
  },
  "arxiv-paper-details": {
@@ -294,6 +312,25 @@
    "query": "iphone"
   }
  },
+ "github-dataset-collection": {
+  "brand": "GitHub",
+  "params": {
+   "target": "psf/requests"
+  }
+ },
+ "github-repo-details": {
+  "brand": "GitHub",
+  "params": {
+   "target": "tiangolo/fastapi"
+  }
+ },
+ "github-talent-sourcing": {
+  "brand": "GitHub",
+  "params": {
+   "target": "<github-username>"
+  },
+  "placeholder": true
+ },
  "glassdoor-company-interviews": {
   "brand": "Glassdoor",
   "params": {
@@ -398,6 +435,27 @@
   "brand": "Home Depot",
   "params": {
    "query": "dewalt drill"
+  }
+ },
+ "hotels-com-deals": {
+  "brand": "Hotels.com",
+  "params": {}
+ },
+ "hotels-com-details": {
+  "brand": "Hotels.com",
+  "chain": {
+   "api": "hotels-com-search",
+   "params": {
+    "destination": "Dubai"
+   },
+   "match": "https://www\\.hotels\\.com/ho\\d+/[\\w%./?=&~-]*",
+   "param": "target"
+  }
+ },
+ "hotels-com-search": {
+  "brand": "Hotels.com",
+  "params": {
+   "destination": "Dubai"
   }
  },
  "instagram-comments": {
@@ -512,6 +570,33 @@
    "query": "xiaomi band"
   }
  },
+ "linkedin-company": {
+  "brand": "LinkedIn",
+  "params": {
+   "company_url": "https://www.linkedin.com/company/stripe"
+  }
+ },
+ "linkedin-job": {
+  "brand": "LinkedIn",
+  "params": {
+   "job_url": "https://www.linkedin.com/jobs/view/<job-id>"
+  },
+  "placeholder": true
+ },
+ "linkedin-post": {
+  "brand": "LinkedIn",
+  "params": {
+   "post_url": "https://www.linkedin.com/posts/<post-slug>"
+  },
+  "placeholder": true
+ },
+ "linkedin-profile": {
+  "brand": "LinkedIn",
+  "params": {
+   "profile_url": "https://www.linkedin.com/in/<profile>"
+  },
+  "placeholder": true
+ },
  "marketwatch-equity-etf": {
   "brand": "MarketWatch",
   "params": {
@@ -602,6 +687,28 @@
   "brand": "PitchBook",
   "params": {
    "query": "stripe"
+  }
+ },
+ "playstore-app": {
+  "brand": "Google Play",
+  "params": {
+   "target": "notion.id"
+  }
+ },
+ "playstore-search": {
+  "brand": "Google Play",
+  "params": {
+   "query": "notion"
+  }
+ },
+ "producthunt-leaderboard": {
+  "brand": "Product Hunt",
+  "params": {}
+ },
+ "producthunt-product": {
+  "brand": "Product Hunt",
+  "params": {
+   "target": "notion"
   }
  },
  "pubmed-article-details": {
@@ -741,6 +848,12 @@
   "params": {
    "destination": "JFK",
    "origin": "DXB"
+  }
+ },
+ "stackoverflow-developer-ecosystem": {
+  "brand": "Stack Overflow",
+  "params": {
+   "target": "huggingface/transformers"
   }
  },
  "target-product-details": {

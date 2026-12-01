@@ -510,6 +510,101 @@ if __name__ == "__main__":
 | `order_method` | string | no | "delivery" for restaurants that deliver to the location, "pickup" for restaurants nearby offering pickup. Default: `delivery`. |
 | `query` | string | no | Optional cuisine, dish or restaurant name, e.g. "pizza", "sushi" or "tacos". Leave empty to list nearby restaurants. |
 
+## Hotels.com Deals API
+
+Scrape discounted hotel deals, member prices, ratings, and nightly rates from Hotels.com deal pages.
+
+- API page: [https://dataguru.cc/apis/hotels-com-deals/](https://dataguru.cc/apis/hotels-com-deals/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/hotels-com/deals`
+- Price: $0.02 per successful request ($20.00 per 1,000)
+- Example: [examples/travel/hotels-com-deals](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/hotels-com-deals)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call("hotels-com-deals")
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `deal_type` | string | no | Deal category (last-minute, free-cancellation, deals) or full Hotels.com deals URL Default: `last-minute`. |
+| `geolocation` | string | no | Optional two-letter country code to fetch the page from, e.g. US, GB |
+
+## Hotels.com Property Details API
+
+Extract full hotel details, street address, coordinates, descriptions, languages, categorized amenities, highlights, nearby places, policies, room offers, and gallery photos from Hotels.com.
+
+- API page: [https://dataguru.cc/apis/hotels-com-details/](https://dataguru.cc/apis/hotels-com-details/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/hotels-com/details`
+- Price: $0.02 per successful request ($20.00 per 1,000)
+- Example: [examples/travel/hotels-com-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/hotels-com-details)
+
+```python
+# See the linked example: it runs a search first to find a URL.
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `adults` | integer | no | Number of adults Default: `2`. |
+| `check_in` | string | no | Check-in date (YYYY-MM-DD); defaults to 14 days ahead if omitted |
+| `check_out` | string | no | Check-out date (YYYY-MM-DD); defaults to 16 days ahead if omitted |
+| `geolocation` | string | no | Optional two-letter country code to fetch the page from, e.g. US, GB |
+| `target` | string | yes | Full Hotels.com hotel URL, ho-prefixed slug, or numeric hotel ID |
+
+## Hotels.com Search API
+
+Search hotels and stays on Hotels.com with nightly prices, total stay rates, ratings, and popular filters.
+
+- API page: [https://dataguru.cc/apis/hotels-com-search/](https://dataguru.cc/apis/hotels-com-search/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/hotels-com/search`
+- Price: $0.02 per successful request ($20.00 per 1,000)
+- Example: [examples/travel/hotels-com-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/hotels-com-search)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "hotels-com-search",
+            destination="Dubai",
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `adults` | integer | no | Number of adults Default: `2`. |
+| `check_in` | string | no | Check-in date (YYYY-MM-DD) |
+| `check_out` | string | no | Check-out date (YYYY-MM-DD) |
+| `destination` | string | yes | City, destination, or Hotels.com search URL, e.g. Dubai |
+| `geolocation` | string | no | Optional two-letter country code to fetch the page from, e.g. US, GB |
+
 ## Kayak Car Rentals API
 
 Scrape car rental deals, vehicle class comparisons, agency reviews, and branches from Kayak.

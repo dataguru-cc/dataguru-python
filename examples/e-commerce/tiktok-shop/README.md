@@ -23,27 +23,102 @@ See [`example.py`](example.py).
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `product_url` | string | yes | TikTok Shop product URL or ID (e.g. https://shop.tiktok.com/view/product/1728493011) |
+| `product_url` | string | yes | TikTok Shop product URL or ID (e.g. https://shop.tiktok.com/view/product/1732456455872549375) |
 
 ## Response
 
-Top-level fields: `product_id`, `product_title`, `flash_sale_price`, `currency`, `total_sold_units`, `commission_rate_for_creators_pct`, `shop_seller_profile`, plus `_metadata`.
+Top-level fields: `tiktok_shop`, `error`, `product_id`, `product_url`, plus `_metadata`.
 The shape below comes from the API's published schema. Values are type placeholders, not real data.
 
 ```json
 {
   "tiktok_shop": {
     "product_id": "1234567890",
+    "product_url": "https://example.com/...",
     "product_title": "string",
+    "brand": "string",
     "flash_sale_price": 0.0,
+    "original_price": 0.0,
     "currency": "USD",
+    "currency_symbol": "string",
+    "price_display": "string",
     "total_sold_units": 0,
+    "sold_count_note": "string",
     "commission_rate_for_creators_pct": 0.0,
+    "default_sku_id": "1234567890",
+    "status": 0,
+    "images": [
+      "string"
+    ],
+    "main_image": "string",
+    "categories": [
+      {
+        "category_id": "1234567890",
+        "category_name": "string",
+        "level": 0,
+        "is_leaf": false,
+        "parent_id": "1234567890"
+      }
+    ],
+    "breadcrumb": [
+      "string"
+    ],
+    "specifications": [
+      {
+        "name": "string",
+        "value": "string"
+      }
+    ],
+    "sale_props": [
+      "string"
+    ],
+    "skus": [
+      "string"
+    ],
+    "description": {
+      "bullets": [
+        "string"
+      ],
+      "text": "string"
+    },
+    "shipping": {},
+    "promotions": [
+      "string"
+    ],
+    "reviews": {
+      "product_rating": 0.0,
+      "review_count": 0,
+      "has_more": false,
+      "rating_breakdown": "string",
+      "samples": [
+        "string"
+      ]
+    },
     "shop_seller_profile": {
       "seller_name": "string",
-      "seller_id": "1234567890"
+      "seller_id": "1234567890",
+      "global_seller_id": "1234567890",
+      "creator_name": "string",
+      "shop_link": "https://example.com/...",
+      "shop_logo": "string",
+      "shop_rating": 0.0,
+      "best_rating": 0.0,
+      "worst_rating": 0.0,
+      "followers_count": 0,
+      "format_followers_count": "string",
+      "sold_count": 0,
+      "format_sold_count": "string",
+      "review_count": 0,
+      "product_count": 0,
+      "video_count": 0,
+      "region": "string",
+      "identity_label": "string",
+      "description": "string"
     }
   },
+  "error": "string",
+  "product_id": "1234567890",
+  "product_url": "https://example.com/...",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

@@ -266,6 +266,43 @@ if __name__ == "__main__":
 | `location` | string | no | Two-letter country code (default US). Prices and currency follow this country. |
 | `query` | string | yes | Search keywords in English, e.g. "wireless headphones" |
 
+## Amazon Appstore API
+
+Scrape an Amazon Appstore (MAS) app listing for title, price, developer info, permissions, screenshots and technical details.
+
+- API page: [https://dataguru.cc/apis/amazon-appstore/](https://dataguru.cc/apis/amazon-appstore/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/amazon/appstore`
+- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Example: [examples/e-commerce/amazon-appstore](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/amazon-appstore)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "amazon-appstore",
+            product_url="https://www.amazon.com/Netflix-Inc/dp/B005ZXWMUS",
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `location` | string | no | Two-letter country code to localise results (e.g. US, GB, DE). Default: `US`. |
+| `product_url` | string | yes | Provide the full Amazon Appstore app URL to scrape (MAS listing). |
+
 ## Amazon Best Sellers API
 
 Get the current Amazon Best Sellers ranking for a category, with rank, title, price and rating.
@@ -970,7 +1007,7 @@ if __name__ == "__main__":
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `product_url` | string | yes | TikTok Shop product URL or ID (e.g. https://shop.tiktok.com/view/product/1728493011) |
+| `product_url` | string | yes | TikTok Shop product URL or ID (e.g. https://shop.tiktok.com/view/product/1732456455872549375) |
 
 ## Walmart Product Details API
 

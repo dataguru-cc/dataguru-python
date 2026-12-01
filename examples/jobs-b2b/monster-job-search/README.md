@@ -29,7 +29,7 @@ See [`example.py`](example.py).
 
 ## Response
 
-Top-level fields: `query`, `location`, `search_url`, `total_results`, `returned_results`, `results`, plus `_metadata`.
+Top-level fields: `query`, `location`, `search_url`, `total_results`, `returned_results`, `results`, `error`, plus `_metadata`.
 The shape below comes from the API's published schema. Values are type placeholders, not real data.
 
 ```json
@@ -50,31 +50,22 @@ The shape below comes from the API's published schema. Values are type placehold
         {
           "city": "string",
           "region": "string",
-          "postal_code": "string",
           "country": "string",
-          "display": "string",
-          "latitude": 0.0,
-          "longitude": 0.0
+          "display": "string"
         }
       ],
+      "workplace_type": "string",
       "remote": "string",
-      "salary": {
-        "min": 0.0,
-        "max": 0.0,
-        "currency": "USD",
-        "unit": "string"
-      },
       "employment_types": [
         "string"
       ],
       "date_posted": "string",
       "date_recency": "string",
       "short_description": "string",
-      "apply_type": "string",
-      "apply_url": "https://example.com/...",
-      "promoted": false
+      "apply_url": "https://example.com/..."
     }
   ],
+  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
