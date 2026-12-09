@@ -162,6 +162,7 @@ if __name__ == "__main__":
 | `language` | string | no | Interface language code, e.g. en, de, fr. Default: `en`. |
 | `num_results` | integer | no | Number of organic results to return (1-50). Default: `10`. |
 | `query` | string | yes | Search query, e.g. "what is dns". |
+| `resolve_links` | boolean | no | Google links each result through a google.com/goto redirect. Set true to get each result's real URL instead; each link resolved is billed as one extra request at this API's price. Default: `False`. |
 
 ## Google Shopping API
 

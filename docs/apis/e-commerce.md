@@ -381,7 +381,7 @@ if __name__ == "__main__":
 
 ## Amazon Product Search API
 
-Get an Amazon product's price, rating, reviews, variants and seller from its product URL.
+Search for products on Amazon with prices, ratings, and reviews.
 
 - API page: [https://dataguru.cc/apis/amazon-products-search/](https://dataguru.cc/apis/amazon-products-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/amazon/products/search`

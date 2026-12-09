@@ -1,6 +1,6 @@
 # Amazon Product Search API: Python example
 
-Get an Amazon product's price, rating, reviews, variants and seller from its product URL.
+Search for products on Amazon with prices, ratings, and reviews.
 
 A working Python example for the DataGuru **Amazon Product Search API**, a Amazon scraper API that returns clean JSON. DataGuru runs the scraping, proxies and retries; you send one request.
 

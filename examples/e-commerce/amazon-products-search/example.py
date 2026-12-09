@@ -1,6 +1,6 @@
 """Amazon Product Search API example.
 
-Get an Amazon product's price, rating, reviews, variants and seller from its product URL.
+Search for products on Amazon with prices, ratings, and reviews.
 
 API page: https://dataguru.cc/apis/amazon-products-search/
 Price:    $0.0012 per successful request ($1.20 per 1,000)
