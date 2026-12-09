@@ -49,3 +49,52 @@ if __name__ == "__main__":
 | `q` | string | no | Free-text search across name, firm, city, practice areas, law school and bar number. |
 | `state` | string | no | Two-letter state of the registered address, e.g. CA. |
 | `zip` | string | no | ZIP code or its beginning, e.g. 900. |
+
+## New York Attorneys API
+
+Search every attorney registered in New York State by registration number, name, firm location, county, law school or registration status. Returns firm, full address, phone, year admitted, judicial department, law school and current registration status. Refreshed weekly from the official NYS Attorney Registration database.
+
+- API page: [https://dataguru.cc/apis/new-york-attorneys/](https://dataguru.cc/apis/new-york-attorneys/)
+- Endpoint: `GET https://api.dataguru.cc/api/v1/new-york/attorneys`
+- Price: $0.001 per record returned ($1.00 per 1,000)
+- Example: [examples/legal/new-york-attorneys](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/legal/new-york-attorneys)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "new-york-attorneys",
+            last_name="Smith",
+            city="Brooklyn",
+            page_size=5,
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `bar_number` | string | no | NYS attorney registration number, e.g. 6399174. |
+| `city` | string | no | City of the registered address, e.g. Brooklyn. |
+| `county` | string | no | New York county of the registered address, e.g. Kings. |
+| `first_name` | string | no | First name or its beginning. |
+| `last_name` | string | no | Last name or its beginning, e.g. Smi. |
+| `law_school` | string | no | Part of the law school name, e.g. Columbia. |
+| `page` | integer | no | Page number (default 1). |
+| `page_size` | integer | no | Results per page, 1-100 (default 20). |
+| `q` | string | no | Free-text search across name, firm, city and law school. |
+| `state` | string | no | Two-letter state of the registered address, e.g. NY or NJ. |
+| `status` | string | no | Registration status, e.g. Currently registered, Delinquent, Retired. |
+| `zip` | string | no | ZIP code or its beginning, e.g. 100. |
