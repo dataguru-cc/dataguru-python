@@ -29,7 +29,8 @@ GROUP = {"Google Images": "Google Search", "Google News": "Google Search", "Goog
          "TikTok Shop": "TikTok"}
 EXCLUDE = {"PDF to JSON", "Resume Parser"}
 REPO_NAME = {"X (Twitter)": "twitter", "Booking.com": "booking", "Investing.com": "investing-com",
-             "CA State Bar": "california-state-bar"}
+             "CA State Bar": "california-state-bar",
+             "NY Attorneys": "new-york-attorneys"}
 LICENSE_HOLDER = "Developers 360 LLC"
 
 

@@ -632,6 +632,14 @@
    "query": "product manager"
   }
  },
+ "new-york-attorneys": {
+  "brand": "NY Attorneys",
+  "params": {
+   "last_name": "Smith",
+   "city": "Brooklyn",
+   "page_size": 5
+  }
+ },
  "opencorporates-company-details": {
   "brand": "OpenCorporates",
   "params": {
