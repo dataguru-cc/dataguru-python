@@ -312,6 +312,14 @@
    "query": "iphone"
   }
  },
+ "florida-attorneys": {
+  "brand": "FL Attorneys",
+  "params": {
+   "last_name": "Garcia",
+   "city": "Miami",
+   "page_size": 5
+  }
+ },
  "github-dataset-collection": {
   "brand": "GitHub",
   "params": {
