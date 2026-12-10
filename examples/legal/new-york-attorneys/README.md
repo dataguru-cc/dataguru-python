@@ -65,7 +65,7 @@ curl "https://api.dataguru.cc/api/v1/new-york/attorneys?last_name=Smith&city=Bro
 ## Related APIs
 
 - [California Attorneys](../../legal/california-attorneys/) (https://dataguru.cc/apis/california-attorneys/)
+- [Florida Attorneys](../../legal/florida-attorneys/) (https://dataguru.cc/apis/florida-attorneys/)
 - [Amazon Product Search](../../e-commerce/amazon-products-search/) (https://dataguru.cc/apis/amazon-products-search/)
 - [PDF to JSON](../../document-processing/pdf-parser/) (https://dataguru.cc/apis/pdf-parser/)
 - [Bulk Resume Parser](../../document-processing/resume-parser/) (https://dataguru.cc/apis/resume-parser/)
-- [Amazon Keyword Search](../../e-commerce/amazon-keyword-search/) (https://dataguru.cc/apis/amazon-keyword-search/)

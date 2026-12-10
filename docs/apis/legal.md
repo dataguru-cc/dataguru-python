@@ -50,6 +50,54 @@ if __name__ == "__main__":
 | `state` | string | no | Two-letter state of the registered address, e.g. CA. |
 | `zip` | string | no | ZIP code or its beginning, e.g. 900. |
 
+## Florida Attorneys API
+
+Search every member of The Florida Bar by bar number, name, firm, city, ZIP or standing. Returns firm, full address, office, cell and fax numbers, email, membership status and eligibility to practise. Refreshed weekly from the Bar's public member directory.
+
+- API page: [https://dataguru.cc/apis/florida-attorneys/](https://dataguru.cc/apis/florida-attorneys/)
+- Endpoint: `GET https://api.dataguru.cc/api/v1/florida/attorneys`
+- Price: $0.001 per record returned ($1.00 per 1,000)
+- Example: [examples/legal/florida-attorneys](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/legal/florida-attorneys)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "florida-attorneys",
+            last_name="Garcia",
+            city="Miami",
+            page_size=5,
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `bar_number` | string | no | Florida Bar number, e.g. 864366. |
+| `city` | string | no | City of the address on file, e.g. Miami. |
+| `firm` | string | no | Part of the firm or organisation name, e.g. Greenberg. |
+| `first_name` | string | no | First name or its beginning. |
+| `last_name` | string | no | Last name or its beginning, e.g. Smi. |
+| `page` | integer | no | Page number (default 1). |
+| `page_size` | integer | no | Results per page, 1-100 (default 20). |
+| `q` | string | no | Free-text search across name, firm and city. |
+| `state` | string | no | Two-letter state of the address on file, e.g. FL or NY. |
+| `status` | string | no | Membership status, e.g. Member in Good Standing, Retired, Inactive. |
+| `zip` | string | no | ZIP code or its beginning, e.g. 331. |
+
 ## New York Attorneys API
 
 Search every attorney registered in New York State by registration number, name, firm location, county, law school or registration status. Returns firm, full address, phone, year admitted, judicial department, law school and current registration status. Refreshed weekly from the official NYS Attorney Registration database.
