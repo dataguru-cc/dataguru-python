@@ -683,6 +683,13 @@
   "brand": "PDF to JSON",
   "file": true
  },
+ "pennsylvania-attorneys": {
+  "brand": "Pennsylvania Attorneys",
+  "params": {
+   "city": "Philadelphia",
+   "page_size": 5
+  }
+ },
  "pitchbook-news-details": {
   "brand": "PitchBook",
   "params": {

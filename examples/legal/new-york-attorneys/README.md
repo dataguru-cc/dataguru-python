@@ -66,6 +66,6 @@ curl "https://api.dataguru.cc/api/v1/new-york/attorneys?last_name=Smith&city=Bro
 
 - [California Attorneys](../../legal/california-attorneys/) (https://dataguru.cc/apis/california-attorneys/)
 - [Florida Attorneys](../../legal/florida-attorneys/) (https://dataguru.cc/apis/florida-attorneys/)
+- [Pennsylvania Attorneys](../../legal/pennsylvania-attorneys/) (https://dataguru.cc/apis/pennsylvania-attorneys/)
 - [Amazon Product Search](../../e-commerce/amazon-products-search/) (https://dataguru.cc/apis/amazon-products-search/)
 - [PDF to JSON](../../document-processing/pdf-parser/) (https://dataguru.cc/apis/pdf-parser/)
-- [Bulk Resume Parser](../../document-processing/resume-parser/) (https://dataguru.cc/apis/resume-parser/)

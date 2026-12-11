@@ -65,6 +65,6 @@ curl "https://api.dataguru.cc/api/v1/florida/attorneys?last_name=Garcia&city=Mia
 
 - [California Attorneys](../../legal/california-attorneys/) (https://dataguru.cc/apis/california-attorneys/)
 - [New York Attorneys](../../legal/new-york-attorneys/) (https://dataguru.cc/apis/new-york-attorneys/)
+- [Pennsylvania Attorneys](../../legal/pennsylvania-attorneys/) (https://dataguru.cc/apis/pennsylvania-attorneys/)
 - [Amazon Product Search](../../e-commerce/amazon-products-search/) (https://dataguru.cc/apis/amazon-products-search/)
 - [PDF to JSON](../../document-processing/pdf-parser/) (https://dataguru.cc/apis/pdf-parser/)
-- [Bulk Resume Parser](../../document-processing/resume-parser/) (https://dataguru.cc/apis/resume-parser/)

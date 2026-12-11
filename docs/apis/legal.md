@@ -146,3 +146,52 @@ if __name__ == "__main__":
 | `state` | string | no | Two-letter state of the registered address, e.g. NY or NJ. |
 | `status` | string | no | Registration status, e.g. Currently registered, Delinquent, Retired. |
 | `zip` | string | no | ZIP code or its beginning, e.g. 100. |
+
+## Pennsylvania Attorneys API
+
+Search every attorney registered in Pennsylvania by attorney ID, name, employer, city, county, ZIP or status. Returns admission date, registration status, employer, address, phone, disciplinary district and whether public discipline exists. Refreshed weekly from the Disciplinary Board's attorney register.
+
+- API page: [https://dataguru.cc/apis/pennsylvania-attorneys/](https://dataguru.cc/apis/pennsylvania-attorneys/)
+- Endpoint: `GET https://api.dataguru.cc/api/v1/pennsylvania/attorneys`
+- Price: $0.001 per record returned ($1.00 per 1,000)
+- Example: [examples/legal/pennsylvania-attorneys](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/legal/pennsylvania-attorneys)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "pennsylvania-attorneys",
+            city="Philadelphia",
+            page_size=5,
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `admission_year` | integer | no | Year admitted in Pennsylvania, e.g. 2015. |
+| `bar_number` | string | no | Pennsylvania attorney ID, e.g. 77706. |
+| `city` | string | no | City of the address on file, e.g. Philadelphia. |
+| `county` | string | no | County of the address on file, e.g. Allegheny. |
+| `firm` | string | no | Part of the employer or firm name, e.g. Dechert. |
+| `first_name` | string | no | First name or its beginning. |
+| `last_name` | string | no | Last name or its beginning, e.g. Smi. |
+| `page` | integer | no | Page number (default 1). |
+| `page_size` | integer | no | Results per page, 1-100 (default 20). |
+| `q` | string | no | Free-text search across name, employer, city and county. |
+| `state` | string | no | Two-letter state of the address on file, e.g. PA or NJ. |
+| `status` | string | no | Registration status, e.g. Active, Inactive, Retired, Administrative Suspension. |
+| `zip` | string | no | ZIP code or its beginning, e.g. 191. |
