@@ -25,7 +25,8 @@ EXAMPLES = ROOT / "examples"
 DOCS_APIS = ROOT / "docs" / "apis"
 CATALOG = "https://api.dataguru.cc/api/v1/product-pages/"
 SITE = "https://dataguru.cc"
-SKIP = {"inspiring-quotes"}  # a free demo endpoint, not worth an example
+SKIP = {"inspiring-quotes",  # a free demo endpoint, not worth an example
+        "disposable-email-check", "disposable-email-check-deep"}  # built-in checks, not a website: no "Scraper API" repo
 
 # Categories that wrap a website (the rest are document parsers).
 NOT_SCRAPED = {"Document Processing"}
