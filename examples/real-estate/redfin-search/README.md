@@ -33,30 +33,72 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "url": "https://example.com/...",
-  "listing_type": "string",
-  "total_results": 0,
+  "query": "Austin",
+  "url": "https://www.redfin.com/city/30818/TX/Austin",
+  "listing_type": "sale",
+  "total_results": 41,
   "results": [
     {
-      "property_id": "1234567890",
-      "url": "https://example.com/...",
+      "property_id": "31929079",
+      "url": "https://www.redfin.com/TX/Austin/12113-Black-Angus-Dr-78727/home/31929079",
+      "price": "$545,000",
+      "price_value": 545000.0,
       "address": {
-        "street_address": "string",
-        "city": "string",
-        "state": "string",
-        "zip_code": "string",
-        "full_address": "string"
+        "street_address": "12113 Black Angus Dr",
+        "city": "Austin",
+        "state": "TX",
+        "zip_code": "78727",
+        "full_address": "12113 Black Angus Dr, Austin, TX 78727"
       },
-      "price": "string",
-      "price_value": 0.0,
-      "property_type": "string",
-      "bedrooms": 0,
-      "bathrooms": 0.0,
-      "square_footage": 0,
+      "property_type": "SingleFamilyResidence",
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "square_footage": 2174,
       "coordinates": {
-        "latitude": 0.0,
-        "longitude": 0.0
+        "latitude": 30.4199931,
+        "longitude": -97.7302909
+      }
+    },
+    {
+      "property_id": "31216100",
+      "url": "https://www.redfin.com/TX/West-Lake-Hills/434-Brady-Ln-78746/home/31216100",
+      "price": "$4,100,000",
+      "price_value": 4100000.0,
+      "address": {
+        "street_address": "434 Brady Ln",
+        "city": "West Lake Hills",
+        "state": "TX",
+        "zip_code": "78746",
+        "full_address": "434 Brady Ln, West Lake Hills, TX 78746"
+      },
+      "property_type": "SingleFamilyResidence",
+      "bedrooms": 5,
+      "bathrooms": 6.0,
+      "square_footage": 4429,
+      "coordinates": {
+        "latitude": 30.2777693,
+        "longitude": -97.7920664
+      }
+    },
+    {
+      "property_id": "31320566",
+      "url": "https://www.redfin.com/TX/Austin/10304-Nolina-Cv-78759/home/31320566",
+      "price": "$1,450,000",
+      "price_value": 1450000.0,
+      "address": {
+        "street_address": "10304 Nolina Cv",
+        "city": "Austin",
+        "state": "TX",
+        "zip_code": "78759",
+        "full_address": "10304 Nolina Cv, Austin, TX 78759"
+      },
+      "property_type": "SingleFamilyResidence",
+      "bedrooms": 5,
+      "bathrooms": 5.0,
+      "square_footage": 4750,
+      "coordinates": {
+        "latitude": 30.4138613,
+        "longitude": -97.7788557
       }
     }
   ],

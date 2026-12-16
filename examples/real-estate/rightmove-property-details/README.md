@@ -34,110 +34,152 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "target": "string",
-  "url": "https://example.com/...",
-  "property_id": "1234567890",
-  "title": "string",
-  "property_type": "string",
-  "description": "string",
-  "key_features": [
-    "string"
-  ],
+  "target": "https://www.rightmove.co.uk/properties/93328365#/?channel=RES_BUY",
+  "url": "https://www.rightmove.co.uk/properties/93328365#/?channel=RES_BUY",
+  "property_id": "93328365",
+  "title": "5 bedroom penthouse",
+  "property_type": "Penthouse",
+  "description": "*Over 5500 SQFT of internal space!* Outstanding penthouse apartment in the iconic Axis Tower development.\nDescriptionSavills are proud to present this exceptional penthouse apartment within the iconic Axis Tower development.Extending to approximately 5,555 sq ft, this remarkable residence is among the largest apartments in Manchester city centre, offering an exceptional level of living and…",
   "address": {
-    "display_address": "string",
-    "outcode": "string",
-    "incode": "string",
-    "uk_country": "string",
-    "latitude": 0.0,
-    "longitude": 0.0
+    "display_address": "Axis Tower, 9 Whitworth Street West, Manchester, Greater Manchester, M1",
+    "outcode": "M1",
+    "incode": "5JB",
+    "uk_country": "England",
+    "latitude": 53.474345,
+    "longitude": -2.248392
   },
   "pricing": {
-    "amount": 0.0,
+    "amount": 3250000.0,
     "currency": "GBP",
-    "display_price": "string",
-    "price_qualifier": "string",
-    "price_per_sqft": 0.0
+    "display_price": "£3,250,000",
+    "price_qualifier": "Guide Price",
+    "price_per_sqft": 585.06
   },
   "specs": {
-    "bedrooms": 0,
-    "bathrooms": 0,
+    "bedrooms": 5,
+    "bathrooms": 5,
     "key_features": [
-      "string"
+      "Exceptional views of the city centre skyline",
+      "Right to park for three parking spaces",
+      "On-site concierge",
+      "High spec/finish throughout",
+      "Over 5500 sqft of living space"
     ]
   },
+  "key_features": [
+    "Exceptional views of the city centre skyline",
+    "Right to park for three parking spaces",
+    "On-site concierge",
+    "High spec/finish throughout",
+    "Over 5500 sqft of living space"
+  ],
   "images": [
     {
-      "url": "https://example.com/...",
-      "caption": "string"
+      "url": "https://media.rightmove.co.uk/property-photo/adf0bdffc/93328365/adf0bdffcfb8ec75817eb47d31d69a22.jpeg",
+      "caption": "External"
+    },
+    {
+      "url": "https://media.rightmove.co.uk/property-photo/a0e5afee2/93328365/a0e5afee2c290b7e8f29f5efdc78f602.jpeg",
+      "caption": "Living Area"
+    },
+    {
+      "url": "https://media.rightmove.co.uk/property-photo/b0951d072/93328365/b0951d0723176807a0ca0f6af327a40a.jpeg",
+      "caption": "Living Area"
     }
   ],
   "floorplans": [
     {
-      "url": "https://example.com/...",
-      "caption": "string"
+      "url": "https://media.rightmove.co.uk/property-floorplan/698b5c861/93328365/698b5c861cfe3e223a103cfd90a59acf.jpeg",
+      "caption": "Floorplan"
+    }
+  ],
+  "virtual_tours": [],
+  "epc_graphs": [
+    {
+      "url": "https://media.rightmove.co.uk/property-epc/e2f628ad9/93328365/e2f628ad976ebc33ec7d468fa7d9cb63.png",
+      "caption": "EPC Rating Graph"
     }
   ],
   "nearest_stations": [
     {
-      "name": "string",
-      "distance_miles": 0.0,
+      "name": "Deansgate Station",
+      "distance_miles": 0.10069209011135608,
       "types": [
-        "string"
+        "NATIONAL_TRAIN"
+      ]
+    },
+    {
+      "name": "Manchester Deansgate-Castlefield Tram Stop",
+      "distance_miles": 0.2252823316578511,
+      "types": [
+        "TRAM"
+      ]
+    },
+    {
+      "name": "Manchester Oxford Road Station",
+      "distance_miles": 0.25664031150417954,
+      "types": [
+        "NATIONAL_TRAIN"
       ]
     }
   ],
-  "agent": {
-    "company_name": "string",
-    "branch_name": "string",
-    "phone": "string",
-    "display_address": "string"
-  },
-  "virtual_tours": [
-    {
-      "url": "https://example.com/...",
-      "caption": "string"
-    }
-  ],
-  "epc_graphs": [
-    {
-      "url": "https://example.com/...",
-      "caption": "string"
-    }
-  ],
-  "listing_history": "string",
   "neighbourhood": {
     "assigned_schools": [
       {
-        "name": "string",
-        "distance_miles": 0.0,
-        "type": "string",
-        "phase": "string",
-        "gender": "string",
-        "rating": "string",
-        "rating_body": "string"
+        "name": "St Philip's Church of England Primary School",
+        "distance_miles": 0.4,
+        "type": "State",
+        "phase": "Voluntary aided school",
+        "gender": "Mixed",
+        "rating": "Good",
+        "rating_body": "UNKNOWN"
+      },
+      {
+        "name": "Crown Street Primary School",
+        "distance_miles": 0.34,
+        "type": "State",
+        "phase": "Free schools",
+        "gender": "Mixed",
+        "rating": "No Rating Available",
+        "rating_body": "UNKNOWN"
       }
     ],
     "shopping_and_markets": [
-      "string"
+      "Exceptional views of the city centre skyline",
+      "Right to park for three parking spaces",
+      "The scale of the accommodation, combined with a well-considered layout and high quality finishes, creates a home rarely available within the city centre market"
     ],
     "transport_links": [
       {
-        "name": "string",
-        "distance_miles": 0.0,
+        "name": "Deansgate Station",
+        "distance_miles": 0.10069209011135608,
         "types": [
-          "string"
+          "NATIONAL_TRAIN"
+        ]
+      },
+      {
+        "name": "Manchester Deansgate-Castlefield Tram Stop",
+        "distance_miles": 0.2252823316578511,
+        "types": [
+          "TRAM"
         ]
       }
     ]
   },
-  "regional_property": {
-    "tenure": "string",
-    "years_remaining": 0,
-    "council_tax_band": "string",
-    "annual_ground_rent": 0.0,
-    "annual_service_charge": 0.0
+  "agent": {
+    "company_name": "Savills",
+    "branch_name": "Savills, Manchester",
+    "phone": "+1 555-0100",
+    "display_address": "50 Bridge Street, Manchester,\r\nM3 3BW"
   },
-  "error": "string",
+  "listing_history": "Added on 18/09/2026",
+  "regional_property": {
+    "tenure": "Leasehold",
+    "years_remaining": 117,
+    "council_tax_band": "H",
+    "annual_ground_rent": 3202,
+    "annual_service_charge": 29857.6
+  },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

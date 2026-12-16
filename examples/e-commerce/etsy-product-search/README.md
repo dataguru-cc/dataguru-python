@@ -34,31 +34,75 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "location": "string",
-  "returned_results": 0,
+  "query": "leather duffle bag",
+  "location": "US",
+  "returned_results": 12,
   "results": [
     {
-      "listing_id": "1234567890",
-      "title": "string",
-      "url": "https://example.com/...",
+      "listing_id": "4480876782",
+      "title": "Personalized Gift for Him Leather Duffle Bag & Toiletry Bag and Luggage Tag Set",
+      "url": "https://www.etsy.com/listing/4480876782/personalized-gift-for-him-leather-duffle",
       "price": {
-        "current_price": 0.0,
-        "original_price": 0.0,
-        "discount_percent": 0,
+        "current_price": 140,
+        "original_price": 350,
+        "discount_percent": 60,
         "currency": "USD",
-        "currency_symbol": "string"
+        "currency_symbol": "$"
       },
-      "shop_rating": 0.0,
-      "shop_review_count": 0,
-      "shop_name": "string",
-      "shop_id": "1234567890",
-      "image": "string",
+      "shop_rating": 4.7,
+      "shop_review_count": 5700,
+      "shop_name": "IlgarLeather",
+      "shop_id": "32655831",
+      "image": "https://i.etsystatic.com/32655831/r/il/edc0ca/7911819871/il_255x319.7911819871_p66v.jpg",
       "badges": [
-        "string"
+        "Popular now"
       ],
-      "free_shipping": false,
-      "sponsored": false
+      "free_shipping": true,
+      "sponsored": true
+    },
+    {
+      "listing_id": "841622531",
+      "title": "Personalized Mens Travel Bag, Full Grain Leather Duffel Bag, Monogrammed Duffle Bag, Weekend Luggage Bag,Unique Christmas Gifts,Carry-on Bag",
+      "url": "https://www.etsy.com/listing/841622531/personalized-mens-travel-bag-full-grain",
+      "price": {
+        "current_price": 158.9,
+        "original_price": 317.8,
+        "discount_percent": 50,
+        "currency": "USD",
+        "currency_symbol": "$"
+      },
+      "shop_rating": 4.8,
+      "shop_review_count": 2100,
+      "shop_name": "EchoLeatherShop",
+      "shop_id": "18172200",
+      "image": "https://i.etsystatic.com/18172200/r/il/277704/2421917398/il_255x319.2421917398_dlhq.jpg",
+      "badges": [
+        "Bestseller"
+      ],
+      "free_shipping": true,
+      "sponsored": true
+    },
+    {
+      "listing_id": "1059332803",
+      "title": "Leather Duffle Bag, Large Travel Bag, Mens Leather Weekend Bag, Personalized Outdoor Bag, Holdall Bag, Groomsmen Gift Bag",
+      "url": "https://www.etsy.com/listing/1059332803/leather-duffle-bag-large-travel-bag-mens",
+      "price": {
+        "current_price": 80,
+        "original_price": 200,
+        "discount_percent": 60,
+        "currency": "USD",
+        "currency_symbol": "$"
+      },
+      "shop_rating": 4.8,
+      "shop_review_count": 18500,
+      "shop_name": "CKRLeather",
+      "shop_id": "19785539",
+      "image": "https://i.etsystatic.com/19785539/r/il/75dc4b/3214461818/il_255x319.3214461818_c2jk.jpg",
+      "badges": [
+        "Etsy’s Pick"
+      ],
+      "free_shipping": true,
+      "sponsored": true
     }
   ],
   "_metadata": {

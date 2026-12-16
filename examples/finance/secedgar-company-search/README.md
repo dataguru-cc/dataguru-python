@@ -33,25 +33,46 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "total_results": 0,
-  "returned_results": 0,
+  "query": "apple",
+  "total_results": 231,
+  "returned_results": 20,
   "results": [
     {
-      "cik": "string",
-      "name": "string",
+      "cik": "0000320193",
+      "name": "Apple Inc.",
       "tickers": [
-        "string"
+        "AAPL"
       ],
       "exchanges": [
-        "string"
+        "Nasdaq"
       ],
-      "state": "string",
-      "url": "https://example.com/...",
-      "filings_url": "https://example.com/..."
+      "state": "",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=320193",
+      "filings_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&owner=include"
+    },
+    {
+      "cik": "0001418121",
+      "name": "Apple Hospitality REIT, Inc.",
+      "tickers": [
+        "APLE"
+      ],
+      "exchanges": [
+        "NYSE"
+      ],
+      "state": "",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=1418121",
+      "filings_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001418121&owner=include"
+    },
+    {
+      "cik": "0000903042",
+      "name": "APPLEBAUM EUGENE",
+      "tickers": [],
+      "exchanges": [],
+      "state": "MI",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=903042",
+      "filings_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000903042&owner=include"
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

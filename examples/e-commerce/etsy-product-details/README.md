@@ -33,73 +33,110 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "listing_id": "1234567890",
-  "title": "string",
-  "url": "https://example.com/...",
-  "location": "string",
-  "description": "string",
+  "listing_id": "4480876782",
+  "title": "Personalized Gift for Him Leather Duffle Bag & Toiletry Bag and Luggage Tag Set",
+  "url": "https://www.etsy.com/listing/4480876782/personalized-gift-for-him-leather-duffle",
+  "description": "Personalized Gift for Him Leather Duffle Bag & Toiletry Bag and Luggage Tag Combo Set\n\nBest Gift Set for Graduation, Groomsmen, Fathers day, Mothers Day, Birthday, Anniversary, Valentines Day, Wedding, Christmas\n\nDuffle Bag Size: 21 x 11 x 11 inches\n\nToiletry Bag Size: 9.5 x 4.5 x 4.5 inches\n\nLuggage Tag\n\nPersonalization:We can engrave initials, names and logo\nYou can chose one of the our…",
   "price": {
-    "current_price": 0.0,
-    "min_price": 0.0,
-    "max_price": 0.0,
-    "original_price": 0.0,
-    "discount_percent": 0,
+    "current_price": 140,
+    "min_price": 140,
+    "max_price": 160,
+    "original_price": 350,
+    "discount_percent": 60,
     "currency": "USD"
   },
-  "availability": "string",
-  "quantity_available": 0.0,
-  "rating": 0.0,
-  "review_count": 0.0,
-  "category": "string",
+  "availability": "in_stock",
+  "quantity_available": 1804,
+  "rating": 4.5,
+  "review_count": 43,
+  "category": "Bags & Purses < Luggage & Travel < Duffel Bags",
   "breadcrumbs": [
-    "string"
+    "Bags & Purses",
+    "Luggage & Travel",
+    "Duffel Bags"
   ],
   "materials": [
-    "string"
+    "Leather",
+    "Cowhide",
+    "Brass"
   ],
   "images": [
-    "string"
+    "https://i.etsystatic.com/32655831/r/il/edc0ca/7911819871/il_fullxfull.7911819871_p66v.jpg",
+    "https://i.etsystatic.com/32655831/r/il/a9132e/7863857748/il_fullxfull.7863857748_6966.jpg",
+    "https://i.etsystatic.com/32655831/r/il/a01779/7863856628/il_fullxfull.7863856628_e9yc.jpg",
+    "https://i.etsystatic.com/32655831/r/il/7e9a81/8826001668/il_fullxfull.8826001668_k54l.jpg",
+    "https://i.etsystatic.com/32655831/r/il/c719a2/7863856632/il_fullxfull.7863856632_cil6.jpg"
   ],
   "variations": [
     {
-      "name": "string",
+      "name": "Primary color",
       "options": [
         {
-          "value": "string",
+          "value": "Black",
+          "sold_out": true
+        },
+        {
+          "value": "Dark Brown",
+          "sold_out": true
+        }
+      ]
+    },
+    {
+      "name": "Personalization",
+      "options": [
+        {
+          "value": "No Personalization ($140.00)",
+          "sold_out": false
+        },
+        {
+          "value": "Add Personalization ($160.00)",
           "sold_out": false
         }
       ]
     }
   ],
   "shipping": {
-    "cost": 0.0,
+    "cost": 0,
     "currency": "USD",
-    "ships_from": "string",
-    "ships_to": "string",
-    "handling_days_min": 0.0,
-    "handling_days_max": 0.0,
-    "transit_days_min": 0.0,
-    "transit_days_max": 0.0
+    "ships_from": "US",
+    "ships_to": "US",
+    "handling_days_min": null,
+    "handling_days_max": null,
+    "transit_days_min": null,
+    "transit_days_max": null
   },
   "shop": {
-    "name": "string",
-    "shop_id": "1234567890",
-    "url": "https://example.com/...",
-    "logo": "string",
-    "rating": 0.0,
-    "review_count": 0,
-    "sales": 0,
+    "name": "IlgarLeather",
+    "shop_id": "32655831",
+    "url": "https://www.etsy.com/shop/IlgarLeather",
+    "logo": "https://i.etsystatic.com/32655831/r/isla/0bb0ba/57259428/isla_500x500.57259428_35sqlh32.jpg",
+    "rating": 4.7,
+    "review_count": 5700,
+    "sales": 20300,
     "star_seller": false
   },
-  "listed_on": "string",
+  "listed_on": "Dec 14, 2026",
   "reviews": [
     {
-      "rating": 0.0,
-      "date": "2026-01-01T12:00:00Z",
-      "author": "string",
-      "text": "string"
+      "rating": 5,
+      "date": "2026-12-15",
+      "author": "Jeremy Fare",
+      "text": "Very nice quality, arrived quickly"
+    },
+    {
+      "rating": 5,
+      "date": "2026-12-12",
+      "author": "Raineisha Warren",
+      "text": "Arrived super fast and great quality"
+    },
+    {
+      "rating": 5,
+      "date": "2026-12-12",
+      "author": "Deborah S Boone",
+      "text": "I highly recommend this store and this product. The owners are courteous, the quality of the item is high, and the delivery time was unexpectedly short. I bought this item, personalized, for my grandson for Christmas. I know that he is going to love it."
     }
   ],
+  "location": "US",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

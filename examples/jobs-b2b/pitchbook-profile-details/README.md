@@ -32,130 +32,240 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "url": "https://example.com/...",
-  "pitchbook_id": "1234567890",
-  "profile_kind": "string",
-  "name": "string",
-  "logo": "string",
-  "description": "string",
-  "overview": {},
-  "website": "string",
-  "social_links": {},
+  "url": "https://pitchbook.com/profiles/company/54782-29",
+  "pitchbook_id": "54782-29",
+  "profile_kind": "company",
+  "name": "Stripe",
+  "logo": "https://image.pitchbook.com/myiyrcWQFQ4FmsDfgLyHzNw9QYK1769706917290_200x200",
+  "description": "Developer of an online financial infrastructure platform designed to accept payments, grow revenue, and accelerate new business opportunities. The company offers a developer-centric, API-driven payments platform that simplifies payment infrastructure complexity and provides a suite of ancillary commerce enablement and financial services products, enabling companies to accept payments, send…",
+  "overview": {
+    "year_founded": "2010",
+    "status": "Private",
+    "employees": "10,000",
+    "latest_deal_type": "Debt",
+    "latest_deal_amount": "$418K",
+    "investors": "166"
+  },
+  "website": "http://www.stripe.com",
+  "social_links": {
+    "linkedin": "https://www.linkedin.com/company/stripe",
+    "x": "https://twitter.com/stripe",
+    "facebook": "https://www.facebook.com/StripeHQ"
+  },
   "verticals": [
-    "string"
+    "SaaS",
+    "Artificial Intelligence & Machine Learning",
+    "FinTech",
+    "Mobile"
   ],
   "corporate_office": [
-    "string"
+    "354 Oyster Point Boulevard",
+    "South San Francisco, CA 94080",
+    "United States"
   ],
-  "phone": "string",
+  "phone": null,
   "address": {
-    "street": "string",
-    "city": "string",
-    "region": "string",
-    "postal_code": "string",
-    "country": "string"
+    "street": "354 Oyster Point Boulevard",
+    "city": "South San Francisco",
+    "region": "California",
+    "postal_code": "94080",
+    "country": "United States"
   },
-  "general_information": {},
+  "general_information": {
+    "formerly_known_as": "DevPayments, HGSC, SlashDevSlashFinance",
+    "ownership_status": "Privately Held (backing)",
+    "financing_status": "Venture Capital-Backed",
+    "primary_industry": "Other Financial Services",
+    "other_industries": "Financial Software"
+  },
   "funding_rounds": {
-    "total": 0,
+    "total": 10,
     "items": [
       {
-        "profile_url": "https://example.com/..."
+        "deal_type": "30. Debt - General",
+        "date": null,
+        "amount": "$418K",
+        "raised_to_date": null,
+        "post_val": null,
+        "status": "Completed",
+        "stage": "Profitable",
+        "profile_url": null
+      },
+      {
+        "deal_type": "22. Later Stage VC",
+        "date": "08-Jan-2024",
+        "amount": null,
+        "raised_to_date": "$9.7B",
+        "post_val": null,
+        "status": "Completed",
+        "stage": "Generating Revenue",
+        "profile_url": null
       }
     ]
   },
   "competitors": {
-    "total": 0,
+    "total": 120,
     "items": [
       {
-        "profile_url": "https://example.com/..."
-      }
-    ]
-  },
-  "investors": {
-    "total": 0,
-    "items": [
+        "company_name": "Payscout",
+        "financing_status": "Venture Capital-Backed",
+        "location": "Sherman Oaks, CA",
+        "employees": null,
+        "total_raised": null,
+        "last_financing_date_type": null,
+        "last_financing_amount": null,
+        "profile_url": "https://pitchbook.com/profiles/company/96534-82"
+      },
       {
-        "profile_url": "https://example.com/..."
-      }
-    ]
-  },
-  "investments": {
-    "total": 0,
-    "items": [
-      {
-        "profile_url": "https://example.com/..."
-      }
-    ]
-  },
-  "affiliates": {
-    "total": 0,
-    "items": [
-      {
-        "profile_url": "https://example.com/..."
+        "company_name": "Matchmove",
+        "financing_status": "Venture Capital-Backed",
+        "location": "Singapore, Singapore",
+        "employees": null,
+        "total_raised": null,
+        "last_financing_date_type": null,
+        "last_financing_amount": null,
+        "profile_url": "https://pitchbook.com/profiles/company/89601-85"
       }
     ]
   },
   "patents": {
-    "total": 0,
+    "total": 5,
     "items": [
       {
-        "profile_url": "https://example.com/..."
+        "publication_id": "US-12725150-B1",
+        "patent_title": "Systems and methods for controlling execution of operations across services distributed in networked environments via network operation protocols",
+        "status": "Active",
+        "first_filing_date": "10-Dec-2025",
+        "technology_cpc": null,
+        "citations": null,
+        "profile_url": null
+      },
+      {
+        "publication_id": "US-20260300467-A1",
+        "patent_title": "Systems and methods for configuration of execution of authorization processes for access to a distributed service system",
+        "status": "Pending",
+        "first_filing_date": "31-Mar-2025",
+        "technology_cpc": "G06F21/44",
+        "citations": null,
+        "profile_url": null
       }
     ]
   },
-  "exits": {
-    "total": 0,
+  "investors": {
+    "total": 166,
     "items": [
       {
-        "profile_url": "https://example.com/..."
+        "investor_name": "Irving Investors",
+        "investor_type": "Growth/Expansion",
+        "holding": "Minority",
+        "investor_since": null,
+        "participating_rounds": null,
+        "profile_url": null
+      },
+      {
+        "investor_name": "Robinhood Ventures (Menlo Park)",
+        "investor_type": "Venture Capital",
+        "holding": "Minority",
+        "investor_since": null,
+        "participating_rounds": null,
+        "profile_url": null
       }
     ]
   },
-  "funds": {
-    "total": 0,
+  "investments": {
+    "total": 137,
     "items": [
       {
-        "profile_url": "https://example.com/..."
+        "company_name": "ArchAstro",
+        "deal_date": "30-Nov-2026",
+        "deal_type": "Merger/Acquisition",
+        "deal_size": null,
+        "industry": "Business/Productivity Software",
+        "lead_partner": null,
+        "profile_url": "https://pitchbook.com/profiles/company/1505162-08"
+      },
+      {
+        "company_name": "OpenRouter",
+        "deal_date": "10-Nov-2026",
+        "deal_type": "Merger/Acquisition",
+        "deal_size": null,
+        "industry": "Business/Productivity Software",
+        "lead_partner": null,
+        "profile_url": "https://pitchbook.com/profiles/company/593134-93"
       }
     ]
   },
-  "co_investors": {
-    "total": 0,
+  "affiliates": {
+    "total": 20,
     "items": [
       {
-        "profile_url": "https://example.com/..."
-      }
-    ]
-  },
-  "benchmark": {
-    "total": 0,
-    "items": [
+        "name": "ArchAstro",
+        "industry": null,
+        "location": "Seattle, WA",
+        "year_founded": "2026",
+        "profile_url": "https://pitchbook.com/profiles/company/1505162-08"
+      },
       {
-        "profile_url": "https://example.com/..."
+        "name": "OpenRouter",
+        "industry": null,
+        "location": "New York, NY",
+        "year_founded": "2023",
+        "profile_url": "https://pitchbook.com/profiles/company/593134-93"
       }
     ]
   },
   "related_news": [
     {
-      "title": "string",
-      "summary": "string",
-      "date": "2026-01-01T12:00:00Z",
-      "url": "https://example.com/...",
-      "image": "string"
+      "title": "Stripe’s $7B+ OpenRouter deal signals shift to AI plumbing",
+      "summary": "With its latest AI acquisition, Stripe is proving the fintech AI playbook is all about owning the infrastructure stack.",
+      "date": "Aug 19, 2026",
+      "url": "https://pitchbook.com/news/articles/stripes-openrouter-deal-shift-to-ai-plumbing",
+      "image": "https://pitchbook.brightspotcdn.com/52/45/bf6a20254db08fb6318674915994/gettyimages-1322377127.jpg"
+    },
+    {
+      "title": "Stripe and Advent's bid for PayPal is not irresistible",
+      "summary": "The bid values the business at 7x EBITDA, less than has been paid for weaker payments businesses.",
+      "date": "Jul 15, 2026",
+      "url": "https://pitchbook.com/news/articles/stripe-and-advents-bid-for-paypal-is-not-irresistible",
+      "image": "https://pitchbook.brightspotcdn.com/aa/77/29d94a3640cd935f0949763e4411/gettyimages-2262985909.jpg"
+    },
+    {
+      "title": "The world's most valuable VC-backed companies",
+      "summary": "The PitchBook 100 is a ranking of the highest-valued venture-capital-backed companies along with recent secondary pricing data",
+      "date": "Oct 2, 2026",
+      "url": "https://pitchbook.com/news/articles/pitchbook-100-most-valuable-vc-backed-startup-companies",
+      "image": "https://pitchbook.brightspotcdn.com/6d/d3/45ba2ea44a78ad4900e1d24a9dd1/data-tools-vcunicorns-euro-header-image.png"
     }
   ],
   "related_research": [
     {
-      "title": "string",
-      "date": "2026-01-01T12:00:00Z",
-      "url": "https://example.com/..."
+      "title": "AI Report: Fundraising Surpasses $500 Billion in 2026, a New Record",
+      "date": "November 4, 2026",
+      "url": "https://pitchbook.com/news/reports/q3-2026-ai-report-fundraising-surpasses-500-billion-in-2026-a-new-record"
+    },
+    {
+      "title": "Fintech Report: A Selective Investment Environment Favoring AI-Native Bets",
+      "date": "October 22, 2026",
+      "url": "https://pitchbook.com/news/reports/q3-2026-fintech-report-a-selective-investment-environment-favoring-ai-native-bets"
+    },
+    {
+      "title": "Enterprise SaaS Report: VC Funding Rebounds Beneath Quarter's Headline Decline",
+      "date": "August 3, 2026",
+      "url": "https://pitchbook.com/news/reports/q2-2026-enterprise-saas-report-vc-funding-rebounds-beneath-quarters-headline-decline"
     }
   ],
   "faqs": [
     {
-      "question": "string",
-      "answer": "string"
+      "question": "When was Stripe founded?",
+      "answer": "Stripe was founded in 2010."
+    },
+    {
+      "question": "Where is Stripe headquartered?",
+      "answer": "Stripe is headquartered in South San Francisco, CA."
+    },
+    {
+      "question": "What is the size of Stripe?",
+      "answer": "Stripe has 10,000 total employees."
     }
   ],
   "_metadata": {

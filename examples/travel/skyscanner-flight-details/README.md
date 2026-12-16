@@ -34,47 +34,91 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "origin": "string",
-  "destination": "string",
-  "heading": "string",
-  "url": "https://example.com/...",
+  "query": "DXB",
+  "origin": "DXB",
+  "destination": "LHR",
+  "heading": "Cheap Flights from Dubai (DXB) to London Heathrow (LHR)",
+  "url": "https://www.skyscanner.net/routes/dxb/lhr/",
   "route_stats": {
-    "cheapest_flight_found": "string",
-    "cheapest_month_to_fly": "string",
-    "average_flight_time": "string",
-    "most_popular_airline": "string",
-    "average_flights_per_week": "string"
+    "cheapest_flight_found": "£147",
+    "cheapest_month_to_fly": "February",
+    "average_flight_time": "8 hrs",
+    "most_popular_airline": "Emirates",
+    "average_flights_per_week": "224"
   },
   "direct_airlines": [
-    "string"
+    "Emirates",
+    "British Airways",
+    "Virgin Atlantic",
+    "Ryanair",
+    "easyJet"
   ],
-  "total_matched": 0,
+  "total_deals_scraped": 16,
   "primary_flight": {
-    "airline": "string",
-    "price": "string",
-    "departure_date": "2026-01-01T12:00:00Z",
-    "stops": "string",
-    "outbound": "string",
-    "booking_url": "https://example.com/..."
+    "airline": "Royal Air Maroc",
+    "price": "£147",
+    "departure_date": "Tue, 16 Feb",
+    "stops": "1 stop",
+    "outbound": "indirect flight with Royal Air Maroc, departs from Dubai on Tue, 16 Feb, arriving in London Heathrow",
+    "booking_url": "https://www.skyscanner.net/transport/flights/DXB/LHR/20270216?locale=en-GB&market=UK&currency=GBP&priceSourceId=taps-taps&priceTrace=%7Bbl%7D%3A202612131854%2AI%2ADXB%2ALHR%2A20270216%2Actuk%2AAT&pq_prevCurrency=GBP&pq_prevPrice=147"
   },
+  "airline_matched": true,
   "booking_contact": {
-    "airline": "string",
-    "official_website": "https://example.com/...",
-    "booking_url": "https://example.com/...",
-    "customer_support": "string"
+    "airline": "Royal Air Maroc",
+    "official_website": "https://www.google.com/search?q=Royal+Air+Maroc+official+website",
+    "booking_url": "https://www.google.com/search?q=Book+Royal+Air+Maroc+flight+ticket",
+    "customer_support": "Check official website"
   },
-  "matched_flights": [
+  "flights": [
     {
-      "airline": "string",
-      "price": "string",
-      "departure_date": "2026-01-01T12:00:00Z",
-      "stops": "string",
-      "outbound": "string",
-      "booking_url": "https://example.com/..."
+      "airline": "Royal Air Maroc",
+      "price": "£147",
+      "departure_date": "Tue, 16 Feb",
+      "stops": "1 stop",
+      "outbound": "indirect flight with Royal Air Maroc, departs from Dubai on Tue, 16 Feb, arriving in London Heathrow",
+      "booking_url": "https://www.skyscanner.net/transport/flights/DXB/LHR/20270216?locale=en-GB&market=UK&currency=GBP&priceSourceId=taps-taps&priceTrace=%7Bbl%7D%3A202612131854%2AI%2ADXB%2ALHR%2A20270216%2Actuk%2AAT&pq_prevCurrency=GBP&pq_prevPrice=147"
+    },
+    {
+      "airline": "Royal Air Maroc",
+      "price": "£148",
+      "departure_date": "Fri, 23 Apr",
+      "stops": "1 stop",
+      "outbound": "indirect flight with Royal Air Maroc, departs from Dubai on Fri, 23 Apr, arriving in London Heathrow",
+      "booking_url": "https://www.skyscanner.net/transport/flights/DXB/LHR/20270423?locale=en-GB&market=UK&currency=GBP&priceSourceId=taps-taps&priceTrace=%7Bbl%7D%3A202612082136%2AI%2ADXB%2ALHR%2A20270423%2Actuk%2AAT&pq_prevCurrency=GBP&pq_prevPrice=148"
+    },
+    {
+      "airline": "Royal Air Maroc",
+      "price": "£148",
+      "departure_date": "Tue, 12 Oct",
+      "stops": "1 stop",
+      "outbound": "indirect flight with Royal Air Maroc, departs from Dubai on Tue, 12 Oct, arriving in London Heathrow",
+      "booking_url": "https://www.skyscanner.net/transport/flights/DXB/LHR/20271012?locale=en-GB&market=UK&currency=GBP&priceSourceId=taps-taps&priceTrace=%7Bbl%7D%3A202612131640%2AI%2ADXB%2ALHR%2A20271012%2Aoojo%2AAT&pq_prevCurrency=GBP&pq_prevPrice=148"
     }
   ],
-  "error": "string",
+  "alternative_airports": [
+    {
+      "airport": "London City",
+      "price": "£200",
+      "url": "https://www.skyscanner.net/transport/flights/DXB/LCY/20270202?locale=en-GB&market=UK&currency=GBP&priceSourceId=taps-taps&priceTrace=%7Bbl%7D%3A202612122131%2AI%2ADXB%2ALCY%2A20270202%2Amtuk%2AVF&pq_prevCurrency=GBP&pq_prevPrice=200"
+    },
+    {
+      "airport": "London Heathrow",
+      "price": "£147",
+      "url": "https://www.skyscanner.net/transport/flights/DXB/LHR/20270216?locale=en-GB&market=UK&currency=GBP&priceSourceId=taps-taps&priceTrace=%7Bbl%7D%3A202612131854%2AI%2ADXB%2ALHR%2A20270216%2Actuk%2AAT&pq_prevCurrency=GBP&pq_prevPrice=147"
+    },
+    {
+      "airport": "London Gatwick",
+      "price": "£119",
+      "url": "https://www.skyscanner.net/transport/flights/DXB/LGW/20271020?locale=en-GB&market=UK&currency=GBP&priceSourceId=taps-taps&priceTrace=%7Bbl%7D%3A202612131640%2AI%2ADXB%2ALGW%2A20271020%2Awauk%2AXQ&pq_prevCurrency=GBP&pq_prevPrice=119"
+    }
+  ],
+  "travel_faqs": [
+    "How much are return flights from Dubai to London Heathrow?",
+    "How long does it take to fly from Dubai to London Heathrow?",
+    "Which airlines fly direct from Dubai to London Heathrow?",
+    "How many flights are there a week from Dubai to London Heathrow?",
+    "When is the cheapest time to fly from Dubai to London Heathrow?"
+  ],
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

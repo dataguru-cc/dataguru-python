@@ -34,31 +34,75 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "total_results": 0,
-  "returned_results": 0,
-  "matched_category": "string",
+  "query": "sofa",
+  "total_results": 240247,
+  "returned_results": 24,
+  "matched_category": "Sofas & Couches",
   "results": [
     {
-      "product_id": "1234567890",
-      "title": "string",
-      "brand": "string",
-      "url": "https://example.com/...",
+      "product_id": "W009315804",
+      "title": "Perdue 81.5\" Velvet Square Arm Convertible Sofa",
+      "brand": "Mercury Row®",
+      "url": "https://www.wayfair.com/furniture/pdp/mercury-row-perdue-815-velvet-square-arm-convertible-sofa-w009315804.html",
       "price": {
-        "current_price": 0.0,
-        "regular_price": 0.0,
+        "current_price": 359.99,
+        "regular_price": 659.99,
         "currency": "USD"
       },
       "rating": {
-        "average_rating": 0.0,
-        "review_count": 0
+        "average_rating": 4.41,
+        "review_count": 25752
       },
-      "image": "string",
-      "badge": "string",
-      "options": "string",
-      "shipping": "string",
-      "delivery_estimate": "string",
-      "stock_message": "string",
+      "image": "https://assets.wfcdn.com/im/38717734/resize-h400-w400%5Ecompr-r85/2751/275148167/Perdue+81.5%22+Velvet+Square+Arm+Convertible+Sofa.jpg",
+      "badge": "Sale",
+      "options": "7 Colors",
+      "shipping": "FREE 1-Day Delivery",
+      "delivery_estimate": "Get it Tomorrow",
+      "stock_message": "311 Left in Stock",
+      "sponsored": false
+    },
+    {
+      "product_id": "W110562316",
+      "title": "Oliver 3-Person Sofa",
+      "brand": "Ebern Designs",
+      "url": "https://www.wayfair.com/furniture/pdp/ebern-designs-oliver-3-person-sofa-w110562316.html",
+      "price": {
+        "current_price": 479.99,
+        "regular_price": 699.99,
+        "currency": "USD"
+      },
+      "rating": {
+        "average_rating": 4.4,
+        "review_count": 2706
+      },
+      "image": "https://assets.wfcdn.com/im/49910830/resize-h400-w400%5Ecompr-r85/2733/273390357/Oliver+3-Person+Sofa.jpg",
+      "badge": "Holiday Deal Week",
+      "options": "15 Colors",
+      "shipping": "FREE 3-Day Delivery",
+      "delivery_estimate": "Get it by Fri, Dec 18",
+      "stock_message": "604 Left in Stock",
+      "sponsored": false
+    },
+    {
+      "product_id": "W004081673",
+      "title": "Bridgeview Leather Mid Century Modern Upholstered Square Arm Sofa or Loveseat",
+      "brand": "George Oliver",
+      "url": "https://www.wayfair.com/furniture/pdp/george-oliver-bridgeview-leather-mid-century-modern-upholstered-square-arm-sofa-or-loveseat-w004081673.html",
+      "price": {
+        "current_price": 359.99,
+        "regular_price": 699.0,
+        "currency": "USD"
+      },
+      "rating": {
+        "average_rating": 4.31,
+        "review_count": 1590
+      },
+      "image": "https://assets.wfcdn.com/im/05583791/resize-h400-w400%5Ecompr-r85/4242/424223157/Bridgeview+Leather+Mid+Century+Modern+Upholstered+Square+Arm+Sofa+or+Loveseat.jpg",
+      "badge": "Holiday Deal Week",
+      "options": "9 Colors, 2 Sizes",
+      "shipping": "FREE 2-Day Delivery",
+      "delivery_estimate": "Get it by Thu, Dec 17",
+      "stock_message": "336 Left in Stock",
       "sponsored": false
     }
   ],

@@ -33,24 +33,50 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "total_results": 0,
-  "returned_results": 0,
-  "search_url": "https://example.com/...",
+  "query": "bp",
+  "total_results": 6878,
+  "returned_results": 20,
+  "search_url": "https://find-and-update.company-information.service.gov.uk/search/companies?q=bp",
   "results": [
     {
-      "position": 0,
-      "company_number": "string",
-      "name": "string",
-      "url": "https://example.com/...",
-      "description": "string",
-      "incorporated_on": "string",
-      "dissolved_on": "string",
+      "company_number": "SC725848",
+      "name": "ABERDEEN CITY ENERGY LIMITED",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/SC725848",
+      "description": "SC725848 - Incorporated on 10 March 2022",
+      "incorporated_on": "10 March 2022",
+      "dissolved_on": null,
       "dissolved": false,
-      "address": "string",
+      "address": "C/O Johnston Carmichael Bishop's Court, 29 Albyn Place, Aberdeen, Aberdeenshire, Scotland, AB10 1YL",
       "matching_previous_names": [
-        "string"
-      ]
+        "BP ABERDEEN HYDROGEN ENERGY LIMITED"
+      ],
+      "position": 1
+    },
+    {
+      "company_number": "10041931",
+      "name": "ASHTEAD TECHNOLOGY MIDCO LIMITED",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/10041931",
+      "description": "10041931 - Incorporated on 3 March 2016",
+      "incorporated_on": "3 March 2016",
+      "dissolved_on": null,
+      "dissolved": false,
+      "address": "1 Gateshead Close, Sunderland Road, Sandy, Bedfordshire, England, SG19 1RS",
+      "matching_previous_names": [
+        "BP INV2 PLEDGECO LTD"
+      ],
+      "position": 2
+    },
+    {
+      "company_number": "12098424",
+      "name": "BP ABSTRACT SOFTWARE PROJECTS LTD",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/12098424",
+      "description": "12098424 - Dissolved on 22 September 2026",
+      "incorporated_on": null,
+      "dissolved_on": "22 September 2026",
+      "dissolved": true,
+      "address": "134 Swarcliffe Avenue, Leeds, England, LS14 5NH",
+      "matching_previous_names": [],
+      "position": 4
     }
   ],
   "_metadata": {

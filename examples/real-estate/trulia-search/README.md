@@ -33,38 +33,119 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "url": "https://example.com/...",
-  "listing_type": "string",
-  "total_results": 0,
+  "query": "Austin, TX",
+  "url": "https://www.trulia.com/for_sale/Austin,TX/",
+  "listing_type": "sale",
+  "total_results": 40,
   "results": [
     {
-      "zpid": "1234567890",
-      "url": "https://example.com/...",
-      "title": "string",
+      "zpid": "67391713",
+      "url": "https://www.trulia.com/home/10221-signal-hill-rd-austin-tx-78737-67391713",
+      "title": "10221 Signal Hill Rd, Austin, TX 78737",
       "address": {
-        "street_address": "string",
-        "city": "string",
-        "state": "string",
-        "zip_code": "string",
-        "full_address": "string"
+        "street_address": "10221 Signal Hill Rd",
+        "city": "Austin",
+        "state": "TX",
+        "zip_code": "78737",
+        "full_address": "10221 Signal Hill Rd, Austin, TX 78737"
       },
-      "price": "string",
-      "price_value": 0.0,
+      "price": "$559,000",
+      "price_value": 559000,
       "currency": "USD",
-      "price_per_square_foot": "string",
-      "property_type": "string",
-      "bedrooms": "string",
-      "bathrooms": "string",
-      "square_footage": "string",
-      "lot_size": "string",
+      "price_per_square_foot": "$417/sqft",
+      "property_type": "SINGLE_FAMILY_HOME",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "square_footage": "1,338 sqft",
+      "lot_size": "1.09 acres",
       "tags": [
-        "string"
+        "NEW - 17 HRS AGO",
+        "FORECLOSURE",
+        "BANK OWNED",
+        "3D VIEW",
+        "1.09 ACRES"
       ],
-      "primary_photo": "https://example.com/...",
+      "primary_photo": {
+        "small": "https://www.trulia.com/pictures/thumbs_3/zillowstatic/fp/81e8d7bc5fc826334392061f02a05749-full.jpg",
+        "medium": "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/81e8d7bc5fc826334392061f02a05749-full.jpg",
+        "__typename": "MEDIA_ImageResource",
+        "large": "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/81e8d7bc5fc826334392061f02a05749-full.jpg"
+      },
       "coordinates": {
-        "latitude": 0.0,
-        "longitude": 0.0
+        "latitude": 30.18455,
+        "longitude": -97.96045
+      }
+    },
+    {
+      "zpid": "29346905",
+      "url": "https://www.trulia.com/home/1704-carlotta-ln-austin-tx-78733-29346905",
+      "title": "1704 Carlotta Ln, Austin, TX 78733",
+      "address": {
+        "street_address": "1704 Carlotta Ln",
+        "city": "Austin",
+        "state": "TX",
+        "zip_code": "78733",
+        "full_address": "1704 Carlotta Ln, Austin, TX 78733"
+      },
+      "price": "$1,046,000",
+      "price_value": 1046000,
+      "currency": "USD",
+      "price_per_square_foot": "$396/sqft",
+      "property_type": "SINGLE_FAMILY_HOME",
+      "bedrooms": "Studio",
+      "bathrooms": 3,
+      "square_footage": "2,636 sqft",
+      "lot_size": "1.06 acres",
+      "tags": [
+        "NEW - 21 HRS AGO",
+        "AUCTION",
+        "1.06 ACRES"
+      ],
+      "primary_photo": {
+        "small": "https://www.trulia.com/pictures/thumbs_3/zillowstatic/fp/a85768f42c4e068cb9b8a2e3d10e30d7-full.jpg",
+        "medium": "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/a85768f42c4e068cb9b8a2e3d10e30d7-full.jpg",
+        "__typename": "MEDIA_ImageResource",
+        "large": "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/a85768f42c4e068cb9b8a2e3d10e30d7-full.jpg"
+      },
+      "coordinates": {
+        "latitude": 30.343798,
+        "longitude": -97.87032
+      }
+    },
+    {
+      "zpid": "29502820",
+      "url": "https://www.trulia.com/home/7504-elm-forest-rd-austin-tx-78745-29502820",
+      "title": "7504 Elm Forest Rd, Austin, TX 78745",
+      "address": {
+        "street_address": "7504 Elm Forest Rd",
+        "city": "Austin",
+        "state": "TX",
+        "zip_code": "78745",
+        "full_address": "7504 Elm Forest Rd, Austin, TX 78745"
+      },
+      "price": "$497,200",
+      "price_value": 497200,
+      "currency": "USD",
+      "price_per_square_foot": "$299/sqft",
+      "property_type": "SINGLE_FAMILY_HOME",
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "square_footage": "1,658 sqft",
+      "lot_size": "0.44 acres",
+      "tags": [
+        "NEW - 21 HRS AGO",
+        "AUCTION",
+        "0.44 ACRES"
+      ],
+      "primary_photo": {
+        "small": "https://www.trulia.com/pictures/thumbs_3/zillowstatic/fp/9ac6d50f5cc77dd74bea58a3edb69b1e-full.jpg",
+        "medium": "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/9ac6d50f5cc77dd74bea58a3edb69b1e-full.jpg",
+        "__typename": "MEDIA_ImageResource",
+        "large": "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9ac6d50f5cc77dd74bea58a3edb69b1e-full.jpg"
+      },
+      "coordinates": {
+        "latitude": 30.19203,
+        "longitude": -97.80084
       }
     }
   ],

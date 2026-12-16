@@ -32,100 +32,202 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "store_id": "1234567890",
-  "name": "string",
-  "url": "https://example.com/...",
-  "description": "string",
-  "summary": "string",
+  "store_id": "2324",
+  "name": "Starbelly",
+  "url": "https://www.doordash.com/store/starbelly-san-francisco-2324/",
+  "description": "New American-Italian",
+  "summary": "Pizza, Fried Chicken, Spaghetti",
   "tags": [
-    "string"
+    "American (New)",
+    "Beer",
+    "Dinner",
+    "Pizza",
+    "Breakfast & Brunch"
   ],
-  "rating": 0.0,
-  "review_count": 0,
-  "review_count_display": "string",
-  "price_level": 0,
-  "price_range": "string",
+  "rating": 4.7,
+  "review_count": 2483,
+  "review_count_display": "2k+",
+  "price_level": 2,
+  "price_range": "$$",
   "currency": "USD",
-  "timezone": "string",
+  "timezone": "US/Pacific",
   "address": {
-    "full": "string",
-    "street": "string",
-    "city": "string",
-    "state": "string",
-    "country": "string"
+    "full": "3583 16th Street, San Francisco, CA 94114, USA",
+    "street": "3583 16th Street",
+    "city": "San Francisco",
+    "state": "CA",
+    "country": "US"
   },
-  "latitude": 0.0,
-  "longitude": 0.0,
-  "phone": "string",
-  "website": "string",
+  "latitude": 37.764165,
+  "longitude": -122.432617,
+  "phone": "+1 555-0100",
+  "website": "https://www.starbellysf.com/",
   "is_open": false,
-  "status_text": "string",
+  "status_text": "",
   "hours": [
     {
-      "day": "string",
+      "day": "Monday",
       "hours": [
-        "string"
+        "11:30 AM - 9 PM"
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "hours": [
+        "11:30 AM - 9 PM"
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "hours": [
+        "11:30 AM - 9 PM"
       ]
     }
   ],
   "delivery_hours": [
     {
-      "day": "string",
+      "day": "Monday",
       "hours": [
-        "string"
+        "11:30 AM - 8:40 PM"
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "hours": [
+        "11:30 AM - 8:40 PM"
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "hours": [
+        "11:30 AM - 8:40 PM"
       ]
     }
   ],
-  "offers_delivery": false,
-  "offers_pickup": false,
-  "offers_group_order": false,
+  "offers_delivery": true,
+  "offers_pickup": true,
+  "offers_group_order": true,
   "offers_catering": false,
-  "offers_scheduling": false,
-  "dashpass_partner": false,
+  "offers_scheduling": true,
+  "dashpass_partner": true,
   "business": {
-    "id": "1234567890",
-    "name": "string",
-    "url": "https://example.com/..."
+    "id": "2120",
+    "name": "Starbelly",
+    "url": "https://www.doordash.com/business/starbelly-2120/"
   },
-  "city_url": "https://example.com/...",
+  "city_url": "https://www.doordash.com/food-delivery/san-francisco-ca-restaurants/",
   "images": [
-    "string"
+    "https://img.cdn4dd.com/cdn-cgi/image/fit=contain,width=1200,height=672,format=auto/https://doordash-static.s3.amazonaws.com/media/restaurant/cover/Starbelly.png",
+    "https://img.cdn4dd.com/cdn-cgi/image/fit=contain,width=1200,height=672,format=auto/https://doordash-static.s3.amazonaws.com/media/restaurant/cover_square/e1969e97-a4aa-42c2-bcf1-b55054d9aee3.png",
+    "https://img.cdn4dd.com/cdn-cgi/image/fit=contain,width=1200,height=672,format=auto/https://doordash-static.s3.amazonaws.com/media/store/header/2120.jpg",
+    "https://img.cdn4dd.com/u/media/290656b8-6c58-44cf-ad1a-9f99959777f7-npp.jpg",
+    "https://img.cdn4dd.com/u/media/e94146d9-47b7-449a-b471-9dff3e8e0b2e-npp.jpg"
   ],
-  "photo_count": 0,
-  "menu_name": "string",
-  "menu_hours": "string",
-  "menu_item_count": 0,
+  "photo_count": 13,
+  "menu_name": "Full Menu",
+  "menu_hours": "11:30 AM - 8:40 PM",
+  "menu_item_count": 8,
   "menu": [
     {
-      "category_id": "1234567890",
-      "name": "string",
-      "description": "string",
+      "category_id": "popular-items",
+      "name": "Most Ordered",
+      "description": "The most commonly ordered items and dishes from this store",
       "items": [
         {
-          "item_id": "1234567890",
-          "name": "string",
-          "description": "string",
+          "item_id": "19491969700",
+          "name": "COCA COLA",
+          "description": "Mexican coke",
+          "price": 5.0,
+          "price_text": "$5.00",
+          "original_price_text": "",
+          "image": "https://img.cdn4dd.com/cdn-cgi/image/fit=contain,width=1200,height=672,format=auto/https://doordash-static.s3.amazonaws.com/media/photosV2/8ac24e79-791e-4b2d-b550-9db5c402a7d2-retina-large.png",
+          "callout": "",
+          "rating": "",
+          "dietary_tags": []
+        }
+      ]
+    },
+    {
+      "category_id": "category-155082755",
+      "name": "Na Bev",
+      "description": "",
+      "items": [
+        {
+          "item_id": "44646895891",
+          "name": "COKE ZERO",
+          "description": "A refreshing cola with zero sugar, offering the classic taste of Coca-Cola without the calories.",
+          "price": 5.0,
+          "price_text": "$5.00",
+          "original_price_text": "",
+          "image": "",
+          "callout": "",
+          "rating": "",
+          "dietary_tags": []
+        },
+        {
+          "item_id": "19491969700",
+          "name": "COCA COLA",
+          "description": "Mexican coke",
+          "price": 5.0,
+          "price_text": "$5.00",
+          "original_price_text": "",
+          "image": "https://img.cdn4dd.com/cdn-cgi/image/fit=contain,width=1200,height=672,format=auto/https://doordash-static.s3.amazonaws.com/media/photosV2/8ac24e79-791e-4b2d-b550-9db5c402a7d2-retina-large.png",
+          "callout": "",
+          "rating": "",
+          "dietary_tags": []
+        }
+      ]
+    },
+    {
+      "category_id": "category-424662085",
+      "name": "For To Go Orders",
+      "description": "",
+      "items": [
+        {
+          "item_id": "45006752884",
+          "name": "UTENSILS & NAPKINS",
+          "description": "Add 1 set per person",
+          "price": 0.25,
+          "price_text": "$0.25",
+          "original_price_text": "",
+          "image": "",
+          "callout": "",
+          "rating": "",
+          "dietary_tags": []
+        },
+        {
+          "item_id": "45006752885",
+          "name": "DRINKING STRAW",
+          "description": "",
           "price": 0.0,
-          "price_text": "string",
-          "original_price_text": "string",
-          "image": "string",
-          "callout": "string",
-          "rating": "string",
-          "dietary_tags": [
-            "string"
-          ]
+          "price_text": "",
+          "original_price_text": "",
+          "image": "",
+          "callout": "",
+          "rating": "",
+          "dietary_tags": []
         }
       ]
     }
   ],
   "reviews": [
     {
-      "author": "string",
-      "rating": 0,
-      "text": "string"
+      "author": "Lizzie W",
+      "rating": 5,
+      "text": "Always amazing I love starbelly when i want to treat myself and really enjoy dinner but PLEASE bring back the garlicky squash dumplings from the fall those were some of the best things I've ever had"
+    },
+    {
+      "author": "Lilbees B",
+      "rating": 1,
+      "text": "I was really excited to order in the new Starbelly salad. I had taken people to eat there a week prior and absolutely loved the salad and the food. This salad was awful. $22 dollars for a clump of mixed greens, barely a teaspoon or f feta, slimy pickled onions, a sprinkle of pepitos and a particularly unappetizing wayward old brown romain lettuce core. I won't be ordering in again. What a…"
+    },
+    {
+      "author": "Oleg P",
+      "rating": 2,
+      "text": "Food arrived on time and warm. Chicken was not possible to eat due to salt concentration.\nBread was packaged into a plastic ball like trash.\nLast time I am having food at this place."
     }
   ],
-  "time_taken": 0.0,
+  "time_taken": 6.5,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

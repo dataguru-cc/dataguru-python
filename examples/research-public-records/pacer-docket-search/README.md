@@ -40,35 +40,60 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
+  "query": "summary judgment",
   "filters": {
-    "court": "string",
-    "case_name": "string",
-    "docket_number": "string",
-    "party_name": "string",
-    "nature_of_suit": "string",
-    "filed_after": "string",
-    "filed_before": "string"
+    "court": "cand",
+    "case_name": "Google",
+    "docket_number": "",
+    "party_name": "Google",
+    "nature_of_suit": "Patent",
+    "filed_after": "2015-01-01",
+    "filed_before": "2024-12-31"
   },
   "sort": "newest",
-  "source": "string",
-  "returned_results": 0,
+  "source": "RECAP Archive of PACER records (Free Law Project)",
+  "returned_results": 20,
   "results": [
     {
-      "case_name": "string",
-      "court": "string",
-      "date_filed": "string",
-      "docket_id": 0,
-      "document_number": 0,
-      "attachment_number": 0,
+      "case_name": "Google LLC v. Sonos, Inc.",
+      "court": "District Court, N.D. California",
+      "date_filed": "2024-12-02",
+      "docket_id": 17242661,
+      "document_number": 234,
+      "attachment_number": null,
       "snippets": [
-        "string"
+        "NORTHERN DISTRICT OF CALIFORNIA 13 SAN FRANCISCO DIVISION 14 GOOGLE LLC, Case No. 3:20-cv-03845-EMC 15 Plaintiff, [PROPOSED] FINAL JUDGMENT 16 v. 17 SONOS, INC., 18 Defendant. 19 20 21 22 23 24 25 26 27 28 [PROPOSED] FINAL JUDGMENT Case 3:20-cv-03845-EMC Document 234"
       ],
-      "document_url": "https://example.com/...",
-      "docket_url": "https://example.com/..."
+      "document_url": "https://www.courtlistener.com/docket/17242661/234/google-llc-v-sonos-inc/",
+      "docket_url": "https://www.courtlistener.com/docket/17242661/google-llc-v-sonos-inc/"
+    },
+    {
+      "case_name": "Google LLC v. Sonos, Inc.",
+      "court": "District Court, N.D. California",
+      "date_filed": "2024-11-26",
+      "docket_id": 17242661,
+      "document_number": 233,
+      "attachment_number": 1,
+      "snippets": [
+        "NORTHERN DISTRICT OF CALIFORNIA 13 SAN FRANCISCO DIVISION 14 GOOGLE LLC, Case No. 3:20-cv-03845-EMC 15 Plaintiff, [PROPOSED] FINAL JUDGMENT 16 v. 17 SONOS, INC., 18 Defendant. 19 20 21 22 23 24 25 26 27 28 [PROPOSED] FINAL JUDGMENT Case 3:20-cv-03845-EMC Document 233-1"
+      ],
+      "document_url": "https://www.courtlistener.com/docket/17242661/233/1/google-llc-v-sonos-inc/",
+      "docket_url": "https://www.courtlistener.com/docket/17242661/google-llc-v-sonos-inc/"
+    },
+    {
+      "case_name": "Google LLC v. Sonos, Inc.",
+      "court": "District Court, N.D. California",
+      "date_filed": "2024-11-05",
+      "docket_id": 17242661,
+      "document_number": 232,
+      "attachment_number": null,
+      "snippets": [
+        "Clerk: Vicky Ayala Court Reporter: Marla Knox PROCEEDINGS HELD VIA ZOOM WEBINAR Status Conference – held SUMMARY Parties stated appearances. Parties agreed nothing remains in this Court but to file judgment. Court ordered parties to prepare proposed judgment for Court approval."
+      ],
+      "document_url": "https://www.courtlistener.com/docket/17242661/232/google-llc-v-sonos-inc/",
+      "docket_url": "https://www.courtlistener.com/docket/17242661/google-llc-v-sonos-inc/"
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

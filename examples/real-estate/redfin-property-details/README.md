@@ -34,88 +34,226 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "target": "string",
-  "url": "https://example.com/...",
-  "property_id": "1234567890",
-  "mls_id": "1234567890",
-  "title": "string",
-  "description": "string",
+  "target": "https://www.redfin.com/TX/Austin/12113-Black-Angus-Dr-78727/home/31929079",
+  "url": "https://www.redfin.com/TX/Austin/12113-Black-Angus-Dr-78727/home/31929079",
+  "property_id": "31929079",
+  "mls_id": "1420399",
+  "title": "12113 Black Angus Dr, Austin, TX 78727 | MLS# 1420399 | Redfin",
+  "description": "Great House. Great Neighborhood. Exceptional Location. Champions Forest is one of those established North Austin neighborhoods that buyers love discovering. Mature trees, quiet, low-traffic streets, and a genuine neighborhood feel make it easy to forget just how close you are to everything. Conveniently situated between Highway 183 and MoPac, you're just minutes from the restaurants, coffee…",
   "address": {
-    "street_address": "string",
-    "city": "string",
-    "state": "string",
-    "zip_code": "string",
-    "full_address": "string",
-    "apn": "string"
+    "street_address": "12113 Black Angus Dr",
+    "city": "Austin",
+    "state": "TX",
+    "zip_code": "78727",
+    "full_address": "12113 Black Angus Dr, Austin, TX 78727",
+    "apn": "504456"
   },
-  "listing_price": 0.0,
-  "price_per_square_foot": 0.0,
-  "redfin_estimate": 0.0,
-  "days_on_redfin": 0.0,
-  "property_type": "string",
-  "status": "string",
+  "listing_price": 545000.0,
+  "price_per_square_foot": 251.0,
+  "redfin_estimate": 546117.19,
+  "days_on_redfin": 1.0,
+  "property_type": "SingleFamilyResidence",
+  "status": "Active",
   "specs_and_structural_data": {
-    "bedrooms": 0,
-    "bathrooms": 0.0,
-    "full_bathrooms": 0,
-    "square_footage": 0,
-    "lot_size_sqft": 0,
-    "year_built": 0,
-    "parking": {},
-    "garage": {},
-    "heating_and_cooling": {},
-    "building_information": {}
+    "bedrooms": 4,
+    "bathrooms": 2.5,
+    "full_bathrooms": 2,
+    "square_footage": 2174,
+    "lot_size_sqft": 8912,
+    "year_built": 1984,
+    "parking": {
+      "Features": [
+        "Attached",
+        "Driveway",
+        "Garage",
+        "Garage Door Opener",
+        "Kitchen Level"
+      ],
+      "# of Parking (Total)": [
+        "4"
+      ],
+      "# of Covered Spaces": [
+        "2"
+      ]
+    },
+    "garage": {
+      "features": [
+        "Has Garage"
+      ],
+      "# of Garage Spaces": [
+        "2"
+      ]
+    },
+    "heating_and_cooling": {
+      "features": [
+        "Has Heating"
+      ],
+      "Cooling": [
+        "Central Air",
+        "Ceiling Fan(s)",
+        "Zoned"
+      ],
+      "Heating": [
+        "Central",
+        "Natural Gas",
+        "Zoned"
+      ]
+    },
+    "building_information": {
+      "Stories": [
+        "2"
+      ],
+      "Year Built Source": [
+        "Public Records"
+      ],
+      "Roof Details": [
+        "Composition"
+      ],
+      "Construction Details": [
+        "Brick",
+        "Wood Siding"
+      ]
+    }
   },
   "amenities_and_features": {
-    "interior_features": {},
-    "exterior_features": {},
-    "appliances": {},
-    "utility_information": {},
-    "community_information": {}
+    "interior_features": {
+      "Window Features": [
+        "Double Pane Windows"
+      ],
+      "Flooring": [
+        "Carpet",
+        "Tile"
+      ],
+      "Other Features": [
+        "Breakfast Bar",
+        "Pantry"
+      ]
+    },
+    "exterior_features": {
+      "Exterior Features": [
+        "Rain Gutters"
+      ],
+      "Patio And Porch Features": [
+        "Covered",
+        "Porch"
+      ],
+      "Fencing": [
+        "Back Yard",
+        "Full",
+        "Gate",
+        "Privacy",
+        "Wood"
+      ]
+    },
+    "appliances": {
+      "Appliances": [
+        "Cooktop",
+        "Dryer",
+        "Dishwasher",
+        "Gas Water Heater",
+        "Oven"
+      ]
+    },
+    "utility_information": {
+      "Utilities": [
+        "Electricity Connected",
+        "Fiber Optic Available",
+        "Natural Gas Connected",
+        "Sewer Connected",
+        "Underground Utilities"
+      ],
+      "Sewer": [
+        "Public Sewer"
+      ],
+      "Water Source": [
+        "Public"
+      ]
+    },
+    "community_information": {
+      "Community Features": [
+        "Internet Access",
+        "Park",
+        "Sidewalks"
+      ]
+    }
   },
   "agent_and_broker": {
-    "agent_name": "string",
-    "broker_name": "string",
-    "mls_source": "string",
-    "mls_id": "1234567890"
+    "agent_name": "Bradford Folk",
+    "broker_name": "Horizon Realty",
+    "mls_source": "Unlock MLS",
+    "mls_id": "1420399"
   },
   "schools": [
     {
-      "name": "string",
-      "rating": 0,
-      "rating_display": "string",
-      "details": "string"
+      "name": "Murchison Middle School",
+      "rating": 8,
+      "rating_display": "8/10",
+      "details": "Public 6-8 • Assigned • 4.9mi"
+    },
+    {
+      "name": "Anderson High School",
+      "rating": 7,
+      "rating_display": "7/10",
+      "details": "Public 9-12 • Assigned • 3.3mi"
     }
   ],
   "lifestyle_and_scores": {
-    "walk_score": 0.0,
-    "bike_score": 0.0,
-    "transit_score": 0.0,
-    "neighborhood_overview": "string"
+    "walk_score": 41.8,
+    "bike_score": 51.6,
+    "transit_score": 3.0,
+    "neighborhood_overview": "Car requiredAlmost all errands need a carSome bikeabilityMinimal bike infrastructureMinimal transitIt is possible to get on a busLow noiseFew nearby noise sourcesLimited accessLimited walkable wellness optionsSome greenerySome trees and parks nearby"
   },
   "price_history": [
     {
-      "date": "2026-01-01T12:00:00Z",
-      "event": "string",
-      "price": 0.0,
-      "source": "string"
+      "date": "2026-12-14",
+      "event": "Listed",
+      "price": 545000,
+      "source": "Unlock MLS"
+    },
+    {
+      "date": "1998-03-24",
+      "event": "Sold (Public Records)",
+      "price": 121000,
+      "source": "Public Records"
+    },
+    {
+      "date": "1990-10-29",
+      "event": "Sold (Public Records)",
+      "price": 85000,
+      "source": "Public Records"
     }
   ],
   "tax_history": [
     {
-      "year": 0,
-      "land_value": 0.0,
-      "improvement_value": 0.0,
-      "taxes_due": 0.0
+      "year": 2026,
+      "land_value": 89717,
+      "improvement_value": 384092,
+      "taxes_due": 9696.43
+    },
+    {
+      "year": 2025,
+      "land_value": 89717,
+      "improvement_value": 447819,
+      "taxes_due": 11000.59
+    },
+    {
+      "year": 2021,
+      "land_value": 94500,
+      "improvement_value": 307700,
+      "taxes_due": 8754.6
     }
   ],
-  "primary_photo": "https://example.com/...",
+  "primary_photo": "https://ssl.cdn-redfin.com/photo/92/bigphoto/399/1420399_0.jpg",
   "photos": [
-    "https://example.com/..."
+    "https://ssl.cdn-redfin.com/photo/92/bigphoto/399/1420399_0.jpg",
+    "https://ssl.cdn-redfin.com/photo/92/bigphoto/399/1420399_1_0.jpg",
+    "https://ssl.cdn-redfin.com/photo/92/bigphoto/399/1420399_2_0.jpg",
+    "https://ssl.cdn-redfin.com/photo/92/bigphoto/399/1420399_3_0.jpg",
+    "https://ssl.cdn-redfin.com/photo/92/bigphoto/399/1420399_4_0.jpg"
   ],
   "coordinates": {
-    "latitude": 0.0,
-    "longitude": 0.0
+    "latitude": 30.4199931,
+    "longitude": -97.7302909
   },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",

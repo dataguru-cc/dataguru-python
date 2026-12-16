@@ -42,7 +42,102 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "...": "Fields returned by the data source",
+  "results": [
+    {
+      "name": {
+        "suffix": "IV",
+        "full_name": "Gerald Don Nelson Bryant IV",
+        "last_name": "Bryant",
+        "first_name": "Gerald",
+        "middle_name": "Don Nelson"
+      },
+      "source": {
+        "url": "https://www.floridabar.org/directories/find-mbr/",
+        "name": "The Florida Bar member directory"
+      },
+      "contact": {
+        "fax": "+1 555-0100",
+        "email": "name@example.com",
+        "phone": "+1 555-0100",
+        "mobile": "+1 555-0100",
+        "address": {
+          "zip": "32301-1839",
+          "city": "Tallahassee",
+          "full": "Pennington,moore Wilkinson Bell Et Al, 215 S Monroe St Fl 2, Tallahassee, FL 32301-1839",
+          "state": "FL",
+          "county": null,
+          "country": "United States",
+          "country_code": "US",
+          "organization": "Pennington,moore Wilkinson Bell Et Al",
+          "street_lines": [
+            "215 S Monroe St Fl 2"
+          ]
+        },
+        "website": null
+      },
+      "license": {
+        "status": "Member in Good Standing",
+        "is_active": true,
+        "eligibility": "Eligible to Practice Law in Florida",
+        "admission_year": null
+      },
+      "bar_number": "58288",
+      "law_school": {
+        "name": null
+      },
+      "profile_url": "https://www.floridabar.org/directories/find-mbr/profile/?num=58288",
+      "jurisdiction": "FL"
+    },
+    {
+      "name": {
+        "suffix": "Jr.",
+        "full_name": "Frank Anthony Buczynski Jr.",
+        "last_name": "Buczynski",
+        "first_name": "Frank",
+        "middle_name": "Anthony"
+      },
+      "source": {
+        "url": "https://www.floridabar.org/directories/find-mbr/",
+        "name": "The Florida Bar member directory"
+      },
+      "contact": {
+        "fax": "+1 555-0100",
+        "email": "name@example.com",
+        "phone": "+1 555-0100",
+        "mobile": "+1 555-0100",
+        "address": {
+          "zip": "08731-5836",
+          "city": "Forked River",
+          "full": "Benchmark Resolution Services, LLC, 1218 Andover Rd, Forked River, NJ 08731-5836",
+          "state": "NJ",
+          "county": null,
+          "country": "United States",
+          "country_code": "US",
+          "organization": "Benchmark Resolution Services, LLC",
+          "street_lines": [
+            "1218 Andover Rd"
+          ]
+        },
+        "website": null
+      },
+      "license": {
+        "status": "Elected Status: Inactive",
+        "is_active": false,
+        "eligibility": "Not Eligible to Practice Law in Florida",
+        "admission_year": null
+      },
+      "bar_number": "227676",
+      "law_school": {
+        "name": null
+      },
+      "profile_url": "https://www.floridabar.org/directories/find-mbr/profile/?num=227676",
+      "jurisdiction": "FL"
+    }
+  ],
+  "count": 140907,
+  "page": 1,
+  "page_size": 2,
+  "total_pages": 70454,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

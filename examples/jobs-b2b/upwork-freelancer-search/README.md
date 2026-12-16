@@ -33,45 +33,127 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "search_url": "https://example.com/...",
-  "total_results": 0,
-  "returned_results": 0,
+  "query": "react developer",
+  "search_url": "https://www.upwork.com/nx/search/talent/?q=react%20developer",
+  "total_results": 10000,
+  "returned_results": 10,
   "results": [
     {
-      "freelancer_id": "1234567890",
-      "name": "string",
-      "title": "string",
-      "url": "https://example.com/...",
-      "description": "string",
+      "freelancer_id": "~017036bdae73929f68",
+      "name": "Anton C.",
+      "title": "React Developer Full Stack Developer Front End Developer AI Next.js",
+      "url": "https://www.upwork.com/freelancers/antonchuvirau",
+      "description": "👋 Hi! My name is Anton. I'm a React Developer, AI Developer specializing in SaaS, AI-powered web applications, and B2B platforms. I have 6+ years of experience delivering 300+ projects for SaaS, AI, and B2B clients. My work also spans Full Stack Developer React Node and Front End Developer work — production-ready code, built for founders shipping SaaS, AI, and B2B products, with a React Developer…",
       "location": {
-        "city": "string",
-        "state": "string",
-        "country": "string",
-        "country_code": "string",
-        "timezone": "string",
-        "display": "string"
+        "city": "Barcelona",
+        "state": "CT",
+        "country": "Spain",
+        "country_code": null,
+        "timezone": "UTC+02:00 Paris, Madrid",
+        "display": "Barcelona, Spain"
       },
-      "hourly_rate": 0.0,
+      "hourly_rate": 35.0,
       "currency": "USD",
-      "job_success_score": 0.0,
-      "badge": "string",
-      "total_earnings": 0.0,
-      "total_hours": 0.0,
-      "total_jobs": 0,
+      "job_success_score": 95,
+      "badge": "Top Rated Plus",
+      "total_earnings": 484762.97,
+      "total_hours": 5311.2,
+      "total_jobs": 82,
       "skills": [
-        "string"
+        "CSS",
+        "Front-End Development",
+        "JavaScript",
+        "React",
+        "Redux"
       ],
-      "portfolio_items": 0,
-      "offers_consultations": false,
-      "id_verified": false,
+      "portfolio_items": 62,
+      "offers_consultations": true,
+      "id_verified": true,
       "agency": {
-        "name": "string",
-        "url": "https://example.com/...",
-        "logo": "string"
+        "name": "UI UX design AI agency with Full Stack development expertise",
+        "url": "https://www.upwork.com/agencies/~01ccd29897a8417a59",
+        "logo": "https://assets.static-upwork.com/org-logo/1866877082277417651"
       },
-      "photo": "string",
-      "position": 0
+      "photo": "https://www.upwork.com/profile-portraits/c1JWZUlYsYGo510411iBeZ2fkvvvnPX9ODDumBL4kN0F6y88edlt74CvhdkXFtAe14",
+      "position": 1
+    },
+    {
+      "freelancer_id": "~01d426ea7e1bbb0876",
+      "name": "Amaltas S.",
+      "title": "Fullstack React Developer | React Developer, Next.js, AI SaaS, Node.js",
+      "url": "https://www.upwork.com/freelancers/~01d426ea7e1bbb0876",
+      "description": "I build high-quality web applications, SaaS platforms, and AI-powered products that help businesses launch, modernize, and scale.\n\nI am a Top Rated Plus Upwork freelancer with 10+ years of software development experience, 6,000+ hours delivered, a 100% Job Success Score, and $100K+ in Upwork earnings.\n\nMy core strength is React and Next.js development, backed by full-stack experience across…",
+      "location": {
+        "city": "Mohali",
+        "state": "PUNJAB",
+        "country": "India",
+        "country_code": null,
+        "timezone": "UTC+05:30 Mumbai, Kolkata, Chennai, New Delhi",
+        "display": "Mohali, India"
+      },
+      "hourly_rate": 20.0,
+      "currency": "USD",
+      "job_success_score": 100,
+      "badge": "Top Rated Plus",
+      "total_earnings": 126166.56,
+      "total_hours": 7462.0,
+      "total_jobs": 12,
+      "skills": [
+        "CSS",
+        "Front-End Development",
+        "JavaScript",
+        "React",
+        "Redux"
+      ],
+      "portfolio_items": 9,
+      "offers_consultations": true,
+      "id_verified": true,
+      "agency": {
+        "name": "Talentegia Technologies Pvt. Ltd.",
+        "url": "https://www.upwork.com/agencies/~01559cda955b6ac18a",
+        "logo": "https://assets.static-upwork.com/org-logo/425249375254638592"
+      },
+      "photo": "https://www.upwork.com/profile-portraits/c1JY4JHRrPYei5Ui0yFSzHxEZqnesIbBRhXeS0Y1I-LXyHK5F1OH4XyZkfxl74bGS9",
+      "position": 4
+    },
+    {
+      "freelancer_id": "~01e631c0abf38bdab9",
+      "name": "Vladislav S.",
+      "title": "React Developer | Full Stack Developer React Node & Frontend React",
+      "url": "https://www.upwork.com/freelancers/~01e631c0abf38bdab9",
+      "description": "🔥 Driving Real Results with React & Full Stack Development 🔥\n\n🏆 10+ years of experience\n🚀 60+ completed projects\n💸 $10M+ generated for clients\n⭐ Apps with 24,000+ active users\n\nI’m a Senior Full Stack React Developer with 10+ years of experience building scalable web applications. As a React / Next.js / Node.js develoepr I’ve delivered 60+ projects across SaaS, marketplaces, healthcare, fintech…",
+      "location": {
+        "city": "Zaporizhzhya",
+        "state": "ZAPORIZHIA OBLAST",
+        "country": "Ukraine",
+        "country_code": null,
+        "timezone": "UTC+02:00 Athens, Helsinki, Istanbul",
+        "display": "Zaporizhzhya, Ukraine"
+      },
+      "hourly_rate": 25.0,
+      "currency": "USD",
+      "job_success_score": 100,
+      "badge": "Top Rated Plus",
+      "total_earnings": 223340.56,
+      "total_hours": 8708.0,
+      "total_jobs": 43,
+      "skills": [
+        "Front-End Development",
+        "JavaScript",
+        "React",
+        "TypeScript",
+        "Node.js"
+      ],
+      "portfolio_items": 12,
+      "offers_consultations": false,
+      "id_verified": true,
+      "agency": {
+        "name": "Golden Team Soft",
+        "url": "https://www.upwork.com/agencies/~012634613a83fd22a6",
+        "logo": "https://assets.static-upwork.com/org-logo/425230276252471296"
+      },
+      "photo": "https://www.upwork.com/profile-portraits/c1sKybQ5Bm4Q0qpKrXntLDiXLNQK1DhwtfhWytwVgU-F8XePBzczAXRS47rEVQgNbG",
+      "position": 5
     }
   ],
   "_metadata": {

@@ -33,23 +33,28 @@ The shape below comes from the API's published schema. Values are type placehold
 ```json
 {
   "video_metadata": {
-    "video_id": "1234567890",
-    "title": "string",
-    "description": "string",
-    "channel_id": "1234567890",
-    "channel_title": "string",
-    "publish_date": "2026-01-01T12:00:00Z",
-    "category": "string",
-    "duration_seconds": 0,
+    "video_id": "dQw4w9WgXcQ",
+    "title": "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)",
+    "description": "The official video for “Never Gonna Give You Up” by Rick Astley. Never: The Autobiography 📚 OUT NOW! Follow this link to get your copy and listen to Rick’s ‘Never’ playlist ❤️ #RickAstleyNever https://linktr.ee/rickastleynever “Never Gonna Give You Up” was a global smash on its release in July 1987, topping the charts in 25 countries including Rick’s native UK and the US Billboard Hot 100. It…",
+    "channel_id": "UCuAXFkgsw1L7xaCfnd5JJOw",
+    "channel_title": "Rick Astley",
+    "publish_date": "2009-10-24",
+    "category": "Music",
+    "duration_seconds": 213,
     "high_res_thumbnail_urls": [
-      "https://example.com/..."
+      "https://i.ytimg.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+      "https://i.ytimg.com/vi_webp/dQw4w9WgXcQ/maxresdefault.webp"
     ],
     "tags_keywords": [
-      "string"
+      "rick astley",
+      "Never Gonna Give You Up",
+      "nggyu",
+      "never gonna give you up lyrics",
+      "rick rolled"
     ],
-    "view_count": 0,
-    "like_count": 0,
-    "comment_count": 0
+    "view_count": 1847018240,
+    "like_count": 19542098,
+    "comment_count": 2400000
   },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",

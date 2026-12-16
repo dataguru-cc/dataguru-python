@@ -36,43 +36,100 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "destination": "string",
-  "url": "https://example.com/...",
-  "heading": "string",
-  "check_in": "string",
-  "check_out": "string",
-  "adults": 0,
-  "total_results": 0,
+  "destination": "Dubai",
+  "url": "https://www.hotels.com/Hotel-Search?destination=Dubai&adults=2&locale=en_US&siteid=300000001&startDate=2027-01-15&endDate=2027-01-18",
+  "heading": "Dubai Hotel Search Results",
+  "check_in": "2027-01-15",
+  "check_out": "2027-01-18",
+  "adults": 2,
+  "total_results": 9,
   "hotels": [
     {
-      "hotel_id": "1234567890",
-      "name": "string",
-      "url": "https://example.com/...",
-      "neighborhood": "string",
+      "hotel_id": "3470648736",
+      "name": "Mandarin Oriental Downtown, Dubai",
+      "url": "https://www.hotels.com/ho3470648736/",
+      "neighborhood": "Dubai",
       "highlights": [
-        "string"
+        "2 indoor pools",
+        "Spa",
+        "Bar and lounge"
       ],
-      "rating": 0.0,
-      "rating_label": "string",
-      "reviews_count": 0,
+      "rating": 10.0,
+      "rating_label": "Loved by guests",
+      "reviews_count": 71,
       "pricing": {
-        "nightly_rate": "string",
-        "total_price": "string",
-        "previous_price": "string",
-        "discount": "string"
+        "nightly_rate": "$738 nightly",
+        "total_price": "$2,483 total",
+        "previous_price": null,
+        "discount": "VIP Access"
       },
-      "is_sponsored": false,
-      "thumbnail_url": "https://example.com/...",
+      "is_sponsored": true,
+      "thumbnail_url": "https://images.trvl-media.com/lodging/109000000/108430000/108426600/108426523/acd0ac7f.jpg?impolicy=resizecrop&ra=fit&rw=455&rh=455",
       "coordinates": {
-        "latitude": 0.0,
-        "longitude": 0.0
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "hotel_id": "328432",
+      "name": "Media One Hotel Dubai, WorldHotels Crafted",
+      "url": "https://www.hotels.com/ho328432/media-one-hotel-dubai-dubai-united-arab-emirates/",
+      "neighborhood": "Dubai",
+      "highlights": [
+        "Bar and lounge",
+        "British restaurant",
+        "Outdoor pool"
+      ],
+      "rating": 8.6,
+      "rating_label": "Excellent",
+      "reviews_count": 1003,
+      "pricing": {
+        "nightly_rate": "$149 nightly",
+        "total_price": "$509 total",
+        "previous_price": null,
+        "discount": "VIP Access"
+      },
+      "is_sponsored": true,
+      "thumbnail_url": "https://images.trvl-media.com/lodging/4000000/3030000/3026600/3026573/w5755h3835x5y5-f84d7071.jpg?impolicy=resizecrop&ra=fit&rw=455&rh=455",
+      "coordinates": {
+        "latitude": null,
+        "longitude": null
+      }
+    },
+    {
+      "hotel_id": "697523648",
+      "name": "Canopy by Hilton Dubai Al Seef",
+      "url": "https://www.hotels.com/ho697523648/canopy-by-hilton-dubai-al-seef-dubai-united-arab-emirates/",
+      "neighborhood": "Bur Dubai",
+      "highlights": [
+        "Spa",
+        "Bar and lounge",
+        "Swimming pool"
+      ],
+      "rating": 9.0,
+      "rating_label": "Wonderful",
+      "reviews_count": 320,
+      "pricing": {
+        "nightly_rate": "$107 nightly",
+        "total_price": "$369 total",
+        "previous_price": null,
+        "discount": null
+      },
+      "is_sponsored": true,
+      "thumbnail_url": "https://images.trvl-media.com/lodging/22000000/21770000/21766400/21766364/0d955347.jpg?impolicy=resizecrop&ra=fit&rw=455&rh=455",
+      "coordinates": {
+        "latitude": null,
+        "longitude": null
       }
     }
   ],
   "popular_filters": [
-    "string"
+    "Min",
+    "Max",
+    "$30, Minimum, Nightly price",
+    "$400 and above, Maximum, Nightly price",
+    "Any"
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

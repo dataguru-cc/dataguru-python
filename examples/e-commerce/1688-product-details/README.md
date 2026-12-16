@@ -33,86 +33,187 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "offer_id": "1234567890",
-  "title": "string",
-  "url": "https://example.com/...",
+  "offer_id": "841571573444",
+  "title": "高级感ins条纹iphone16手机壳苹果17复古棕支架15pro max适用18软",
+  "url": "https://detail.1688.com/offer/841571573444.html",
   "category": {
-    "id": 0,
-    "name": "string"
+    "id": 1042207,
+    "name": "手机保护套"
   },
   "pricing": {
-    "display_price": "string",
-    "min_price": 0.0,
-    "max_price": 0.0,
+    "display_price": "5.8",
+    "min_price": 5.8,
+    "max_price": 5.8,
     "currency": "CNY",
-    "unit": "string",
+    "unit": "件",
     "price_ladder": [
       {
-        "begin_amount": 0,
-        "price": 0.0
+        "begin_amount": 1,
+        "price": 5.8
       }
     ]
   },
   "trade_info": {
-    "min_order_quantity": 0,
-    "total_inventory": 0,
-    "total_sold": 0
+    "min_order_quantity": 1,
+    "total_inventory": 426830,
+    "total_sold": 5892
   },
   "seller": {
-    "company_name": "string",
-    "login_id": "1234567890",
-    "user_id": 0,
-    "member_id": "1234567890",
-    "shop_url": "https://example.com/...",
-    "service_score": "string",
-    "repeat_purchase_rate": "string"
+    "company_name": "广东塔下科技有限责任公司",
+    "login_id": "广州塔下数码科技",
+    "user_id": 2887242526,
+    "member_id": "b2b-288724252696949",
+    "shop_url": "https://hztyjf.1688.com",
+    "service_score": "4.0分",
+    "repeat_purchase_rate": "76.88%"
   },
-  "specifications": {},
+  "specifications": {
+    "适用机型": "iPhone",
+    "材质": "tpu",
+    "工艺": "彩绘",
+    "款式": "软壳",
+    "品牌": "塔下",
+    "功能": "防摔",
+    "流行元素": "支架",
+    "货号": "【糯米】117",
+    "颜色": "烟灰蓝 竖条纹满屏+咖啡豆支架,豆粉色 粉棕竖条纹+酒啡豆支架,奶油黄 棕黑小点+烘咖圆支架,奶酪白 棕浪几何+檀棕圆支架,烟灰蓝 奶白签黑点+酸奶油圆支架",
+    "适用型号": "18promax,18pro,18,17promax,17pro,17,16promax,16pro,16plus,16,15promax,15pro,15,14promax,14pro,14,13promax,13pro,13,12pro max(6.7),12/12pro,11",
+    "支持订制": "支持",
+    "风格": "日韩,艺术,个性,原创,几何,文艺,小众,ins风",
+    "是否IP授权": "否",
+    "颜色分类": "蓝色"
+  },
   "specifications_detailed": [
     {
-      "fid": 0,
-      "name": "string",
-      "value": "string",
+      "fid": 3216,
+      "name": "颜色",
+      "value": "烟灰蓝 竖条纹满屏+咖啡豆支架,豆粉色 粉棕竖条纹+酒啡豆支架,奶油黄 棕黑小点+烘咖圆支架,奶酪白 棕浪几何+檀棕圆支架,烟灰蓝 奶白签黑点+酸奶油圆支架",
       "values": [
-        "string"
+        "烟灰蓝 竖条纹满屏+咖啡豆支架",
+        "豆粉色 粉棕竖条纹+酒啡豆支架",
+        "奶油黄 棕黑小点+烘咖圆支架",
+        "奶酪白 棕浪几何+檀棕圆支架",
+        "烟灰蓝 奶白签黑点+酸奶油圆支架"
+      ]
+    },
+    {
+      "fid": 100018377,
+      "name": "适用型号",
+      "value": "18promax,18pro,18,17promax,17pro,17,16promax,16pro,16plus,16,15promax,15pro,15,14promax,14pro,14,13promax,13pro,13,12pro max(6.7),12/12pro,11",
+      "values": [
+        "18promax",
+        "18pro",
+        "18",
+        "17promax",
+        "17pro"
+      ]
+    },
+    {
+      "fid": 401,
+      "name": "风格",
+      "value": "日韩,艺术,个性,原创,几何,文艺,小众,ins风",
+      "values": [
+        "日韩",
+        "艺术",
+        "个性",
+        "原创",
+        "几何"
       ]
     }
   ],
   "sku_props": [
     {
-      "property_name": "string",
+      "property_name": "颜色",
       "options": [
         {
-          "name": "string",
-          "image_url": "https://example.com/..."
+          "name": "烟灰蓝 竖条纹满屏+咖啡豆支架",
+          "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01tm6OXy1UWxSWTqPKQ_!!2887242526-0-cib.jpg"
+        },
+        {
+          "name": "豆粉色 粉棕竖条纹+酒啡豆支架",
+          "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN0184kkCT1UWxVkyPMVp_!!2887242526-0-cib.jpg"
+        }
+      ]
+    },
+    {
+      "property_name": "适用型号",
+      "options": [
+        {
+          "name": "18promax",
+          "image_url": null
+        },
+        {
+          "name": "18pro",
+          "image_url": null
         }
       ]
     }
   ],
   "skus": [
     {
-      "sku_id": "1234567890",
-      "spec_id": "1234567890",
-      "name": "string",
-      "price": 0.0,
-      "stock": 0,
+      "sku_id": "6300020934297",
+      "spec_id": "ae809412564513e3afc39f3a7dbe30e6",
+      "name": "奶酪白 棕浪几何+檀棕圆支架 > 18pro",
+      "price": 1.0,
+      "stock": 3995,
+      "sale_count": 0
+    },
+    {
+      "sku_id": "6079856422142",
+      "spec_id": "5620929f2ef96602ed6942ff8b91adcb",
+      "name": "烟灰蓝 奶白签黑点+酸奶油圆支架 > 15promax",
+      "price": 1.0,
+      "stock": 3971,
+      "sale_count": 0
+    },
+    {
+      "sku_id": "6079856422177",
+      "spec_id": "54177fb0f188628e93bc843bf5b4426e",
+      "name": "奶油黄 棕黑小点+烘咖圆支架 > 11",
+      "price": 1.0,
+      "stock": 3983,
       "sale_count": 0
     }
   ],
   "images": [
-    "string"
+    "https://cbu01.alicdn.com/img/ibank/O1CN01tm6OXy1UWxSWTqPKQ_!!2887242526-0-cib.jpg",
+    "https://cbu01.alicdn.com/img/ibank/O1CN010DXlUg1UWxSX6YcB3_!!2887242526-0-cib.jpg",
+    "https://cbu01.alicdn.com/img/ibank/O1CN01JOcbtC1UWxSYS0PQl_!!2887242526-0-cib.jpg",
+    "https://cbu01.alicdn.com/img/ibank/O1CN01TT6T9E1UWxSWTqTUc_!!2887242526-0-cib.jpg",
+    "https://cbu01.alicdn.com/img/ibank/O1CN016Pudf51UWxSXV5kcW_!!2887242526-0-cib.jpg"
   ],
-  "video": {},
+  "video": {
+    "coverUrl": "https://cbu01.alicdn.com/img/ibank/O1CN01FRNVr11Bs2zv18z4b_!!0-0-cib.jpg",
+    "videoId": 485490473402,
+    "state": 6,
+    "title": "糯米 蓝条纹+棕支架",
+    "videoUrl": "https://cloud.video.taobao.com/play/u/2887242526/p/2/e/6/t/1/485490473402.mp4"
+  },
   "services": [
     {
-      "name": "string",
-      "description": "string",
-      "link": "https://example.com/..."
+      "name": "7天无理由退货",
+      "description": "满足相应条件下，卖家需支持7天无理由，其中定制订单不支持“7天无理由退货”。",
+      "link": null
+    },
+    {
+      "name": "晚发必赔",
+      "description": "若商家未按订单约定的时间发货，您可以在订单详情申请赔付",
+      "link": "https://air.1688.com/app/ctf-page/protection-air/claim-rule.html"
     }
   ],
-  "package_info": {},
-  "detail_url": "https://example.com/...",
-  "error": "string",
+  "package_info": {
+    "unit_weight": 0.04,
+    "weights_per_sku": [
+      {
+        "volume": 0.0,
+        "length": 0.0,
+        "width": 0.0,
+        "weight": 40,
+        "height": 0.0
+      }
+    ]
+  },
+  "detail_url": "https://itemcdn.tmall.com/1688offer/icoss3128684688dc08aa6bcd06968d",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

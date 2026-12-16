@@ -32,135 +32,109 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "url": "https://example.com/...",
   "personal_profile": {
-    "public_identifier": "string",
-    "urn": "string",
-    "full_name": "string",
-    "headline": "string",
-    "current_location": "string",
-    "industry": "string",
-    "summary": "string",
-    "profile_picture_url": "https://example.com/...",
-    "background_banner_url": "https://example.com/...",
+    "public_identifier": "reidhoffman",
+    "urn": "",
+    "full_name": "Reid Hoffman",
+    "headline": "My current priority is investing in and building with AI to benefit humanity.",
+    "current_location": "United States",
+    "industry": "",
+    "summary": "My current priority is investing in and building with AI to benefit humanity. Recently…",
+    "profile_picture_url": "https://media.licdn.com/dms/image/v2/D5603AQHW7wKzPb3DAg/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1718216204174?e=2147483647&v=beta&t=_CCpDriOmxYQ2dvuyVwU7D63RyTduLzslIJTP75N9eQ",
+    "background_banner_url": "https://media.licdn.com/dms/image/v2/D4D16AQFCaHSy0bruvQ/profile-displaybackgroundimage-shrink_200_800/B4DZ_Y6OsjI4AQ-/0/1786050571455?e=2147483647&v=beta&t=eZj9g3rJdy_KaNXM_P2JBZCr0XYNAssMpqNESiEmIrU",
     "contact_details": {
-      "public_email": "user@example.com",
-      "phone_numbers": [
-        "string"
-      ],
+      "public_email": "",
+      "phone_numbers": [],
       "websites": [
-        "string"
+        "https://www.superagency.ai/"
       ],
       "website_entries": [
         {
-          "label": "string",
-          "url": "https://example.com/..."
+          "label": "Other",
+          "url": "https://www.superagency.ai/"
         }
       ],
-      "twitter_handle": "string",
-      "linkedin_profile_url": "https://example.com/...",
-      "address": "string",
-      "birthday": "string",
-      "instant_messengers": [
-        {
-          "handle": "string",
-          "provider": "string"
-        }
-      ]
+      "twitter_handle": "",
+      "linkedin_profile_url": "https://www.linkedin.com/in/reidhoffman",
+      "address": "United States, US",
+      "birthday": "",
+      "instant_messengers": []
     },
-    "follower_count": 0,
-    "connection_count": 0,
-    "connection_degree": "string"
+    "follower_count": 2807765,
+    "connection_count": 500,
+    "connection_degree": ""
   },
   "career_timeline": {
     "work_experience": [
       {
-        "job_title": "string",
-        "company_name": "string",
-        "company_url": "https://example.com/...",
-        "start_date": "2026-01-01T12:00:00Z",
-        "end_date": "2026-01-01T12:00:00Z",
-        "duration": "string",
-        "location": "string",
-        "description_bullets": [
-          "string"
-        ]
+        "job_title": "",
+        "company_name": "Inflectionai",
+        "company_url": "https://www.linkedin.com/company/inflectionai",
+        "start_date": "",
+        "end_date": "",
+        "duration": "",
+        "location": "Palo Alto, California, United States",
+        "description_bullets": []
+      },
+      {
+        "job_title": "",
+        "company_name": "Greylock Partners",
+        "company_url": "https://www.linkedin.com/company/greylockpartners",
+        "start_date": "",
+        "end_date": "",
+        "duration": "",
+        "location": "Seattle, Washington, United States",
+        "description_bullets": []
       }
     ],
     "education": [
       {
-        "school_name": "string",
-        "degree": "string",
-        "field_of_study": "string",
-        "start_year": 0,
-        "end_year": 0,
-        "grade": "string",
-        "activities": "string"
+        "school_name": "Università degli Studi di Perugia",
+        "degree": "",
+        "field_of_study": "",
+        "start_year": 2024,
+        "end_year": 2024,
+        "grade": "",
+        "activities": ""
       }
     ]
   },
   "skills_and_endorsements": {
-    "skills": [
-      {
-        "skill_name": "string",
-        "endorsement_count": 0
-      }
-    ],
-    "certifications": [
-      {
-        "name": "string",
-        "credential_id": "1234567890",
-        "issued_date": "2026-01-01T12:00:00Z",
-        "issuing_authority": "string"
-      }
-    ],
-    "licenses": [
-      {}
-    ],
-    "volunteer_experience": [
-      {
-        "role": "string",
-        "organization": "string",
-        "duration": "string"
-      }
-    ],
-    "languages": [
-      "string"
-    ],
-    "projects": [
-      {
-        "name": "string",
-        "start_date": "2026-01-01T12:00:00Z",
-        "end_date": "2026-01-01T12:00:00Z",
-        "description": "string"
-      }
-    ],
-    "organizations": [
-      {
-        "name": "string",
-        "role": "string"
-      }
-    ],
-    "services": [
-      "string"
-    ],
+    "skills": [],
+    "certifications": [],
+    "licenses": [],
+    "volunteer_experience": [],
+    "languages": [],
+    "projects": [],
+    "organizations": [],
+    "services": [],
     "recommendations": [
       {
-        "author": "string",
-        "text": "string"
+        "author": "Mike Maples, Jr",
+        "text": "One of the finest people I’ve ever known in business or any field. An exemplar of Silicon Valley at its best. Many know Reid for his success and talent, but he is an equally great person. A rare example of someone who can engage in a discussion and set his ego and self-interest completely aside. Many would like to think they can do this as well, but Reid is as good as I have seen when it comes to…"
+      },
+      {
+        "author": "Mike Maples, Jr",
+        "text": "In spite of his achievements and respect in the tech industry, Reid was one of the first people who spent time with me when I moved to Silicon Valley. As a former enterprise software entrepreneur, I learned a ton from him about what it takes to succeed in the consumer side of things. Since that time I have come to learn that he is an even better person than businessman....he is one of the few…"
       }
     ],
     "published_articles": [
-      "string"
+      "The AI Night Shift",
+      "Going deep on China",
+      "Humanity, society, industry.",
+      "Invention isn't the only bottleneck",
+      "What can we do if the economy grows?"
     ],
-    "patents": [
-      "string"
-    ],
+    "patents": [],
     "honors_awards": [
-      "string"
+      "Sigillum Magnum",
+      "Member, Academy of Arts and Sciences",
+      "Marshall Medal",
+      "CBE",
+      "Global Benefactor"
     ]
   },
-  "error": "string",
+  "url": "https://www.linkedin.com/in/reidhoffman",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

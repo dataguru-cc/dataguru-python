@@ -33,29 +33,36 @@ The shape below comes from the API's published schema. Values are type placehold
 ```json
 {
   "company_page": {
-    "vanity_name": "string",
-    "official_company_name": "string",
-    "website": "string",
-    "industry": "string",
-    "headquarters_address": "string",
-    "founded_year": 0,
-    "company_type": "string",
-    "company_size_bracket": "string",
-    "exact_employee_count_on_linkedin": 0,
-    "follower_count": 0,
-    "employee_headcount_growth_rate_pct": 0.0,
+    "vanity_name": "hubspot",
+    "official_company_name": "HubSpot",
+    "website": "https://hubspot.com",
+    "industry": "Software Development",
+    "headquarters_address": "Cambridge, Massachusetts",
+    "founded_year": 2006,
+    "company_type": "Public Company",
+    "company_size_bracket": "5,001-10,000 employees",
+    "exact_employee_count_on_linkedin": 15036,
+    "follower_count": 1799554,
+    "employee_headcount_growth_rate_pct": "",
     "specialties": [
-      "string"
+      "inbound marketing",
+      "marketing",
+      "internet marketing",
+      "online marketing",
+      "web marketing"
     ],
     "affiliated_pages": [
-      "string"
+      "HubSpot For Startups",
+      "HubSpot for Developers",
+      "CX Spotlight",
+      "HubSpot Help",
+      "Inbound.org Career Center"
     ],
-    "slogan": "string",
-    "description": "string",
-    "logo_url": "https://example.com/...",
-    "url": "https://example.com/..."
+    "slogan": "The agentic customer platform to scale your business.",
+    "description": "HubSpot is a leading agentic customer platform that provides software and support to help businesses grow better. Our platform includes marketing, sales, service, and website management products that start free and scale to meet our customers’ needs at any stage of growth. Today, thousands of customers around the world use our powerful and easy-to-use tools and integrations to attract, engage…",
+    "logo_url": "https://media.licdn.com/dms/image/v2/C4D0BAQF8H-SLmMDZlA/company-logo_200_200/company-logo_200_200/0/1646683330132/hubspot_logo?e=2147483647&v=beta&t=pXw0UYR09FB2Ui4cZJFBH0fusw61I3sH1lgXU8YU5Rg",
+    "url": "https://www.linkedin.com/company/hubspot"
   },
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

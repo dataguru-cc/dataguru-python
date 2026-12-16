@@ -34,35 +34,79 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "url": "https://example.com/...",
+  "query": "London",
+  "url": "https://www.zoopla.co.uk/for-sale/property/london/?pn=1",
   "listing_type": "sale",
-  "total_results": 0,
+  "page": 1,
+  "total_results": 50000,
   "results": [
     {
-      "property_id": "1234567890",
-      "url": "https://example.com/...",
+      "property_id": "74642685",
+      "url": "https://www.zoopla.co.uk/for-sale/details/74642685/",
       "price": {
-        "amount": 0.0,
-        "currency": "USD",
-        "display_price": "string",
-        "price_qualifier": "string"
+        "amount": 269950,
+        "currency": "GBP",
+        "display_price": "£269,950",
+        "price_qualifier": null
       },
-      "bedrooms": 0,
-      "bathrooms": 0,
-      "receptions": 0,
-      "property_type": "string",
-      "address": "string",
-      "summary": "string",
-      "main_image": "string",
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "receptions": 1,
+      "property_type": null,
+      "address": "Memorial Close, Heston TW5",
+      "summary": "Offered to the market with no onward chain and benefiting from an exceptionally long lease of approximately 940 years, this ...",
+      "main_image": "https://lid.zoocdn.com/645/430/3f3ce5ebe066124f43053b73a8c41c79afe45889.jpg:p",
       "agent": {
-        "branch_name": "string",
-        "logo_url": "https://example.com/..."
+        "branch_name": "DBK Estate Agents - Heston",
+        "logo_url": "https://st.zoocdn.com/zoopla_static_agent_logo_(628196).png"
       },
-      "added_or_reduced": "string"
+      "added_or_reduced": "Listed on 30th Oct 2026"
+    },
+    {
+      "property_id": "71705677",
+      "url": "https://www.zoopla.co.uk/for-sale/details/71705677/",
+      "price": {
+        "amount": 290000,
+        "currency": "GBP",
+        "display_price": "£290,000",
+        "price_qualifier": null
+      },
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "receptions": 1,
+      "property_type": null,
+      "address": "Ashburton Road, Croydon CR0",
+      "summary": "Lovely two bedroom ground floor maisonette in this purpose built block just a short walk from Addiscombe High Street and tram ...",
+      "main_image": "https://lid.zoocdn.com/645/430/d0c9e5426d725dfa1097ea36a7f44a67417d9469.jpg:p",
+      "agent": {
+        "branch_name": "Streets Ahead - Croydon",
+        "logo_url": "https://st.zoocdn.com/zoopla_static_agent_logo_(773845).png"
+      },
+      "added_or_reduced": "Listed on 3rd Nov 2025"
+    },
+    {
+      "property_id": "73361426",
+      "url": "https://www.zoopla.co.uk/for-sale/details/73361426/",
+      "price": {
+        "amount": 455000,
+        "currency": "GBP",
+        "display_price": "£455,000",
+        "price_qualifier": null
+      },
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "receptions": 1,
+      "property_type": null,
+      "address": "Rendel House, 20 Goodluck Hope, London E14",
+      "summary": "Positioned on the third floor of the sought after Goodluck Hope development, this immaculate west facing apartment offers a ...",
+      "main_image": "https://lid.zoocdn.com/645/430/e97d5660e2e0dfdf38ff6b1fdeb1833ba1e32371.jpg:p",
+      "agent": {
+        "branch_name": "JOHNS&CO - Canning Town",
+        "logo_url": "https://st.zoocdn.com/zoopla_static_agent_logo_(505166).png"
+      },
+      "added_or_reduced": "Listed on 3rd Jun 2026"
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

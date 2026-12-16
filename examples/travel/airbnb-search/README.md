@@ -35,35 +35,86 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "url": "https://example.com/...",
-  "page": 0,
-  "check_in": "string",
-  "check_out": "string",
-  "total_results": 0,
+  "query": "Orlando, FL",
+  "url": "https://www.airbnb.com/s/Orlando--FL/homes?room_types%5B%5D=Entire+home%2Fapt&checkin=2027-01-15&checkout=2027-01-18",
+  "page": 1,
+  "check_in": "2027-01-15",
+  "check_out": "2027-01-18",
+  "total_results": 18,
   "results": [
     {
-      "listing_id": "1234567890",
-      "url": "https://example.com/...",
-      "title": "string",
-      "subtitle": "string",
-      "rating": 0.0,
-      "reviews_count": 0,
-      "display_price": "string",
-      "discounted_price": "string",
-      "original_price": "string",
-      "price_qualifier": "string",
-      "latitude": 0.0,
-      "longitude": 0.0,
+      "listing_id": "4806365",
+      "url": "https://www.airbnb.com/rooms/4806365",
+      "title": "Condo in Kissimmee",
+      "subtitle": "Resort villa with a jacuzzi, pools, a water park, and a fully equipped kitchen",
+      "rating": 4.87,
+      "reviews_count": 613,
+      "display_price": "$256 for 3 nights, originally $360",
+      "discounted_price": "$256",
+      "original_price": "$360",
+      "price_qualifier": "for 3 nights",
+      "latitude": 28.32996,
+      "longitude": -81.59747,
       "badges": [
-        "string"
+        "Guest favorite"
       ],
       "photos": [
-        "https://example.com/..."
+        "https://a0.muscache.com/im/pictures/1c92a0e1-ef4f-439d-8d66-e25d6eacdc7f.jpg",
+        "https://a0.muscache.com/im/pictures/c055dbc3-4d97-4fb5-9b0a-c3750226a37d.jpg",
+        "https://a0.muscache.com/im/pictures/ad8b4a00-caf9-4a15-af0b-311b9e6fb280.jpg",
+        "https://a0.muscache.com/im/pictures/4b8e44ed-22c1-436c-a291-513978d9f062.jpg",
+        "https://a0.muscache.com/im/pictures/b038c05b-3003-4047-81e4-c21c2f35bfbf.jpg"
+      ]
+    },
+    {
+      "listing_id": "963623512870881244",
+      "url": "https://www.airbnb.com/rooms/963623512870881244",
+      "title": "Tiny home in Kissimmee",
+      "subtitle": "Brand-new 2BR/2BA tiny home, with a pool, a clubhouse, and free parking",
+      "rating": 4.95,
+      "reviews_count": 132,
+      "display_price": "$352 for 3 nights, originally $387",
+      "discounted_price": "$352",
+      "original_price": "$387",
+      "price_qualifier": "for 3 nights",
+      "latitude": 28.3274,
+      "longitude": -81.3891,
+      "badges": [
+        "Guest favorite"
+      ],
+      "photos": [
+        "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6OTYzNjIzNTEyODcwODgxMjQ0/original/2c26adb5-8f40-48b9-b103-ab66b3a23854.jpeg",
+        "https://a0.muscache.com/im/pictures/hosting/Hosting-963623512870881244/original/47cdd994-8d3a-4cbb-91e6-97785682fc1a.png",
+        "https://a0.muscache.com/im/pictures/hosting/Hosting-963623512870881244/original/b94be6dd-9820-4bda-aff9-9974c5440817.png",
+        "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6OTYzNjIzNTEyODcwODgxMjQ0/original/26e2322b-abe1-4935-a29e-a9be7c09880f.jpeg",
+        "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6OTYzNjIzNTEyODcwODgxMjQ0/original/267c4b60-a231-4378-8e13-82b83b80c9fe.jpeg"
+      ]
+    },
+    {
+      "listing_id": "23066558",
+      "url": "https://www.airbnb.com/rooms/23066558",
+      "title": "Condo in Kissimmee",
+      "subtitle": "Resort stay with a pool, a jetted tub, free parking, and a work desk",
+      "rating": 4.72,
+      "reviews_count": 238,
+      "display_price": "$220 for 3 nights, originally $318",
+      "discounted_price": "$220",
+      "original_price": "$318",
+      "price_qualifier": "for 3 nights",
+      "latitude": 28.3315,
+      "longitude": -81.5967,
+      "badges": [
+        "Superhost"
+      ],
+      "photos": [
+        "https://a0.muscache.com/im/pictures/82eb352d-3126-432d-9e77-80e2a883f1e6.jpg",
+        "https://a0.muscache.com/im/pictures/a8bf825f-e450-4e47-9c3d-e3e32667ff24.jpg",
+        "https://a0.muscache.com/im/pictures/79a07c8c-c723-4a8d-8b3e-b08f85d222d9.jpg",
+        "https://a0.muscache.com/im/pictures/ef258bcf-8231-4e72-9c78-6fba9e96eac2.jpg",
+        "https://a0.muscache.com/im/pictures/3a3a6832-9ff0-4af1-8e77-a3c53bdfbd77.jpg"
       ]
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

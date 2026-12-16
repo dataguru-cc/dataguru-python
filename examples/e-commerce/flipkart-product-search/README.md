@@ -33,33 +33,92 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "total_results": 0,
-  "returned_results": 0,
+  "query": "iphone",
+  "total_results": 428,
+  "returned_results": 24,
   "results": [
     {
-      "product_id": "1234567890",
-      "listing_id": "1234567890",
-      "title": "string",
-      "subtitle": "string",
-      "brand": "string",
-      "url": "https://example.com/...",
+      "product_id": "MOBHQV9YCUG4ZQZK",
+      "listing_id": "LSTMOBHQV9YCUG4ZQZKUTWGGY",
+      "title": "Apple iPhone 17 (Black, 256 GB)",
+      "subtitle": null,
+      "brand": "Apple",
+      "url": "https://www.flipkart.com/apple-iphone-17-black-256-gb/p/itmc61b40459dd98?pid=MOBHQV9YCUG4ZQZK",
       "price": {
-        "current_price": 0.0,
-        "original_price": 0.0,
-        "discount_percent": 0.0,
-        "currency": "USD"
+        "current_price": 89100,
+        "original_price": 99900,
+        "discount_percent": 10,
+        "currency": "INR"
       },
-      "rating": 0.0,
-      "rating_count": 0,
-      "review_count": 0,
-      "image": "string",
+      "rating": 4.6,
+      "rating_count": 53085,
+      "review_count": 3638,
+      "image": "https://rukmini1.flixcart.com/image/832/832/xif0q/mobile/2/p/o/-original-imahqvad9pbyujab.jpeg?q=70",
       "key_specs": [
-        "string"
+        "256 GB ROM",
+        "16.0 cm (6.3 inch) Super Retina XDR Display",
+        "48MP + 48MP | 18MP Front Camera",
+        "A19 Chip, 6 Core Processor Processor"
       ],
-      "category": "string",
-      "in_stock": false,
-      "flipkart_assured": false,
+      "category": "Handset",
+      "in_stock": true,
+      "flipkart_assured": true,
+      "sponsored": false
+    },
+    {
+      "product_id": "MOBHQV9YDG7CGRAM",
+      "listing_id": "LSTMOBHQV9YDG7CGRAMOQWOKL",
+      "title": "Apple iPhone 17 (Lavender, 256 GB)",
+      "subtitle": null,
+      "brand": "Apple",
+      "url": "https://www.flipkart.com/apple-iphone-17-lavender-256-gb/p/itm5c650337c09ee?pid=MOBHQV9YDG7CGRAM",
+      "price": {
+        "current_price": 89100,
+        "original_price": 99900,
+        "discount_percent": 10,
+        "currency": "INR"
+      },
+      "rating": 4.6,
+      "rating_count": 53085,
+      "review_count": 3638,
+      "image": "https://rukmini1.flixcart.com/image/832/832/xif0q/mobile/0/a/f/-original-imahqvadmn9uydqz.jpeg?q=70",
+      "key_specs": [
+        "256 GB ROM",
+        "16.0 cm (6.3 inch) Super Retina XDR Display",
+        "48MP + 48MP | 18MP Front Camera",
+        "A19 Chip, 6 Core Processor Processor"
+      ],
+      "category": "Handset",
+      "in_stock": true,
+      "flipkart_assured": true,
+      "sponsored": false
+    },
+    {
+      "product_id": "MOBHQV9YAZYYWY8A",
+      "listing_id": "LSTMOBHQV9YAZYYWY8A6D2THC",
+      "title": "Apple iPhone 17 (White, 256 GB)",
+      "subtitle": null,
+      "brand": "Apple",
+      "url": "https://www.flipkart.com/apple-iphone-17-white-256-gb/p/itm68ad8410784c7?pid=MOBHQV9YAZYYWY8A",
+      "price": {
+        "current_price": 89100,
+        "original_price": 99900,
+        "discount_percent": 10,
+        "currency": "INR"
+      },
+      "rating": 4.6,
+      "rating_count": 53085,
+      "review_count": 3638,
+      "image": "https://rukmini1.flixcart.com/image/832/832/xif0q/mobile/q/x/x/-original-imahqvadj2sps3vz.jpeg?q=70",
+      "key_specs": [
+        "256 GB ROM",
+        "16.0 cm (6.3 inch) Super Retina XDR Display",
+        "48MP + 48MP | 18MP Front Camera",
+        "A19 Chip, 6 Core Processor Processor"
+      ],
+      "category": "Handset",
+      "in_stock": true,
+      "flipkart_assured": true,
       "sponsored": false
     }
   ],

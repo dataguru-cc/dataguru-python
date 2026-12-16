@@ -35,12 +35,30 @@ The shape below comes from the API's published schema. Values are type placehold
 {
   "market_news": [
     {
-      "title": "string",
-      "url": "https://example.com/...",
+      "title": "CNH Industrial upgraded at BofA as farm equipment recovery takes shape",
+      "url": "https://seekingalpha.com/news/4682517-cnh-industrial-upgraded-at-bofa-as-farm-equipment-recovery-takes-shape",
       "tickers": [
-        "string"
+        "CNH"
       ],
-      "publication_date": "2026-01-01T12:00:00Z",
+      "publication_date": "2026-12-15T08:08:50-05:00",
+      "comments_count": 0
+    },
+    {
+      "title": "Goldman Sachs set to lead rivals in US equity capital markets in 2026 - report",
+      "url": "https://seekingalpha.com/news/4682507-goldman-sachs-set-to-lead-rivals-in-us-equity-capital-markets-in-2026-report",
+      "tickers": [
+        "GS"
+      ],
+      "publication_date": "2026-12-15T08:08:04-05:00",
+      "comments_count": 0
+    },
+    {
+      "title": "eBay integrates Depop as it looks to reach younger consumers",
+      "url": "https://seekingalpha.com/news/4682516-ebay-integrates-depop-as-it-looks-to-reach-younger-consumers",
+      "tickers": [
+        "EBAY"
+      ],
+      "publication_date": "2026-12-15T08:07:49-05:00",
       "comments_count": 0
     }
   ],

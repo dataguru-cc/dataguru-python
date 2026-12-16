@@ -32,89 +32,144 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "username": "string",
-  "profile_id": "1234567890",
-  "full_name": "string",
-  "bio": "string",
-  "followers_count": 0,
-  "following_count": 0,
+  "is_business_account": null,
+  "is_professional_account": null,
+  "is_supervision_enabled": null,
+  "is_supervised_by_viewer": null,
+  "is_supervised_user": null,
+  "is_joined_recently": null,
+  "business_email": null,
+  "business_phone_number": null,
+  "business_category_name": null,
+  "overall_category_name": null,
+  "category_enum": null,
+  "category_name": null,
+  "pinned_channels_list_count": null,
+  "highlight_reel_count": null,
+  "username": "nasa",
+  "profile_id": "528817151",
+  "full_name": "NASA",
+  "bio": "Making the seemingly impossible, possible. ✨",
+  "followers_count": 104324819,
+  "following_count": 92,
   "bio_links": [
     {
-      "image_url": "https://example.com/...",
+      "image_url": "",
       "is_pinned": false,
-      "link_id": "1234567890",
-      "link_type": "string",
-      "lynx_url": "https://example.com/...",
-      "media_accent_color_hex": "string",
-      "media_type": "string",
-      "title": "string",
-      "url": "https://example.com/...",
-      "creation_source": "string"
+      "link_id": "17920263086752176",
+      "link_type": "external",
+      "lynx_url": "https://l.instagram.com/?u=https%3A%2F%2Fwww.nasa.gov%2F&e=AUBf76AxnM7A_9Gg1qVHLmA22lvlRaK41xVHBJSsxOn03xedi9AXaC5YfgcN-_PjIF2wx8y_dSO-X25GEzchF_MHKilfO4mNUcQjeBgOiIzNWELMHgZILra9nGb0ppHvUAWERGvl7UJhROyfPyitqA",
+      "media_accent_color_hex": "",
+      "media_type": "none",
+      "title": "NASA.gov Homepage",
+      "url": "https://www.nasa.gov",
+      "creation_source": "NONE"
+    },
+    {
+      "image_url": "",
+      "is_pinned": false,
+      "link_id": "1034821412909488",
+      "link_type": "external",
+      "lynx_url": "https://l.instagram.com/?u=https%3A%2F%2Fscience.nasa.gov%2Ffeature%2Fartemis-ii-preliminary-lunar-science-report%2F&e=AUD3giQ6s21CzbK33t9cvepPTUyqEcvCGkoCkMrbIpTJ56oF7SQt-SwNmltC8u5vhqIaP8ybhWEyB-68d6o7jOl7yu35-HBaCqApKcMj-Z0o6XBUYw660oM-vb4b913HZnmxAJODlDusqgfTonI-bg",
+      "media_accent_color_hex": "",
+      "media_type": "none",
+      "title": "Artemis II Preliminary Lunar Science Report",
+      "url": "https://science.nasa.gov/feature/artemis-ii-preliminary-lunar-science-report/",
+      "creation_source": "NONE"
+    },
+    {
+      "image_url": "",
+      "is_pinned": false,
+      "link_id": "1914502332860485",
+      "link_type": "external",
+      "lynx_url": "https://l.instagram.com/?u=https%3A%2F%2Fwww.nasa.gov%2Fmissions%2Fmoon-base%2Fnasa-provides-progress-update-on-moon-base-rovers%2F&e=AUA_I3XL9MvkXpZs5tFwnd-4x3VJIsmWwGUYtnApTYzm3VkGVJodrR5upjb_Me9Oj3YCowbEoN8KIfrs6rd223ciwlpOsGk5tUxxECQYazGW6tvaxJApN4-_R5bzJ0KYbYy8UmX10ZaYpPufLkMq-g",
+      "media_accent_color_hex": "",
+      "media_type": "none",
+      "title": "Moon Base Updates",
+      "url": "https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/",
+      "creation_source": "NONE"
     }
   ],
-  "profile_pic_url": "https://example.com/...",
-  "profile_pic_url_hd": "https://example.com/...",
+  "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/29090066_159271188110124_1152068159029641216_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GBLhuwEsG5c225AAAAAAAADj9-wPbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Cr0hv4fRlqAQ7kNvwG0boB3&_nc_oc=AdqGbuXto3OqEHaTOdREmvxvmKeviqF7k19myv90eIvwIH92p8-cChnflz24JHrKkXI&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ss=79789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUcoDNnXlSutE1feIOEJI_m6KFaYT4J7NtD1O0NAjU2TA&oe=6B271A69",
+  "profile_pic_url_hd": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/29090066_159271188110124_1152068159029641216_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GBLhuwEsG5c225AAAAAAAADj9-wPbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Cr0hv4fRlqAQ7kNvwG0boB3&_nc_oc=AdqGbuXto3OqEHaTOdREmvxvmKeviqF7k19myv90eIvwIH92p8-cChnflz24JHrKkXI&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ss=79789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUcoDNnXlSutE1feIOEJI_m6KFaYT4J7NtD1O0NAjU2TA&oe=6B271A69",
   "is_private": false,
-  "is_verified": false,
-  "is_business_account": false,
-  "is_professional_account": false,
-  "is_supervision_enabled": false,
-  "is_supervised_by_viewer": false,
-  "is_supervised_user": false,
-  "is_joined_recently": false,
-  "business_email": "user@example.com",
-  "business_phone_number": "string",
-  "business_category_name": "string",
-  "overall_category_name": "string",
-  "category_enum": "string",
-  "category_name": "string",
-  "pinned_channels_list_count": 0,
-  "highlight_reel_count": 0,
+  "is_verified": true,
   "video_timeline": {
-    "count": 0,
-    "videos": [
-      {}
-    ]
+    "count": null,
+    "videos": []
   },
-  "related_profiles": [
-    {}
-  ],
+  "related_profiles": [],
   "owner_to_timeline_media": {
-    "count": 0,
+    "count": null,
     "media": [
       {
-        "id": "1234567890",
-        "shortcode": "string",
-        "type": "string",
-        "product_type": "string",
-        "url": "https://example.com/...",
-        "caption": "string",
+        "id": "4052081580616679119",
+        "shortcode": "Dg74rqNj37P",
+        "type": "Image",
+        "product_type": "feed",
+        "url": "https://www.instagram.com/p/Dg74rqNj37P/",
+        "caption": "Expand your mind...\n\n...say, 3.2 light-years across? This nebula is nicknamed the Exposed Cranium because it looks like a brain inside a skull.\n\n#NASA #Nebula #Brain #Space",
         "hashtags": [
-          "string"
+          "#NASA",
+          "#Nebula",
+          "#Brain",
+          "#Space"
         ],
         "dimensions": {
-          "width": 0,
-          "height": 0
+          "width": null,
+          "height": null
         },
-        "display_url": "https://example.com/...",
-        "images": [
-          {}
-        ],
+        "display_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/958370209_18679269298049152_7018205160297298275_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=AWsfij1OObwQ7kNvwEaa8EM&_nc_oc=AdrekhRTahUEVk7VCHNhmQbPcv4OossFo319M4x-dQboqvnqo3QWyiRZCCwaySSWvEc&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=DShlW0fA43yc_taFRS2hqA&_nc_ss=79789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVm7s0kEyjo2EIGzHC--GZyAabjKr2Uh5U0Se651n0sGg&oe=6B26FAE8",
+        "images": [],
         "owner": {
-          "id": "1234567890",
-          "username": "string"
+          "id": "528817151",
+          "username": "nasa"
         },
         "is_video": false,
-        "has_audio": false,
-        "video_url": "https://example.com/...",
-        "comment": "string",
-        "likes": 0,
-        "preview_likes": 0,
-        "video_view_count": 0,
-        "thumbnail": "string",
-        "timestamp": 0,
-        "timestamp_source": "string",
-        "taken_at_iso": "string"
+        "has_audio": null,
+        "video_url": null,
+        "comment": null,
+        "likes": null,
+        "preview_likes": null,
+        "video_view_count": null,
+        "thumbnail": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/958370209_18679269298049152_7018205160297298275_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=AWsfij1OObwQ7kNvwEaa8EM&_nc_oc=AdrekhRTahUEVk7VCHNhmQbPcv4OossFo319M4x-dQboqvnqo3QWyiRZCCwaySSWvEc&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=DShlW0fA43yc_taFRS2hqA&_nc_ss=79789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVm7s0kEyjo2EIGzHC--GZyAabjKr2Uh5U0Se651n0sGg&oe=6B26FAE8",
+        "timestamp": 1797265788,
+        "timestamp_source": "derived_from_id",
+        "taken_at_iso": "2026-12-14T16:29:48.000Z"
+      },
+      {
+        "id": "4050012015235429437",
+        "shortcode": "Dg0iHhQK_Q9",
+        "type": "Video",
+        "product_type": "clips",
+        "url": "https://www.instagram.com/p/Dg0iHhQK_Q9/",
+        "caption": "In 2026, we sent four astronauts around the Moon, announced 25 missions to the Moon Base, flew our experimental X-59 plane over 40 times, and much, much more. #2026Recap #YearInReview #SpaceFacts",
+        "hashtags": [
+          "#2026Recap",
+          "#YearInReview",
+          "#SpaceFacts"
+        ],
+        "dimensions": {
+          "width": null,
+          "height": null
+        },
+        "display_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/951932484_18677801350049152_8710378086807678228_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=7VN5pyxAsUgQ7kNvwGzGwbG&_nc_oc=Adpa3hcsc461O3nTrCGpZMU41yO9v9s9JItsXqdI9WiZy306XbNVJQhkiUdYrhIRdi4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=DShlW0fA43yc_taFRS2hqA&_nc_ss=79789&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUSjxL13MnszH8kmnGtBaxH5MZ-9gs-_9-DBD51myK-FQ&oe=6B271096",
+        "images": [],
+        "owner": {
+          "id": "528817151",
+          "username": "nasa"
+        },
+        "is_video": true,
+        "has_audio": null,
+        "video_url": null,
+        "comment": null,
+        "likes": null,
+        "preview_likes": null,
+        "video_view_count": null,
+        "thumbnail": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/951932484_18677801350049152_8710378086807678228_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=7VN5pyxAsUgQ7kNvwGzGwbG&_nc_oc=Adpa3hcsc461O3nTrCGpZMU41yO9v9s9JItsXqdI9WiZy306XbNVJQhkiUdYrhIRdi4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=DShlW0fA43yc_taFRS2hqA&_nc_ss=79789&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUSjxL13MnszH8kmnGtBaxH5MZ-9gs-_9-DBD51myK-FQ&oe=6B271096",
+        "timestamp": 1797019076,
+        "timestamp_source": "derived_from_id",
+        "taken_at_iso": "2026-12-11T19:57:56.000Z"
       }
     ]
   },

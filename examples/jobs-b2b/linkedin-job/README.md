@@ -33,27 +33,26 @@ The shape below comes from the API's published schema. Values are type placehold
 ```json
 {
   "job_board_posting": {
-    "job_id": "1234567890",
-    "job_title": "string",
-    "company_name": "string",
-    "company_url": "https://example.com/...",
-    "workplace_type": "string",
-    "job_location": "string",
-    "posted_date": "2026-01-01T12:00:00Z",
-    "applicant_count": 0,
-    "seniority_level": "string",
-    "employment_type": "string",
-    "job_function": "string",
-    "industries": "string",
+    "job_id": "4472384142",
+    "job_title": "",
+    "company_name": "Scribe",
+    "company_url": "https://www.linkedin.com/company/scribehow",
+    "workplace_type": "",
+    "job_location": "San Francisco, CA",
+    "posted_date": "1 week ago",
+    "applicant_count": 200,
+    "seniority_level": "Not Applicable",
+    "employment_type": "Full-time",
+    "job_function": "",
+    "industries": "Software Development",
     "compensation_range": {
       "currency": "USD",
-      "base_salary_min": 0,
-      "base_salary_max": 0
+      "base_salary_min": 140000,
+      "base_salary_max": 165000
     },
-    "job_description_text": "string",
-    "url": "https://example.com/..."
+    "job_description_text": "About Scribe\n\nScribe is where exceptional people come to do the best work of their careers. More than 94% of the Fortune 500 use Scribe to own their specialized intelligence: the unique way their teams work, decide, and get things done. Our Specialized Intelligence platform automatically captures how work happens and turns it into a living asset for people and AI agents.\n\nWe're growing fast…",
+    "url": "https://www.linkedin.com/jobs/view/4472384142"
   },
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

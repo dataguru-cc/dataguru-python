@@ -39,24 +39,64 @@ The shape below comes from the API's published schema. Values are type placehold
   "data": [
     {
       "product_feed": {
-        "product_title": "string",
-        "product_id": "1234567890",
+        "product_title": "Sony WH-1000XM5SA Wireless Noise-Cancelling Headphones",
+        "product_id": null,
         "thumbnail_images": [
-          "string"
+          "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQkO9AZPWL1MOE0Q6owCXai09uBoOAA4UXexE71JWPrndCqqvvfrOcaJxcSV16W4WiF_8nbINKfRKcuAxTxqTVyQbEc2HcwGu_2KEf0yrGqydC1idAwub5M9A"
         ],
-        "direct_merchant_links": [
-          "string"
-        ],
-        "base_price": "string",
+        "direct_merchant_links": [],
+        "base_price": "$241.08",
         "shipping_cost": 0.0,
-        "total_calculated_price": "string",
+        "total_calculated_price": "$241.08",
         "currency": "USD",
-        "seller_store_name": "string",
-        "merchant_rating": 0.0,
-        "product_rating": 0.0,
-        "stock_status": "In stock",
+        "seller_store_name": "eBay - super000170",
+        "merchant_rating": null,
+        "product_rating": 4.4,
+        "stock_status": null,
         "discount_badges": [
-          "string"
+          "5% OFF"
+        ]
+      }
+    },
+    {
+      "product_feed": {
+        "product_title": "Sony headphones wh1000xm5",
+        "product_id": null,
+        "thumbnail_images": [
+          "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQtYZmsYO4Wpaw_pSjecDxGFuRg6i3RgLFZN5lGMqdISMVX7cUugb4f8Lv7nNiSw_J743cMicyW3HWToVgfRktiXi49BpKIw2EXE6e_0OBCagViqSRt4aGi"
+        ],
+        "direct_merchant_links": [],
+        "base_price": "$200.00",
+        "shipping_cost": 0.0,
+        "total_calculated_price": "$200.00",
+        "currency": "USD",
+        "seller_store_name": "Poshmark",
+        "merchant_rating": null,
+        "product_rating": 4.6,
+        "stock_status": null,
+        "discount_badges": [
+          "36% OFF"
+        ]
+      }
+    },
+    {
+      "product_feed": {
+        "product_title": "Sony WH-1000XM5 Wireless Noise-Canceling Over-the-Ear Headphones - Silver - Electronics | Size: s",
+        "product_id": null,
+        "thumbnail_images": [
+          "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSMsAJ_W2hsmoWNT2SnUijxzTqYURfv3bE_FP7r6pIUTavxLdPIYFVFCPz-ifHbd9U4KDbS9ZijtmiDlpluPRnKT4eMyeZ6"
+        ],
+        "direct_merchant_links": [],
+        "base_price": "$119.00",
+        "shipping_cost": 0.0,
+        "total_calculated_price": "$119.00",
+        "currency": "USD",
+        "seller_store_name": "Mercari",
+        "merchant_rating": null,
+        "product_rating": 4.6,
+        "stock_status": null,
+        "discount_badges": [
+          "7% OFF"
         ]
       }
     }

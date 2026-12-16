@@ -35,13 +35,33 @@ The shape below comes from the API's published schema. Values are type placehold
 {
   "stock_ideas": [
     {
-      "title": "string",
-      "author": "string",
-      "ticker": "string",
-      "stance": "string",
-      "summary": "string",
-      "url": "https://example.com/...",
-      "publication_date": "2026-01-01T12:00:00Z",
+      "title": "Mosaic: A Brutal Downcycle Is Creating A Long-Term Buying Opportunity",
+      "author": "IWA Research",
+      "ticker": "MOS",
+      "stance": "Bullish",
+      "summary": "",
+      "url": "https://seekingalpha.com/article/4977911-mosaic-a-brutal-downcycle-is-creating-a-long-term-buying-opportunity#source=section%3Aanalysis%7Csection_asset%3Aheadline%7Curl_first_level%3Astock-ideas",
+      "publication_date": "2026-12-15T07:59:51-05:00",
+      "comments_count": 0
+    },
+    {
+      "title": "If I Could Only Own 5 Stocks, I'd Buy These",
+      "author": "Leo Nelissen",
+      "ticker": "TDG",
+      "stance": "Bullish",
+      "summary": "",
+      "url": "https://seekingalpha.com/article/4977525-if-i-could-only-own-5-stocks-id-buy-these#source=section%3Aanalysis%7Csection_asset%3Aheadline%7Curl_first_level%3Astock-ideas",
+      "publication_date": "2026-12-15T07:30:00-05:00",
+      "comments_count": 0
+    },
+    {
+      "title": "Rio Tinto Is Preparing For Life Beyond Iron Ore (Upgrade)",
+      "author": "Kenio Fontes",
+      "ticker": "RIO",
+      "stance": "Bullish",
+      "summary": "",
+      "url": "https://seekingalpha.com/article/4977897-rio-tinto-is-preparing-for-life-beyond-iron-ore-upgrade#source=section%3Aanalysis%7Csection_asset%3Aheadline%7Curl_first_level%3Astock-ideas",
+      "publication_date": "2026-12-15T07:30:00-05:00",
       "comments_count": 0
     }
   ],

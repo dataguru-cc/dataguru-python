@@ -34,37 +34,54 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "listing_id": "1234567890",
-  "url": "https://example.com/...",
-  "property_name": "string",
-  "overall_rating": 0.0,
-  "total_reviews": 0,
+  "listing_id": "49427482",
+  "url": "https://www.airbnb.com/rooms/49427482",
+  "property_name": "Super Mario's Sky Suite - Epic Universe 3 BD SUITE",
+  "overall_rating": 4.96,
+  "total_reviews": 205,
   "guest_reviews": {
-    "cleanliness_rating": 0.0,
-    "accuracy_rating": 0.0,
-    "communication_rating": 0.0,
-    "location_rating": 0.0,
-    "check_in_rating": 0.0,
-    "value_rating": 0.0,
-    "rating_distribution": {},
+    "cleanliness_rating": 5.0,
+    "accuracy_rating": 5.0,
+    "communication_rating": 4.9,
+    "location_rating": 5.0,
+    "check_in_rating": 5.0,
+    "value_rating": 4.9,
+    "rating_distribution": {
+      "5": 0.9658536585365853,
+      "4": 0.024390243902439025,
+      "3": 0.00975609756097561,
+      "2": 0,
+      "1": 0
+    },
     "guests_mention": [
       {
-        "mention": "string",
-        "count": 0
+        "mention": "Family",
+        "count": 76
+      },
+      {
+        "mention": "Pool",
+        "count": 26
       }
     ],
     "first_page_reviews": [
       {
-        "reviewer": "string",
-        "location": "string",
-        "rating": "string",
-        "stay_info": "string",
-        "room_stayed": "string",
-        "comment": "string"
+        "reviewer": "Alex",
+        "location": "Austin, Texas",
+        "rating": "5 stars",
+        "stay_info": "2 weeks ago · Stayed with kids",
+        "room_stayed": "",
+        "comment": "We had an absolutely amazing 5-day stay at this condo! Everything exceeded our expectations—the place was spotless, super comfortable, and had everything we needed… We had an absolutely amazing 5-day stay at this condo! Everything exceeded our expectations—the place was spotless, super comfortable, and had everything we needed to feel right at home. Great location, smooth check-in, and wonderful…"
+      },
+      {
+        "reviewer": "Christi",
+        "location": "3 years on Airbnb",
+        "rating": "5 stars",
+        "stay_info": "6 days ago · Stayed a few nights",
+        "room_stayed": "",
+        "comment": "This condo was so cute & exceptionally clean! It was 15-20 mins from all the Disney parks, had food places, Publix, coffee, whatever you need within walking distance. Victor was so nice… This condo was so cute & exceptionally clean! It was 15-20 mins from all the Disney parks, had food places, Publix, coffee, whatever you need within walking distance. Victor was so nice & responsive! My boys…"
       }
     ]
   },
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

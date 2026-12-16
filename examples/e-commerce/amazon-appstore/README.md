@@ -33,36 +33,52 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "title": "string",
-  "asin": "string",
-  "url": "https://example.com/...",
-  "location": "string",
-  "price": "string",
-  "price_symbol": "string",
-  "age_rating": "string",
-  "cta": "string",
-  "technical_details": {},
-  "size": "string",
-  "version": "string",
-  "minimum_operating_system": "string",
-  "approximate_download_time": "string",
-  "developer_name": "string",
-  "developer_email": "user@example.com",
-  "developer_more_apps_url": "https://example.com/...",
-  "privacy_policy_url": "https://example.com/...",
-  "privacy_summary": "string",
-  "description": "string",
+  "title": "Onvation Installer",
+  "asin": "B0FKBXFQKC",
+  "url": "https://www.amazon.com/dp/B0FKBXFQKC",
+  "location": "Council B... 51502",
+  "price": "$5.00",
+  "price_symbol": "$",
+  "age_rating": "All Ages",
+  "cta": "Get App",
+  "technical_details": {
+    "Size": "3.5MB",
+    "Version": "1.4.4",
+    "Developed By": "Mitchell Mitchell",
+    "Minimum Operating System": "Android 5.0",
+    "Approximate Download Time": "Less than 30 seconds"
+  },
+  "size": "3.5MB",
+  "version": "1.4.4",
+  "minimum_operating_system": "Android 5.0",
+  "approximate_download_time": "Less than 30 seconds",
+  "developer_name": "Mitchell Mitchell",
+  "developer_email": "name@example.com",
+  "developer_more_apps_url": "https://www.amazon.com/gp/search?index=mobile-apps&field-brandtextbin=Mitchell+Mitchell&search-type=ss",
+  "privacy_policy_url": "https://www.kcprofessional.com/en-us/privacy-policy",
+  "privacy_summary": "Developer has indicated that this app does not collect or transfer user data to third parties. To learn more, visit the developer’s privacy policy .",
+  "description": "Onvation Installer App: Simplifying Smart Restroom Installations Discover the convenience of installing Kimberly-Clark's intelligent restroom systems right from your smartphone with the Onvation Installer app. This app is an essential tool for installers, streamlining the setup process of smart restrooms at your fingertips. Key Features: • Mobile Installation: Perform full installations of smart…",
   "feature_bullets": [
-    "string"
+    "Mobile Installation",
+    "Streamlined setup process",
+    "Accessible within the app",
+    "Efficient installation projects",
+    "Smart restroom systems"
   ],
   "permissions": [
-    "string"
+    "Access information about networks",
+    "Access information about Wi-Fi networks",
+    "Required to be able to access the camera device",
+    "Open network sockets"
   ],
-  "main_image": "string",
+  "main_image": "https://m.media-amazon.com/images/I/51NOO2MAPJL.png",
   "screenshots": [
-    "string"
+    "https://m.media-amazon.com/images/I/81b+q2PR0kL._SL500_.png",
+    "https://m.media-amazon.com/images/I/71ue8B00uyL._SL500_.png",
+    "https://m.media-amazon.com/images/I/71ThNM3HW1L._SL500_.png",
+    "https://m.media-amazon.com/images/I/81G+m0gljsL._SL500_.png",
+    "https://m.media-amazon.com/images/I/917xL1tSO4L._SL500_.png"
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

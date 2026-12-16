@@ -32,24 +32,25 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "server_id": "1234567890",
-  "name": "string",
-  "profile_url": "https://example.com/...",
-  "invite_url": "https://example.com/...",
-  "about": "string",
+  "server_id": "662267976984297473",
+  "name": "Midjourney",
+  "profile_url": "https://discord.com/servers/midjourney-662267976984297473",
+  "invite_url": "https://discord.gg/midjourney",
+  "about": "Midjourney is a new emerging text-to-image AI that brings your imagination into reality. Simply submit a text prompt and the bot will generate a beautiful piece of art in under 60 seconds. \n\nThis community is ready and eager to help you with anything Midjourney related. Explore our resource channels, prompt-crafting forum and support channels, where our team of guides is ready to help you around…",
   "about_highlights": [
-    "string"
+    "🤖 Try out the official Midjourney text-to-image AI",
+    "👥 Weekly office hours with newest updates and the future",
+    "🎨 Chat with other creators about their real-life projects",
+    "🔍 Ask questions and explore prompting tips"
   ],
-  "social_links": [
-    "https://example.com/..."
-  ],
-  "code_or_slug": "string",
-  "icon_url": "https://example.com/...",
-  "banner_url": "https://example.com/...",
-  "splash_url": "https://example.com/...",
-  "approximate_member_count": 0,
-  "approximate_presence_count": 0,
-  "scraped_at": "2026-01-01T12:00:00Z",
+  "social_links": [],
+  "code_or_slug": "midjourney",
+  "icon_url": "https://cdn.discordapp.com/icons/662267976984297473/39128f6c9fc33f4c95a27d4c601ad7db.png",
+  "banner_url": "https://cdn.discordapp.com/banners/662267976984297473/63249e6867f276efc07d32793b7b3b5a.png",
+  "splash_url": "https://cdn.discordapp.com/discovery-splashes/662267976984297473/4798759e115d2500fef16347d578729a.jpg?size=512&format=auto",
+  "approximate_member_count": 18070421,
+  "approximate_presence_count": 509359,
+  "scraped_at": "2026-12-15T13:05:32.846384+00:00",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

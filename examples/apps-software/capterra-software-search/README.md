@@ -35,50 +35,128 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
+  "query": "crm",
   "source": "category",
   "category": {
-    "name": "string",
-    "url": "https://example.com/...",
-    "total_products": 0,
-    "page": 0
+    "name": "CRM Software",
+    "url": "https://www.capterra.com/customer-relationship-management-software/",
+    "total_products": 2080,
+    "page": 1
   },
   "related_categories": [
     {
-      "name": "string",
-      "url": "https://example.com/..."
+      "name": "CRM",
+      "url": "https://www.capterra.com/customer-relationship-management-software/"
+    },
+    {
+      "name": "Mac CRM",
+      "url": "https://www.capterra.com/mac-crm-software/"
+    },
+    {
+      "name": "Online CRM",
+      "url": "https://www.capterra.com/online-crm-software/"
     }
   ],
-  "result_count": 0,
+  "result_count": 25,
   "results": [
     {
-      "position": 0,
-      "product_id": "1234567890",
-      "name": "string",
-      "url": "https://example.com/...",
-      "reviews_url": "https://example.com/...",
-      "vendor": "string",
-      "logo": "string",
-      "short_description": "string",
-      "description": "string",
-      "rating": 0.0,
-      "review_count": 0,
+      "position": 2,
+      "product_id": "245800",
+      "name": "monday CRM",
+      "url": "https://www.capterra.com/p/245800/Monday-CRM/",
+      "reviews_url": "https://www.capterra.com/p/245800/Monday-CRM/reviews/",
+      "vendor": "monday.com",
+      "logo": "https://gdm-catalog-fmapi-prod.imgix.net/ProductLogo/89099d96-d149-4414-ae0d-25607ca4cd8a.png",
+      "short_description": "monday CRM enables revenue teams to improve efficiency at every stage of the customer journey.",
+      "description": "monday CRM enables revenue teams to improve efficiency at every stage of the customer journey. The intuitive interface combined with automations and AI, allows revenue leaders to adapt the CRM to their own sales process while cutting costs and saving time. With all customer information centralized in one place, powerful integrations, and custom dashboards and permissions, revenue leaders can…",
+      "rating": 4.7,
+      "review_count": 468,
       "ratings": {
-        "ease_of_use": 0.0,
-        "customer_service": 0.0,
-        "features": 0.0,
-        "value_for_money": 0.0
+        "ease_of_use": 4.7,
+        "customer_service": null,
+        "features": 4.5,
+        "value_for_money": 4.5
       },
-      "rating_breakdown": {},
-      "recommend_percent": 0,
+      "rating_breakdown": {
+        "1": 0,
+        "2": 5,
+        "3": 8,
+        "4": 116,
+        "5": 339
+      },
+      "recommend_percent": 85,
+      "has_free_trial": true,
+      "has_free_version": false,
+      "starting_price": 12.0,
+      "integrations_count": 23,
+      "top_features": [],
+      "sponsored": true
+    },
+    {
+      "position": 4,
+      "product_id": "116272",
+      "name": "Daylite",
+      "url": "https://www.capterra.com/p/116272/Daylite-for-Mac/",
+      "reviews_url": "https://www.capterra.com/p/116272/Daylite-for-Mac/reviews/",
+      "vendor": "Marketcircle",
+      "logo": "https://gdm-catalog-fmapi-prod.imgix.net/ProductLogo/ca07dfe8-c3e9-49db-8ee8-c8a73118c04b.png",
+      "short_description": "Daylite helps service-based businesses manage clients, projects, and new client opportunities in one app — driving their growth.",
+      "description": "Daylite is the all-in-one app built for service-based businesses to manage the entire client cycle in one place. From first meeting to repeat business, Daylite connects every step of the journey, eliminating wasted time and missed details from disconnected tools. It combines CRM, project management, calendars, tasks, notes, and email into one system designed for Apple users. Capture and track…",
+      "rating": 4.6,
+      "review_count": 362,
+      "ratings": {
+        "ease_of_use": 4.4,
+        "customer_service": 4.6,
+        "features": 4.5,
+        "value_for_money": 4.4
+      },
+      "rating_breakdown": {
+        "1": 2,
+        "2": 6,
+        "3": 20,
+        "4": 85,
+        "5": 249
+      },
+      "recommend_percent": 83,
       "has_free_trial": false,
       "has_free_version": false,
-      "starting_price": 0.0,
-      "integrations_count": 0,
-      "top_features": [
-        "string"
-      ],
-      "sponsored": false
+      "starting_price": null,
+      "integrations_count": null,
+      "top_features": [],
+      "sponsored": true
+    },
+    {
+      "position": 14,
+      "product_id": "162588",
+      "name": "HoneyBook",
+      "url": "https://www.capterra.com/p/162588/HoneyBook/",
+      "reviews_url": "https://www.capterra.com/p/162588/HoneyBook/reviews/",
+      "vendor": "HoneyBook",
+      "logo": "https://gdm-catalog-fmapi-prod.imgix.net/ProductLogo/8c70159d-32c2-43c6-87a7-f1f66d5d622b.png",
+      "short_description": "Every CRM tool you need to manage clients, proposals, contracts, invoices, payments, and more. Start your 7 day free trial today.",
+      "description": "The go-to CRM for independent professionals—that's HoneyBook. HoneyBook makes it easy to book more clients, manage projects, and get paid all in one place. With proposals, invoices, contracts, payments, and scheduling at your fingertips, you have everything you need to give clients a great experience. Start your 7 day free trial today.",
+      "rating": 4.7,
+      "review_count": 695,
+      "ratings": {
+        "ease_of_use": 4.6,
+        "customer_service": null,
+        "features": 4.5,
+        "value_for_money": 4.6
+      },
+      "rating_breakdown": {
+        "1": 10,
+        "2": 9,
+        "3": 25,
+        "4": 77,
+        "5": 574
+      },
+      "recommend_percent": 87,
+      "has_free_trial": true,
+      "has_free_version": false,
+      "starting_price": 36.0,
+      "integrations_count": 75,
+      "top_features": [],
+      "sponsored": true
     }
   ],
   "_metadata": {

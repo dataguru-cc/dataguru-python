@@ -34,81 +34,106 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "origin": "string",
-  "destination": "string",
-  "url": "https://example.com/...",
-  "canonical_url": "https://example.com/...",
-  "heading": "string",
-  "route_stats": {},
+  "query": "JFK-LAX",
+  "origin": "JFK",
+  "destination": "LAX",
+  "url": "https://www.kayak.com/flight-routes/JFK/LAX",
+  "canonical_url": "https://www.kayak.com/flight-routes/New-York-John-F-Kennedy-Intl-JFK/Los-Angeles-LAX",
+  "heading": "$179 - Find Cheap Flights from New York John F Kennedy Airport to Los Angeles - Compare and Save",
+  "route_stats": {
+    "low_season": "October",
+    "high_season": "July",
+    "cheapest_flight": "$179"
+  },
   "direct_airlines": [
-    "string"
+    "JetBlue",
+    "American Airlines",
+    "Delta"
   ],
   "airline_matched": false,
   "total_deals": 0,
-  "primary_flight": {
-    "deal_type": "string",
-    "dates": "string",
-    "airline": "string",
-    "price": "string",
-    "legs": [
-      {
-        "times": "string",
-        "route": "string",
-        "duration": "string",
-        "stops": "string"
-      }
-    ]
-  },
+  "primary_flight": null,
   "booking_contact": {
-    "airline": "string",
-    "official_website": "string",
-    "booking_url": "https://example.com/...",
-    "customer_support": "string"
+    "airline": "JetBlue",
+    "official_website": "https://www.google.com/search?q=JetBlue+official+website",
+    "booking_url": "https://www.google.com/search?q=Book+JetBlue+flight",
+    "customer_support": "Check official airline website"
   },
-  "deals": [
-    {
-      "deal_type": "string",
-      "dates": "string",
-      "airline": "string",
-      "price": "string",
-      "legs": [
-        {
-          "times": "string",
-          "route": "string",
-          "duration": "string",
-          "stops": "string"
-        }
-      ]
-    }
-  ],
+  "deals": [],
   "structured_flights": [
     {
-      "airline": "string",
-      "departure_time": "string",
-      "duration": "string",
-      "origin_airport": "string",
-      "origin_geo": {},
-      "destination_airport": "string",
-      "destination_geo": {},
-      "price": 0.0,
+      "airline": "American Airlines",
+      "departure_time": "21:30",
+      "duration": "6h 28m",
+      "origin_airport": "New York John F Kennedy Intl",
+      "origin_geo": {
+        "latitude": 40.63983,
+        "longitude": -73.77874,
+        "@type": "GeoCoordinates"
+      },
+      "destination_airport": "Los Angeles",
+      "destination_geo": {
+        "latitude": 33.9429372288584,
+        "longitude": -118.41034329101564,
+        "@type": "GeoCoordinates"
+      },
+      "price": 342,
+      "currency": "USD"
+    },
+    {
+      "airline": "American Airlines",
+      "departure_time": "09:10",
+      "duration": "6h 21m",
+      "origin_airport": "New York John F Kennedy Intl",
+      "origin_geo": {
+        "latitude": 40.63983,
+        "longitude": -73.77874,
+        "@type": "GeoCoordinates"
+      },
+      "destination_airport": "Los Angeles",
+      "destination_geo": {
+        "latitude": 33.9429372288584,
+        "longitude": -118.41034329101564,
+        "@type": "GeoCoordinates"
+      },
+      "price": 342,
+      "currency": "USD"
+    },
+    {
+      "airline": "JetBlue",
+      "departure_time": "06:00",
+      "duration": "6h 22m",
+      "origin_airport": "New York John F Kennedy Intl",
+      "origin_geo": {
+        "latitude": 40.63983,
+        "longitude": -73.77874,
+        "@type": "GeoCoordinates"
+      },
+      "destination_airport": "Los Angeles",
+      "destination_geo": {
+        "latitude": 33.9429372288584,
+        "longitude": -118.41034329101564,
+        "@type": "GeoCoordinates"
+      },
+      "price": 342,
       "currency": "USD"
     }
   ],
   "layover_and_delay_insights": [
     {
-      "question": "string",
-      "answer": "string"
-    }
-  ],
-  "faqs": [
+      "question": "How much is a round-trip flight from New York John F Kennedy Intl Airport to Los Angeles?",
+      "answer": "This analysis is based on the cheapest round-trip price found on KAYAK in the last 12 months by searching for a flight from New York John F Kennedy Intl Airport to Los Angeles departing in january. Round-trip flights from New York John F Kennedy Intl Airport to Los Angeles typically range from $349 to $568. The lowest price found in the past 5 days was $342, on American Airlines."
+    },
     {
-      "question": "string",
-      "answer": "string"
+      "question": "What's the cheapest day of the week to fly from New York John F Kennedy Intl Airport to Los Angeles?",
+      "answer": "Based on deals KAYAK users found in the last 12 months, Tuesday is the cheapest day of the week to fly from New York John F Kennedy Intl Airport to Los Angeles. It’s 3% cheaper than the average day, while Sunday is the most expensive, with prices 18% higher."
+    },
+    {
+      "question": "What’s the cheapest month to fly from New York John F Kennedy Intl Airport to Los Angeles?",
+      "answer": "KAYAK internal proprietary data takes all prices for each month over the last 12 months for round-trip flights from New York John F Kennedy Intl Airport to Los Angeles, removes the top 0.1% to account for outliers and then takes the median of all values for each month. •January is the cheapest month to fly from New York John F Kennedy Intl Airport to Los Angeles at $338 round-trip. •December…"
     }
   ],
-  "message": "string",
-  "error": "string",
+  "faqs": [],
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

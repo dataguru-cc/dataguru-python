@@ -34,87 +34,151 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "url": "https://example.com/...",
-  "title": "string",
-  "description": "string",
-  "primary_photo": "https://example.com/...",
-  "zpid": "1234567890",
-  "price": 0.0,
-  "zestimate": 0.0,
-  "rent_zestimate": 0.0,
-  "bedrooms": 0.0,
-  "bathrooms": 0.0,
-  "living_area_sqft": 0.0,
-  "year_built": 0.0,
-  "home_type": "string",
-  "home_status": "string",
-  "days_on_zillow": 0.0,
+  "url": "https://www.zillow.com/homedetails/8817-Whitter-Dr-84-Austin-TX-78747/339448019_zpid/",
+  "title": "8817 Whitter Dr #84, Austin, TX 78747 | MLS #2117803 | Zillow",
+  "description": "Zillow has 36 photos of this $325,000 3 beds, 3 baths, 1,844 Square Feet condo home located at 8817 Whitter Dr #84, Austin, TX 78747 built in 2020. MLS #2117803.",
+  "primary_photo": "https://photos.zillowstatic.com/fp/58b44dbc2b0d59b6ec45fdfcde48b7b3-cc_ft_1536.jpg",
+  "zpid": "339448019",
+  "price": 325000,
+  "zestimate": 320200,
+  "rent_zestimate": 1868,
+  "bedrooms": 3,
+  "bathrooms": 3,
+  "living_area_sqft": 1844,
+  "year_built": 2020,
+  "home_type": "CONDO",
+  "home_status": "FOR_SALE",
+  "days_on_zillow": 6,
   "address": {
-    "street": "string",
-    "city": "string",
-    "state": "string",
-    "zipcode": "string"
+    "street": "8817 Whitter Dr #84",
+    "city": "Austin",
+    "state": "TX",
+    "zipcode": "78747"
   },
-  "latitude": 0.0,
-  "longitude": 0.0,
+  "latitude": 30.154953,
+  "longitude": -97.7573,
   "photos": [
-    "https://example.com/..."
+    "https://photos.zillowstatic.com/fp/58b44dbc2b0d59b6ec45fdfcde48b7b3-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/9808bd984c8b802985f518d40d6ab3c4-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/8f8ac7b14ccde7cb280fce6831229d76-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/45d2631939b2050b1c27ade81ef9f29f-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/84561cf5b977aebe61692074e9ebc3bb-cc_ft_1536.jpg"
   ],
   "price_history": [
-    "string"
+    {
+      "date": "2026-12-09",
+      "time": 1796774400000,
+      "price": 325000,
+      "pricePerSquareFoot": 176,
+      "priceChangeRate": 0,
+      "event": "Listed for sale",
+      "source": "Unlock MLS",
+      "buyerAgent": null,
+      "sellerAgent": null,
+      "showCountyLink": false,
+      "postingIsRental": false,
+      "attributeSource": {
+        "infoString1": "2117803",
+        "infoString2": "Unlock MLS",
+        "infoString3": "https://photos.zillowstatic.com/fp/410aa80cbd8a38ab49e64bd71d94162b-zillow_web_logo_inf_11.jpg"
+      }
+    }
   ],
   "tax_history": [
-    "string"
+    {
+      "time": 1765804896761,
+      "taxPaid": 9277.02,
+      "taxIncreaseRate": -0.129247,
+      "value": 395362,
+      "valueIncreaseRate": -0.15323724
+    },
+    {
+      "time": 1734268896761,
+      "taxPaid": 10654.02,
+      "taxIncreaseRate": -0.03331234,
+      "value": 466910,
+      "valueIncreaseRate": -0.106419705
+    },
+    {
+      "time": 1702646496761,
+      "taxPaid": 11021.16,
+      "taxIncreaseRate": -0.013393883,
+      "value": 522516,
+      "valueIncreaseRate": 0.01732614
+    }
   ],
   "schools_and_neighborhood": {
-    "neighborhood": "string",
+    "neighborhood": "Bluff Springs",
     "assigned_schools": [
       {
-        "level": "string",
-        "name": "string",
-        "grades": "string",
-        "distance_miles": 0.0,
-        "greatschools_rating": 0.0
-      }
-    ],
-    "shopping_centers": [
+        "level": "Primary",
+        "name": "Blazier Elementary School",
+        "grades": "PK-6",
+        "distance_miles": 0.4,
+        "greatschools_rating": 6
+      },
       {
-        "name": "string",
-        "distance": "string",
-        "drive_time": "string"
+        "level": "Middle",
+        "name": "Paredes Middle School",
+        "grades": "6-8",
+        "distance_miles": 3.3,
+        "greatschools_rating": 2
       }
     ],
-    "walk_score": 0.0,
-    "transit_score": 0.0,
-    "bike_score": 0.0,
-    "flood_hazard_score": "string"
+    "shopping_centers": [],
+    "walk_score": null,
+    "transit_score": null,
+    "bike_score": null,
+    "flood_hazard_score": null
   },
   "schools": [
-    "string"
+    {
+      "level": "Primary",
+      "name": "Blazier Elementary School",
+      "grades": "PK-6",
+      "distance_miles": 0.4,
+      "greatschools_rating": 6
+    },
+    {
+      "level": "Middle",
+      "name": "Paredes Middle School",
+      "grades": "6-8",
+      "distance_miles": 3.3,
+      "greatschools_rating": 2
+    },
+    {
+      "level": "High",
+      "name": "Akins High School",
+      "grades": "9-12",
+      "distance_miles": 2.6,
+      "greatschools_rating": 4
+    }
   ],
-  "neighborhood": "string",
-  "shopping_centers": [
-    "string"
-  ],
-  "hoa_fee": 0.0,
-  "lot_size": "string",
+  "neighborhood": "Bluff Springs",
+  "shopping_centers": [],
+  "hoa_fee": "$60 monthly",
+  "lot_size": "4,255 sqft",
   "heating": [
-    "string"
+    "Central"
   ],
   "cooling": [
-    "string"
+    "Ceiling Fan(s)",
+    "Central Air"
   ],
   "parking": [
-    "string"
+    "Detached",
+    "Driveway",
+    "Garage",
+    "Garage Door Opener"
   ],
   "agent": {
-    "name": "string",
-    "phone": "string",
-    "email": "user@example.com",
-    "broker_name": "string",
-    "broker_phone": "string",
-    "mls_id": "1234567890",
-    "mls_name": "string"
+    "name": "Brooke Roeder",
+    "phone": "+1 555-0100",
+    "email": null,
+    "broker_name": "Christies Intl Real Estate Lone Star",
+    "broker_phone": "+1 555-0100",
+    "mls_id": "2117803",
+    "mls_name": "Unlock MLS"
   },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",

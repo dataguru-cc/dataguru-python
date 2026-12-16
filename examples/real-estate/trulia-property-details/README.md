@@ -34,87 +34,228 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "url": "https://example.com/...",
-  "title": "string",
-  "description": "string",
-  "primary_photo": "https://example.com/...",
-  "zpid": "1234567890",
-  "price": 0.0,
-  "zestimate": 0.0,
-  "rent_zestimate": 0.0,
-  "bedrooms": 0.0,
-  "bathrooms": 0.0,
-  "living_area_sqft": 0.0,
-  "year_built": 0.0,
-  "home_type": "string",
-  "home_status": "string",
-  "days_on_zillow": 0.0,
+  "url": "https://www.trulia.com/home/2016-dinsdale-ln-austin-tx-78741-145654947",
+  "title": "2016 Dinsdale Ln, Austin, TX 78741 | MLS# 3500356 | Trulia",
+  "description": "2016 Dinsdale Ln, Austin, TX 78741 is a 1,704 sqft, 2 bed, 2 bath Condo listed for $389,000. Modern 2-story detached condo in the gated Edgewick community just minutes from Downtown Austin, Lady Bird Lake, and South Congress!...",
+  "primary_photo": "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/fc1c6fd07f2d7444b78c9ff0026a96fb-full.jpg",
+  "zpid": "145654947",
+  "price": 389000,
+  "zestimate": 381600,
+  "rent_zestimate": 2457,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "living_area_sqft": 1704,
+  "year_built": 2016,
+  "home_type": "CONDO",
+  "home_status": "FOR_SALE",
+  "days_on_zillow": 0,
   "address": {
-    "street": "string",
-    "city": "string",
-    "state": "string",
-    "zipcode": "string"
+    "street": "2016 Dinsdale Ln",
+    "city": "Austin",
+    "state": "TX",
+    "zipcode": "78741"
   },
-  "latitude": 0.0,
-  "longitude": 0.0,
+  "latitude": 30.22595977783203,
+  "longitude": -97.73858642578125,
   "photos": [
-    "https://example.com/..."
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/fc1c6fd07f2d7444b78c9ff0026a96fb-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/f4f9da9edc64ae66d4b2b7243c6ddb5e-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0b9914d0405b6d4697bf183b67cf18e0-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/e426b4e0547f3128ce67d3e9399be3a4-full.jpg",
+    "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/8b68a3a147c688c1c39f7f4384b4bbbb-full.jpg"
   ],
   "price_history": [
-    "string"
+    {
+      "__typename": "HOME_PriceHistoryChangeEvent",
+      "date": "2025-07-11T00:00:00+00:00",
+      "formattedDate": "Jul 11, 2025",
+      "event": "PriceChange",
+      "source": "Zillow Rentals",
+      "mlsLogo": null,
+      "price": {
+        "price": 2800,
+        "formattedPrice": "$2,800",
+        "formattedPriceAbb": "$2.8K",
+        "__typename": "HOME_SinglePrice"
+      },
+      "priceChange": {
+        "priceChangeValue": {
+          "formattedPrice": "$100",
+          "__typename": "HOME_SinglePrice"
+        },
+        "priceChangePercent": -0.034482758620689655,
+        "formattedPriceChangePercent": "3%",
+        "priceChangeDirection": "DOWN",
+        "__typename": "HOME_PriceChange"
+      },
+      "attributes": []
+    },
+    {
+      "__typename": "HOME_PriceHistoryChangeEvent",
+      "date": "2025-06-05T00:00:00+00:00",
+      "formattedDate": "Jun 5, 2025",
+      "event": "PriceChange",
+      "source": "Unlock MLS #6135270",
+      "mlsLogo": null,
+      "price": {
+        "price": 399999,
+        "formattedPrice": "$399,999",
+        "formattedPriceAbb": "$400K",
+        "__typename": "HOME_SinglePrice"
+      },
+      "priceChange": {
+        "priceChangeValue": {
+          "formattedPrice": "$20,001",
+          "__typename": "HOME_SinglePrice"
+        },
+        "priceChangePercent": -0.04762142857142857,
+        "formattedPriceChangePercent": "5%",
+        "priceChangeDirection": "DOWN",
+        "__typename": "HOME_PriceChange"
+      },
+      "attributes": []
+    },
+    {
+      "__typename": "HOME_PriceHistoryChangeEvent",
+      "date": "2025-01-18T00:00:00+00:00",
+      "formattedDate": "Jan 18, 2025",
+      "event": "PriceChange",
+      "source": "Unlock MLS #6135270",
+      "mlsLogo": null,
+      "price": {
+        "price": 399999,
+        "formattedPrice": "$399,999",
+        "formattedPriceAbb": "$400K",
+        "__typename": "HOME_SinglePrice"
+      },
+      "priceChange": {
+        "priceChangeValue": {
+          "formattedPrice": "$30,001",
+          "__typename": "HOME_SinglePrice"
+        },
+        "priceChangePercent": -0.06976976744186046,
+        "formattedPriceChangePercent": "7%",
+        "priceChangeDirection": "DOWN",
+        "__typename": "HOME_PriceChange"
+      },
+      "attributes": []
+    }
   ],
   "tax_history": [
-    "string"
+    {
+      "year": 2025,
+      "taxValue": {
+        "formattedPrice": "$6,961",
+        "__typename": "HOME_SinglePrice"
+      },
+      "totalAssessment": {
+        "formattedPrice": "$340,124",
+        "__typename": "HOME_SinglePrice"
+      },
+      "taxChangeValue": null,
+      "changeValue": null,
+      "__typename": "HOME_Assessments"
+    }
   ],
   "schools_and_neighborhood": {
-    "neighborhood": "string",
+    "neighborhood": "Parker Lane",
     "assigned_schools": [
       {
-        "level": "string",
-        "name": "string",
-        "grades": "string",
-        "distance_miles": 0.0,
-        "greatschools_rating": 0.0
+        "level": "Middle",
+        "name": "Fulmore Middle School",
+        "grades": "",
+        "distance_miles": "19.2 miles",
+        "greatschools_rating": 4
+      },
+      {
+        "level": "Elementary",
+        "name": "Linder Elementary School",
+        "grades": "",
+        "distance_miles": "0.1 miles",
+        "greatschools_rating": 2
       }
     ],
     "shopping_centers": [
       {
-        "name": "string",
-        "distance": "string",
-        "drive_time": "string"
+        "name": "Shopping center (Austin)",
+        "distance": "10.7 miles",
+        "drive_time": "24 min drive"
+      },
+      {
+        "name": "Twin Oaks Shopping Center (Austin)",
+        "distance": "1.2 miles",
+        "drive_time": "3 min drive"
       }
     ],
-    "walk_score": 0.0,
-    "transit_score": 0.0,
-    "bike_score": 0.0,
-    "flood_hazard_score": "string"
+    "walk_score": null,
+    "transit_score": null,
+    "bike_score": null,
+    "flood_hazard_score": null
   },
   "schools": [
-    "string"
+    {
+      "level": "Middle",
+      "name": "Fulmore Middle School",
+      "grades": "",
+      "distance_miles": "19.2 miles",
+      "greatschools_rating": 4
+    },
+    {
+      "level": "Elementary",
+      "name": "Linder Elementary School",
+      "grades": "",
+      "distance_miles": "0.1 miles",
+      "greatschools_rating": 2
+    },
+    {
+      "level": "High",
+      "name": "Travis High School",
+      "grades": "",
+      "distance_miles": "15.5 miles",
+      "greatschools_rating": 1
+    }
   ],
-  "neighborhood": "string",
+  "neighborhood": "Parker Lane",
   "shopping_centers": [
-    "string"
+    {
+      "name": "Shopping center (Austin)",
+      "distance": "10.7 miles",
+      "drive_time": "24 min drive"
+    },
+    {
+      "name": "Twin Oaks Shopping Center (Austin)",
+      "distance": "1.2 miles",
+      "drive_time": "3 min drive"
+    },
+    {
+      "name": "Brodie Oaks Shopping Center (Austin)",
+      "distance": "3.4 miles",
+      "drive_time": "7 min drive"
+    }
   ],
-  "hoa_fee": 0.0,
-  "lot_size": "string",
+  "hoa_fee": "$400/Monthly",
+  "lot_size": "1,176 sq ft",
   "heating": [
-    "string"
+    "Central",
+    "Natural Gas"
   ],
   "cooling": [
-    "string"
+    "Central Air"
   ],
   "parking": [
-    "string"
+    "Garage spaces: 1",
+    "Covered spaces: 1",
+    "Parking spaces: 1",
+    "Assigned"
   ],
   "agent": {
-    "name": "string",
-    "phone": "string",
-    "email": "user@example.com",
-    "broker_name": "string",
-    "broker_phone": "string",
-    "mls_id": "1234567890",
-    "mls_name": "string"
+    "name": "Nicholas Bludau",
+    "phone": "+1 555-0100",
+    "email": "",
+    "broker_name": "Austin Marketing + Development",
+    "broker_phone": "+1 555-0100",
+    "mls_id": "3500356",
+    "mls_name": "Unlock MLS"
   },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",

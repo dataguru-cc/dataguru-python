@@ -38,64 +38,256 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "hotel_id": "1234567890",
-  "name": "string",
-  "url": "https://example.com/...",
-  "check_in": "string",
-  "check_out": "string",
-  "star_rating": 0.0,
+  "hotel_id": "3236020",
+  "name": "Holiday Inn Express Dubai Airport by IHG",
+  "url": "https://www.hotels.com/ho338989/holiday-inn-express-dubai-airport-an-ihg-hotel-dubai-united-arab-emirates/",
+  "check_in": "2026-12-29",
+  "check_out": "2026-12-31",
+  "star_rating": 3.0,
   "vip_access": false,
-  "address": "string",
+  "address": "Opp. Dubai Int'l Airport Terminal 3, PO Box 35257, Umm Ramool, Dubai",
   "coordinates": {
-    "latitude": 0.0,
-    "longitude": 0.0
+    "latitude": 25.242755,
+    "longitude": 55.359604
   },
-  "rating": 0.0,
-  "rating_label": "string",
-  "reviews_count": 0,
-  "tagline": "string",
-  "description": "string",
-  "area_description": "string",
+  "rating": 8.0,
+  "rating_label": null,
+  "reviews_count": 1531,
+  "tagline": "Hotel with restaurant, near Dubai Festival City Mall",
+  "description": "Located just 2.9 mi (4.6 km) from the airport, Holiday Inn Express Dubai Airport by IHG offers a free shuttle (available 24 hours). The restaurant is the perfect spot for a bite to eat, and after visiting the 24-hour fitness center for a workout, you can unwind with a drink at the bar/lounge. Also, Dubai Creek and Gold Souk are within a short drive. Fellow travelers say great things about the…",
+  "area_description": "Near a metro station, Holiday Inn Express Dubai Airport by IHG is in Garhoud, a neighborhood in Dubai with good airport proximity. Gold Souk and City Centre Deira are worth checking out if shopping is on the agenda, while those wishing to experience the area's natural beauty can explore Dubai Creek and Jumeirah Beach. Museum of the Future and Global Village are not to be missed.",
   "languages": [
-    "string"
+    "Arabic",
+    "English",
+    "Filipino",
+    "French",
+    "Hindi"
   ],
   "top_amenities": [
-    "string"
+    "Airport transportation included",
+    "Bar and lounge",
+    "Restaurant",
+    "Buffet breakfast included",
+    "24-hour fitness center"
   ],
-  "amenities_by_category": {},
+  "amenities_by_category": {
+    "Internet": [
+      "Available in all rooms: Free WiFi and wired internet",
+      "Available in some public areas: Free WiFi"
+    ],
+    "Parking": [
+      "Free self parking on site",
+      "Wheelchair-accessible parking available"
+    ],
+    "Shuttle": [
+      "24-hour free round-trip airport shuttle at scheduled times",
+      "Free area shuttle",
+      "Limo/town car service",
+      "Guests must contact the property 48 hours prior to arrival for details"
+    ],
+    "Breakfast": [
+      "Buffet breakfast included",
+      "Served daily from 6 AM - 10 AM"
+    ],
+    "Food and drink": [
+      "A bar/lounge",
+      "A restaurant",
+      "Snack bar/deli"
+    ],
+    "Restaurants on site": [
+      "Onsite venue - This restaurant serves breakfast, lunch, and dinner."
+    ],
+    "Gym": [
+      "24-hour fitness facility on site"
+    ],
+    "Pets": [
+      "No pets or service animals"
+    ],
+    "Things to do": [
+      "Billiards/pool table"
+    ],
+    "Family friendly": [
+      "Babysitting (surcharge)",
+      "Free area shuttle",
+      "Grocery/convenience store",
+      "In-room crib",
+      "In-room refrigerator"
+    ],
+    "Conveniences": [
+      "24-hour front desk",
+      "ATM",
+      "Free newspapers in lobby",
+      "Gift shop/newsstand",
+      "Grocery/convenience store"
+    ],
+    "Guest services": [
+      "Concierge services",
+      "Dry cleaning/laundry service",
+      "Housekeeping (daily)",
+      "Multilingual staff",
+      "Tour and ticket assistance"
+    ],
+    "Business services": [
+      "24-hour business center",
+      "Meeting rooms"
+    ],
+    "Accessibility": [
+      "If you have requests for specific accessibility needs, please contact the property using the information on the reservation confirmation received after booking.",
+      "2 accessible parking spaces",
+      "Assistive listening devices available",
+      "Bathroom emergency pull cord",
+      "Braille/raised signage"
+    ],
+    "More": [
+      "5 floors",
+      "Banquet hall",
+      "Designated smoking areas"
+    ]
+  },
   "all_amenities": [
-    "string"
+    "Available in all rooms: Free WiFi and wired internet",
+    "Available in some public areas: Free WiFi",
+    "Free self parking on site",
+    "Wheelchair-accessible parking available",
+    "24-hour free round-trip airport shuttle at scheduled times"
   ],
   "highlights": [
     {
-      "title": "string",
-      "description": "string"
+      "title": "Highly rated by couples",
+      "description": "This property received multiple high ratings from couples."
+    },
+    {
+      "title": "Hassle-free airport shuttle",
+      "description": "Enjoy seamless travel with a top-rated airport shuttle for easy transfers."
+    },
+    {
+      "title": "24 hour airport shuttle available",
+      "description": "A rare find - Convenient and round-the-clock airport shuttle service for easy travel."
     }
   ],
   "nearby_places": [
     {
-      "name": "string",
-      "category": "string",
-      "distance": "string"
+      "name": "Dubai Creek",
+      "category": "Place",
+      "distance": "4 min drive"
+    },
+    {
+      "name": "Dubai Tennis Stadium",
+      "category": "Place",
+      "distance": "4 min drive"
+    },
+    {
+      "name": "Dubai Festival City Mall",
+      "category": "Place",
+      "distance": "5 min drive"
     }
   ],
-  "policies": {},
+  "policies": {
+    "Hotel size": [
+      "381 rooms",
+      "Arranged over 5 floors"
+    ],
+    "Arriving/Leaving": [
+      "Check-in start time: 2:00 PM; Check-in end time: anytime",
+      "Contactless check-in available",
+      "Express check-in/out available",
+      "Minimum check-in age: 18",
+      "Check-out time is noon"
+    ],
+    "Special check-in instructions": [
+      "This property offers transfers from the airport; to arrange pick-up, guests must contact the property 48 hours prior to arrival, using the contact information on the booking confirmation",
+      "Front desk staff will greet guests on arrival at the property",
+      "Information provided by the property may be translated using automated translation tools",
+      "Guests booked in breakfast included rate plans receive breakfast for up to 2 adults who are sharing a guestroom. Breakfast fees apply for additional guests."
+    ],
+    "Required at check-in": [
+      "Credit card, debit card, or cash deposit required for incidental charges",
+      "Government-issued photo ID may be required",
+      "Minimum check-in age is 18"
+    ],
+    "Children": [
+      "One child (17 years old and younger) stays free when occupying the parent or guardian's room, using existing bedding",
+      "Babysitting*"
+    ],
+    "Pets": [
+      "No pets or service animals allowed"
+    ],
+    "Internet": [
+      "Free WiFi in public areas",
+      "Free WiFi and wired internet access in rooms"
+    ],
+    "Parking": [
+      "Free onsite self parking",
+      "Wheelchair-accessible parking on site"
+    ],
+    "Transfers": [
+      "Free airport shuttle (available 24 hours)*"
+    ],
+    "Offsite": [
+      "Free area shuttle"
+    ],
+    "Other information": [
+      "Designated smoking areas"
+    ],
+    "Accessibility": [
+      "If you have requests for specific accessibility needs, please contact the property using the information on the reservation confirmation received after booking.",
+      "Common areas",
+      "Wheelchair accessible (may have limitations)",
+      "Accessible parking spaces",
+      "Assistive listening devices available"
+    ]
+  },
   "rooms": [
     {
-      "name": "string",
-      "rating": 0.0,
-      "nightly_price": "string",
-      "total_price": "string",
-      "cancellation_policy": "string",
+      "name": "Standard Room, 1 King Bed with Sofa bed",
+      "rating": 8.2,
+      "nightly_price": "$152 nightly",
+      "total_price": "$379 total",
+      "cancellation_policy": "Non-Refundable",
       "specs": [
-        "string"
+        "Free breakfast",
+        "Free parking",
+        "258 sq ft",
+        "1 bedroom",
+        "Sleeps 3"
+      ]
+    },
+    {
+      "name": "Standard Room",
+      "rating": 8.4,
+      "nightly_price": "$152 nightly",
+      "total_price": "$379 total",
+      "cancellation_policy": "Non-Refundable",
+      "specs": [
+        "Free breakfast",
+        "Free parking",
+        "1 bedroom",
+        "Sleeps 2",
+        "1 Twin Bed"
+      ]
+    },
+    {
+      "name": "Standard Room, 1 King Bed with Sofa bed, Smoking",
+      "rating": null,
+      "nightly_price": "$152 nightly",
+      "total_price": "$379 total",
+      "cancellation_policy": "Non-Refundable",
+      "specs": [
+        "Free breakfast",
+        "Free parking",
+        "258 sq ft",
+        "1 bedroom",
+        "Sleeps 3"
       ]
     }
   ],
   "photos": [
-    "https://example.com/..."
+    "https://images.trvl-media.com/lodging/4000000/3240000/3236100/3236020/5935b904.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "https://images.trvl-media.com/lodging/4000000/3240000/3236100/3236020/17a9ced8.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "https://images.trvl-media.com/lodging/4000000/3240000/3236100/3236020/cf26b464.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "https://images.trvl-media.com/lodging/4000000/3240000/3236100/3236020/2d894f21.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "https://images.trvl-media.com/lodging/4000000/3240000/3236100/3236020/d59b901c.jpg?impolicy=resizecrop&rw=1200&ra=fit"
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

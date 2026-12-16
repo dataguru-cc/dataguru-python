@@ -33,36 +33,75 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "origin": "string",
-  "destination": "string",
-  "heading": "string",
-  "url": "https://example.com/...",
+  "origin": "DXB",
+  "destination": "JFK",
+  "heading": "Cheap Flights from Dubai (DXB) to New York John F. Kennedy (JFK)",
+  "url": "https://www.skyscanner.net/routes/dxb/jfk/",
   "route_stats": {
-    "cheapest_flight_found": "string",
-    "cheapest_month_to_fly": "string",
-    "average_flight_time": "string",
-    "most_popular_airline": "string",
-    "average_flights_per_week": "string"
+    "cheapest_flight_found": "£316",
+    "cheapest_month_to_fly": "January",
+    "average_flight_time": "14 hrs, 21 mins",
+    "most_popular_airline": "Emirates",
+    "average_flights_per_week": "18"
   },
-  "total_flights": 0,
+  "operating_airlines": [
+    "Emirates",
+    "Ryanair",
+    "easyJet",
+    "British Airways",
+    "Jet2"
+  ],
+  "total_flights": 16,
   "flights": [
     {
-      "airline": "string",
-      "price": "string",
-      "departure_date": "2026-01-01T12:00:00Z",
-      "stops": "string",
-      "outbound": "string",
-      "booking_url": "https://example.com/..."
+      "airline": "Jazeera Airways",
+      "price": "£316",
+      "departure_date": "Wed, 20 Jan",
+      "stops": "1 stop",
+      "outbound": "indirect flight with Jazeera Airways, departs from Dubai on Wed, 20 Jan, arriving in New York John F. Kennedy",
+      "booking_url": "https://www.skyscanner.net/transport/flights/DXB/JFK/20270120?locale=en-GB&market=UK&currency=GBP&priceSourceId=taps-taps&priceTrace=%7Bbl%7D%3A202612072243%2AI%2ADXB%2AJFK%2A20270120%2Aeduk%2AJ9&pq_prevCurrency=GBP&pq_prevPrice=316"
+    },
+    {
+      "airline": "Kuwait Airways",
+      "price": "£348",
+      "departure_date": "Fri, 24 Sep",
+      "stops": "1 stop",
+      "outbound": "indirect flight with Kuwait Airways, departs from Dubai on Fri, 24 Sep, arriving in New York John F. Kennedy",
+      "booking_url": "https://www.skyscanner.net/transport/flights/DXB/JFK/20270924?locale=en-GB&market=UK&currency=GBP&priceSourceId=taps-taps&priceTrace=%7Bbl%7D%3A202612151055%2AI%2ADXB%2AJFK%2A20270924%2Akuwa%2AKU&pq_prevCurrency=GBP&pq_prevPrice=348"
+    },
+    {
+      "airline": "Kuwait Airways",
+      "price": "£348",
+      "departure_date": "Tue, 15 Jun",
+      "stops": "1 stop",
+      "outbound": "indirect flight with Kuwait Airways, departs from Dubai on Tue, 15 Jun, arriving in New York John F. Kennedy",
+      "booking_url": "https://www.skyscanner.net/transport/flights/DXB/JFK/20270615?locale=en-GB&market=UK&currency=GBP&priceSourceId=taps-taps&priceTrace=%7Bbl%7D%3A202612151054%2AI%2ADXB%2AJFK%2A20270615%2Akuwa%2AKU&pq_prevCurrency=GBP&pq_prevPrice=348"
     }
   ],
   "alternative_airports": [
     {
-      "airport": "string",
-      "price": "string",
-      "url": "https://example.com/..."
+      "airport": "New York LaGuardia",
+      "price": "£467",
+      "url": "https://www.skyscanner.net/transport/flights/DXB/LGA/20270215?locale=en-GB&market=UK&currency=GBP&priceSourceId=taps-taps&priceTrace=%7Bbl%7D%3A202612091738%2AI%2ADXB%2ALGA%2A20270215%2Askyp%2ARJ&pq_prevCurrency=GBP&pq_prevPrice=467"
+    },
+    {
+      "airport": "New York Newark",
+      "price": "£321",
+      "url": "https://www.skyscanner.net/transport/flights/DXB/EWR/20270118?locale=en-GB&market=UK&currency=GBP&priceSourceId=taps-taps&priceTrace=%7Bbl%7D%3A202612141826%2AI%2ADXB%2AEWR%2A20270118%2Aeduk%2AJ9&pq_prevCurrency=GBP&pq_prevPrice=321"
+    },
+    {
+      "airport": "New York John F. Kennedy",
+      "price": "£316",
+      "url": "https://www.skyscanner.net/transport/flights/DXB/JFK/20270120?locale=en-GB&market=UK&currency=GBP&priceSourceId=taps-taps&priceTrace=%7Bbl%7D%3A202612072243%2AI%2ADXB%2AJFK%2A20270120%2Aeduk%2AJ9&pq_prevCurrency=GBP&pq_prevPrice=316"
     }
   ],
-  "error": "string",
+  "travel_faqs": [
+    "How much are return flights from Dubai to New York John F. Kennedy?",
+    "How long does it take to fly from Dubai to New York John F. Kennedy?",
+    "Which airlines fly direct from Dubai to New York John F. Kennedy?",
+    "How many flights are there a week from Dubai to New York John F. Kennedy?",
+    "When is the cheapest time to fly from Dubai to New York John F. Kennedy?"
+  ],
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

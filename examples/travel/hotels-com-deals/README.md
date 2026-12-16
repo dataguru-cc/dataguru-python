@@ -33,28 +33,57 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "deal_type": "string",
-  "url": "https://example.com/...",
-  "heading": "string",
-  "total_deals": 0,
+  "deal_type": "last-minute",
+  "url": "https://www.hotels.com/deals/last-minute-hotel-deals?locale=en_US&siteid=300000001",
+  "heading": "Last Minute Hotel Deals",
+  "total_deals": 10,
   "deals": [
     {
-      "hotel_id": "1234567890",
-      "name": "string",
-      "city": "string",
+      "hotel_id": "849409",
+      "name": "Lucille's Hotel, Restaurant, & Bar",
+      "city": "Weatherford",
+      "vip_access": false,
+      "member_price_available": true,
+      "rating": 9.2,
+      "rating_label": "Wonderful",
+      "reviews_count": 9210733,
+      "nightly_price": "$110 nightly",
+      "total_price": null,
+      "original_price": "Price was $343, see more information about Standard Rate.",
+      "image_url": "https://images.trvl-media.com/lodging/1000000/850000/849500/849409/53183b94.jpg?impolicy=fcrop&w=600&h=400&p=1&q=high",
+      "url": "https://www.hotels.com/Hotel-Search?startDate=2026-12-25&endDate=2026-12-27&selected=849409&adults=2&guestRating=40&star=20&star=30&star=40&star=50"
+    },
+    {
+      "hotel_id": "1799297",
+      "name": "La Quinta Inn & Suites by Wyndham Dodge City",
+      "city": "Dodge City",
       "vip_access": false,
       "member_price_available": false,
-      "rating": 0.0,
-      "rating_label": "string",
-      "reviews_count": 0,
-      "nightly_price": "string",
-      "total_price": "string",
-      "original_price": "string",
-      "image_url": "https://example.com/...",
-      "url": "https://example.com/..."
+      "rating": 8.0,
+      "rating_label": "Very Good",
+      "reviews_count": 80101001,
+      "nightly_price": "$104 nightly",
+      "total_price": null,
+      "original_price": "Price was $310, see more information about Standard Rate.",
+      "image_url": "https://images.trvl-media.com/lodging/2000000/1800000/1799300/1799297/286c8dab.jpg?impolicy=fcrop&w=600&h=400&p=1&q=high",
+      "url": "https://www.hotels.com/Hotel-Search?startDate=2026-12-25&endDate=2026-12-27&selected=1799297&adults=2&guestRating=40&star=20&star=30&star=40&star=50"
+    },
+    {
+      "hotel_id": "30092973",
+      "name": "Frontier Hotel Pawhuska",
+      "city": "Pawhuska",
+      "vip_access": true,
+      "member_price_available": true,
+      "rating": 9.6,
+      "rating_label": "Exceptional",
+      "reviews_count": 96101020,
+      "nightly_price": "$163 nightly",
+      "total_price": null,
+      "original_price": "Price was $480, see more information about Standard Rate.",
+      "image_url": "https://images.trvl-media.com/lodging/31000000/30100000/30093000/30092973/56a1777e.jpg?impolicy=fcrop&w=600&h=400&p=1&q=high",
+      "url": "https://www.hotels.com/Hotel-Search?startDate=2026-12-25&endDate=2026-12-27&selected=30092973&adults=2&guestRating=40&star=20&star=30&star=40&star=50"
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

@@ -34,38 +34,42 @@ The shape below comes from the API's published schema. Values are type placehold
 ```json
 {
   "dataset_type": "documentation_and_code",
-  "url": "https://example.com/...",
-  "date": "2026-01-01T12:00:00Z",
-  "has_readme": false,
-  "files_count": 0,
+  "url": "https://github.com/psf/requests",
+  "date": "2011-02-13T18:38:17.000Z",
+  "has_readme": true,
+  "files_count": 20,
   "files": [
-    "string"
+    ".github",
+    "docs",
+    "ext",
+    "tests",
+    ".coveragerc"
   ],
-  "total_sections": 0,
+  "total_sections": 4,
   "records": [
     {
-      "instruction": "string",
-      "context": "string",
+      "instruction": "Explain Requests",
+      "context": "Requests is a simple, yet elegant, HTTP library.\nRequests allows you to send HTTP/1.1 requests extremely easily. There’s no need to manually add query strings to your URLs, or to form-encode your PUT & POST data — but nowadays, just use the json method!\nRequests is one of the most downloaded Python packages today, pulling in around 300M downloads / week — according to GitHub, Requests is…",
       "code_examples": [
-        "string"
+        ">>> import requests\n>>> r = requests.get('https://httpbin.org/basic-auth/user/pass', auth=('user', 'pass'))\n>>> r.status_code\n200\n>>> r.headers['content-type']\n'application/json; charset=utf8'\n>>> r.encoding\n'utf-8'\n>>> r.text\n'{\"authenticated\": true, ...'\n>>> r.json()\n{'authenticated': True, ...}"
       ]
-    }
-  ],
-  "title": "string",
-  "author": "string",
-  "status": "string",
-  "instruction": "string",
-  "input": "string",
-  "output": "string",
-  "all_comments": [
+    },
     {
-      "text": "string",
-      "code_blocks": [
-        "string"
+      "instruction": "Explain Installing Requests and Supported Versions",
+      "context": "Requests is available on PyPI:\nRequests officially supports Python 3.10+.",
+      "code_examples": [
+        "$ python -m pip install requests"
+      ]
+    },
+    {
+      "instruction": "Explain Cloning the repository",
+      "context": "When cloning the Requests repository, you may need to add the -c fetch.fsck.badTimezone=ignore flag to avoid an error about a bad commit timestamp (see this issue for more background):\nYou can also apply this setting to your global Git config:",
+      "code_examples": [
+        "git clone -c fetch.fsck.badTimezone=ignore https://github.com/psf/requests.git",
+        "git config --global fetch.fsck.badTimezone ignore"
       ]
     }
   ],
-  "note": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

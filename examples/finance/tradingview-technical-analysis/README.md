@@ -35,31 +35,27 @@ The shape below comes from the API's published schema. Values are type placehold
 {
   "technical_and_fundamental_analysis": {
     "technical_indicator_summaries": {
-      "rsi": "string",
-      "macd": "string",
-      "moving_averages": "string"
+      "rsi": "Neutral",
+      "macd": "Buy",
+      "moving_averages": "Buy"
     },
     "author_opinions": [
       {
-        "author": "string",
-        "stance": "string",
-        "summary": "string"
+        "author": "AnabelSignals",
+        "stance": "Bullish",
+        "summary": "My dear subscribers, My technical analysis for APPLE is below: The price is coiling around a solid key level - 338.45 Bias - Bullish Technical Indicators: Pivot Points High anticipates a potential price reversal. Super trend shows a clear buy, giving a perfect indicators' convergence. Goal - 3"
+      },
+      {
+        "author": "Sarav_",
+        "stance": "Bearish",
+        "summary": "AAPL is approaching a critical decision zone within its broader ascending channel. While the primary trend remains bullish, the internal daily structure and weakening RSI suggest increasing downside pressure. 🔶 FIBONACCI & MARKET STRUCTURE Measuring the November bullish impulse from $325.06 to $36"
       }
     ],
     "bull_vs_bear_arguments": {
-      "bull": [
-        "string"
-      ],
-      "bear": [
-        "string"
-      ]
+      "bull": [],
+      "bear": []
     },
-    "earnings_call_transcripts": [
-      {
-        "speaker": "string",
-        "text": "string"
-      }
-    ]
+    "earnings_call_transcripts": []
   },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",

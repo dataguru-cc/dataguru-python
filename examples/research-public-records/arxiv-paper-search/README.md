@@ -36,37 +36,91 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "search_query": "string",
-  "category": "string",
+  "query": "graph neural networks",
+  "search_query": "(all:graph AND all:neural AND all:networks) AND cat:cs.LG",
+  "category": "cs.LG",
   "sort": "relevance",
-  "page": 0,
-  "total_results": 0,
-  "returned_results": 0,
+  "page": 1,
+  "total_results": 12348,
+  "returned_results": 20,
   "results": [
     {
-      "arxiv_id": "1234567890",
-      "version": "string",
-      "title": "string",
-      "abstract": "string",
+      "arxiv_id": "2206.13211",
+      "version": "v2",
+      "title": "Modern graph neural networks do worse than classical greedy algorithms in solving combinatorial optimization problems like maximum independent set",
+      "abstract": "The recent work ``Combinatorial Optimization with Physics-Inspired Graph Neural Networks'' [Nat Mach Intell 4 (2022) 367] introduces a physics-inspired unsupervised Graph Neural Network (GNN) to solve combinatorial optimization problems on sparse graphs. To test the performances of these GNNs, the authors of the work show numerical results for two fundamental problems: maximum cut and maximum…",
       "authors": [
-        "string"
+        "Maria Chiara Angelini",
+        "Federico Ricci-Tersenghi"
       ],
-      "published": "string",
-      "updated": "string",
-      "primary_category": "string",
+      "published": "2022-06-27T11:54:01Z",
+      "updated": "2023-01-02T21:41:14Z",
+      "primary_category": "cs.LG",
       "categories": [
-        "string"
+        "cs.LG",
+        "cond-mat.dis-nn",
+        "cs.AI",
+        "math.OC"
       ],
-      "comment": "string",
-      "journal_ref": "string",
-      "doi": "string",
-      "doi_url": "https://example.com/...",
-      "url": "https://example.com/...",
-      "pdf_url": "https://example.com/..."
+      "comment": "Comment to \"Combinatorial Optimization with Physics-Inspired Graph Neural Networks'' [Nat Mach Intell 4 (2022) 367] https://www.nature.com/articles/s42256-022-00468-6",
+      "journal_ref": "Nature Machine Intelligence (2022)",
+      "doi": "10.1038/s42256-022-00589-y",
+      "doi_url": "https://doi.org/10.1038/s42256-022-00589-y",
+      "url": "https://arxiv.org/abs/2206.13211",
+      "pdf_url": "https://arxiv.org/pdf/2206.13211v2"
+    },
+    {
+      "arxiv_id": "2008.12578",
+      "version": "v2",
+      "title": "Graph Convolutional Neural Networks with Node Transition Probability-based Message Passing and DropNode Regularization",
+      "abstract": "Graph convolutional neural networks (GCNNs) have received much attention recently, owing to their capability in handling graph-structured data. Among the existing GCNNs, many methods can be viewed as instances of a neural message passing motif; features of nodes are passed around their neighbors, aggregated and transformed to produce better nodes' representations. Nevertheless, these methods…",
+      "authors": [
+        "Tien Huu Do",
+        "Duc Minh Nguyen",
+        "Giannis Bekoulis",
+        "Adrian Munteanu",
+        "Nikos Deligiannis"
+      ],
+      "published": "2020-08-28T10:51:03Z",
+      "updated": "2021-03-18T13:48:49Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "comment": "Expert Systems with Applications, graph-based deep learning, graph neural networks, document classification",
+      "journal_ref": "Expert Systems with Applications, 174 (2021), Elsevier",
+      "doi": "10.1016/j.eswa.2021.114711",
+      "doi_url": "https://doi.org/10.1016/j.eswa.2021.114711",
+      "url": "https://arxiv.org/abs/2008.12578",
+      "pdf_url": "https://arxiv.org/pdf/2008.12578v2"
+    },
+    {
+      "arxiv_id": "2012.01380",
+      "version": "v3",
+      "title": "Deep Graph Neural Networks with Shallow Subgraph Samplers",
+      "abstract": "While Graph Neural Networks (GNNs) are powerful models for learning representations on graphs, most state-of-the-art models do not have significant accuracy gain beyond two to three layers. Deep GNNs fundamentally need to address: 1). expressivity challenge due to oversmoothing, and 2). computation challenge due to neighborhood explosion. We propose a simple \"deep GNN, shallow sampler\" design…",
+      "authors": [
+        "Hanqing Zeng",
+        "Muhan Zhang",
+        "Yinglong Xia",
+        "Ajitesh Srivastava",
+        "Andrey Malevich"
+      ],
+      "published": "2020-12-02T18:23:48Z",
+      "updated": "2022-03-23T05:52:16Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "The complete version of this paper is accepted to NeurIPS 2021, available on arXiv under the new title \"Decoupling the depth and scope of graph neural networks\" (arXiv:2201.07858). This version, \"Deep graph neural networks with shallow subgraph samplers\", is a short version and we withdraw it to avoid confusion. Please always refer to arXiv:2201.07858",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2012.01380",
+      "pdf_url": "https://arxiv.org/pdf/2012.01380v3"
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

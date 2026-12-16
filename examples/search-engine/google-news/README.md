@@ -39,76 +39,168 @@ The shape below comes from the API's published schema. Values are type placehold
 ```json
 {
   "search_information": {
-    "query_displayed": "string",
-    "url": "https://example.com/..."
+    "query_displayed": "artificial intelligence",
+    "url": "https://news.google.com/search?q=artificial+intelligence&hl=en-US&gl=US&ceid=US:en"
   },
   "menu_links": [
     {
-      "title": "string",
-      "topic_token": "string",
-      "link": "https://example.com/..."
+      "title": "U.S.",
+      "topic_token": "CAAqIggKIhxDQkFTRHdvSkwyMHZNRGxqTjNjd0VnSmxiaWdBUAE",
+      "link": "https://news.google.com/topics/CAAqIggKIhxDQkFTRHdvSkwyMHZNRGxqTjNjd0VnSmxiaWdBUAE?hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "title": "World",
+      "topic_token": "CAAqJggKIiBDQkFTRWdvSUwyMHZNRGx1YlY4U0FtVnVHZ0pWVXlnQVAB",
+      "link": "https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRGx1YlY4U0FtVnVHZ0pWVXlnQVAB?hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "title": "Local",
+      "topic_token": "CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE",
+      "link": "https://news.google.com/topics/CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE?hl=en-US&gl=US&ceid=US:en"
     }
   ],
   "news_results": [
     {
-      "title": "string",
-      "snippet": "string",
-      "author": "string",
-      "source": "string",
-      "lastUpdated": "string",
-      "url": "https://example.com/...",
-      "link": "https://example.com/...",
-      "redirect_link": "https://example.com/...",
-      "imgSrc": "string",
-      "thumbnail": "string",
-      "favicon": "string",
-      "icon": "string",
-      "authors": [
-        "string"
-      ],
-      "date": "2026-01-01T12:00:00Z",
-      "rank": 0
+      "title": "Stubb warned the G20 of a possible artificial intelligence disaster within six months",
+      "snippet": "Stubb warned the G20 of a possible artificial intelligence disaster within six months Українські Національні Новини (УНН)",
+      "author": "",
+      "source": "Українські Національні Новини (УНН)",
+      "lastUpdated": "Dec 14, 2026",
+      "url": "https://unn.ua/en/news/stubb-warned-the-g20-about-a-possible-ai-catastrophe-within-six-months",
+      "link": "https://unn.ua/en/news/stubb-warned-the-g20-about-a-possible-ai-catastrophe-within-six-months",
+      "redirect_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY0hCcWhsb0N4OFA2a2JxRktnYVczek5wLVpSRFJ3NEkwaTd2dzlSRVVuMkdxdkg4SlZKVGNSbm1Wb2RGY3IzSkNmVUdkSVFOOWc2UW9pNG9ZUTJWMGpsQ2RfSEtfc1hhRDRDY1pVZjVmc1g5b3M4Mmk1QmQ2WXpBdXdyX0RyNkl2VWJHYWVRSHVfcDQ4c2hGX9IBlwFBVV95cUxOV1M1eXhGNzVvOF9nczV1OE1JejlacnF1ejBKbjM5WTVRZUNab0hqTGZGZGhXdlNRYnFJd3VENFZWWkREREpsRDZuN21Pb2tGYzNhREptdUoyQWlVY0liWXYxeVNIWld4XzJ2VkE5Y3NZUk9Vd0lod3NuVDlhQ3dsaF85T0FWX2lOaGliWFBHT2lFTzJwU1VZ?oc=5",
+      "imgSrc": "",
+      "thumbnail": "",
+      "favicon": "https://www.google.com/s2/favicons?domain=unn.ua",
+      "icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://unn.ua&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "authors": [],
+      "date": "2026-12-14T18:21:33.000Z",
+      "rank": 1
+    },
+    {
+      "title": "Even AI agents get distracted by video games, study finds",
+      "snippet": "Even AI agents get distracted by video games, study finds The Guardian",
+      "author": "",
+      "source": "The Guardian",
+      "lastUpdated": "Dec 15, 2026",
+      "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+      "link": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+      "redirect_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGN6MGJmTk5WS0gxUFVzbF9nX0NSbExYQzJKMGtYbERTUWwycGEzYWpYQzRjaHAwN1gtYXJ3SkgtZ2kzcGhVdWpkZV9wV1g4eTZJSGlDdGlfamJfNFFKR0VjVDNqY2U5Z0pNd0RiT21zaFhXajVlRmE2a1VXcnRfTC1NWXJGUmdBRXowb2EyR0o4OVJEZEEwQzc0RGtwY2U3Y0I1dmxvQ0p3dFpsM1dNNjR0cFlIM3M?oc=5",
+      "imgSrc": "",
+      "thumbnail": "",
+      "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com",
+      "icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://theguardian.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "authors": [],
+      "date": "2026-12-15T10:00:00.000Z",
+      "rank": 2
+    },
+    {
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "snippet": "Dangerous AI incident could be weeks away, warns PM BBC",
+      "author": "",
+      "source": "BBC",
+      "lastUpdated": "Dec 15, 2026",
+      "url": "https://www.bbc.com/news/articles/cm0ev0nq0e40o",
+      "link": "https://www.bbc.com/news/articles/cm0ev0nq0e40o",
+      "redirect_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zLTJyNWJvNldCNi0ydy1yQkV1S2VweXBSZVFuQ2thN3hMVndNNjh1SDdCekhIcEpGS3FZOUhVMEtfRllmWFhhcmpoYV9oSEVwd3E2d2pYVFpGX0U?oc=5",
+      "imgSrc": "",
+      "thumbnail": "",
+      "favicon": "https://www.google.com/s2/favicons?domain=bbc.com",
+      "icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://bbc.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "authors": [],
+      "date": "2026-12-15T10:49:58.000Z",
+      "rank": 3
     }
   ],
   "articles": [
     {
       "article_data": {
-        "headline": "string",
-        "publisher_name": "string",
-        "publisher_favicon_logo": "string",
-        "publication_datetime": "string",
-        "original_story_url": "https://example.com/...",
-        "thumbnail_image": "string",
-        "author": "string",
+        "headline": "Stubb warned the G20 of a possible artificial intelligence disaster within six months",
+        "publisher_name": "Українські Національні Новини (УНН)",
+        "publisher_favicon_logo": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://unn.ua&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "publication_datetime": "2026-12-14T18:21:33Z",
+        "original_story_url": "https://unn.ua/en/news/stubb-warned-the-g20-about-a-possible-ai-catastrophe-within-six-months",
+        "thumbnail_image": null,
+        "snippet": "Stubb warned the G20 of a possible artificial intelligence disaster within six months Українські Національні Новини (УНН)",
+        "author": "",
         "topic_tags": [
-          "string"
+          "artificial intelligence"
         ],
-        "related_coverage_clusters": [
-          "string"
+        "related_coverage_clusters": [],
+        "title": "Stubb warned the G20 of a possible artificial intelligence disaster within six months",
+        "source": "Українські Національні Новини (УНН)",
+        "lastUpdated": "Dec 14, 2026",
+        "url": "https://unn.ua/en/news/stubb-warned-the-g20-about-a-possible-ai-catastrophe-within-six-months",
+        "link": "https://unn.ua/en/news/stubb-warned-the-g20-about-a-possible-ai-catastrophe-within-six-months",
+        "redirect_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY0hCcWhsb0N4OFA2a2JxRktnYVczek5wLVpSRFJ3NEkwaTd2dzlSRVVuMkdxdkg4SlZKVGNSbm1Wb2RGY3IzSkNmVUdkSVFOOWc2UW9pNG9ZUTJWMGpsQ2RfSEtfc1hhRDRDY1pVZjVmc1g5b3M4Mmk1QmQ2WXpBdXdyX0RyNkl2VWJHYWVRSHVfcDQ4c2hGX9IBlwFBVV95cUxOV1M1eXhGNzVvOF9nczV1OE1JejlacnF1ejBKbjM5WTVRZUNab0hqTGZGZGhXdlNRYnFJd3VENFZWWkREREpsRDZuN21Pb2tGYzNhREptdUoyQWlVY0liWXYxeVNIWld4XzJ2VkE5Y3NZUk9Vd0lod3NuVDlhQ3dsaF85T0FWX2lOaGliWFBHT2lFTzJwU1VZ?oc=5",
+        "imgSrc": "",
+        "thumbnail": "",
+        "favicon": "https://www.google.com/s2/favicons?domain=unn.ua",
+        "icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://unn.ua&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "authors": [],
+        "date": "2026-12-14T18:21:33.000Z",
+        "rank": 1
+      }
+    },
+    {
+      "article_data": {
+        "headline": "Even AI agents get distracted by video games, study finds",
+        "publisher_name": "The Guardian",
+        "publisher_favicon_logo": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://theguardian.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "publication_datetime": "2026-12-15T10:00:00Z",
+        "original_story_url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+        "thumbnail_image": null,
+        "snippet": "Even AI agents get distracted by video games, study finds The Guardian",
+        "author": "",
+        "topic_tags": [
+          "artificial intelligence"
         ],
-        "title": "string",
-        "snippet": "string",
-        "source": "string",
-        "lastUpdated": "string",
-        "url": "https://example.com/...",
-        "link": "https://example.com/...",
-        "redirect_link": "https://example.com/...",
-        "imgSrc": "string",
-        "thumbnail": "string",
-        "favicon": "string",
-        "icon": "string",
-        "authors": [
-          "string"
+        "related_coverage_clusters": [],
+        "title": "Even AI agents get distracted by video games, study finds",
+        "source": "The Guardian",
+        "lastUpdated": "Dec 15, 2026",
+        "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+        "link": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+        "redirect_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGN6MGJmTk5WS0gxUFVzbF9nX0NSbExYQzJKMGtYbERTUWwycGEzYWpYQzRjaHAwN1gtYXJ3SkgtZ2kzcGhVdWpkZV9wV1g4eTZJSGlDdGlfamJfNFFKR0VjVDNqY2U5Z0pNd0RiT21zaFhXajVlRmE2a1VXcnRfTC1NWXJGUmdBRXowb2EyR0o4OVJEZEEwQzc0RGtwY2U3Y0I1dmxvQ0p3dFpsM1dNNjR0cFlIM3M?oc=5",
+        "imgSrc": "",
+        "thumbnail": "",
+        "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com",
+        "icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://theguardian.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "authors": [],
+        "date": "2026-12-15T10:00:00.000Z",
+        "rank": 2
+      }
+    },
+    {
+      "article_data": {
+        "headline": "Dangerous AI incident could be weeks away, warns PM",
+        "publisher_name": "BBC",
+        "publisher_favicon_logo": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://bbc.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "publication_datetime": "2026-12-15T10:49:58Z",
+        "original_story_url": "https://www.bbc.com/news/articles/cm0ev0nq0e40o",
+        "thumbnail_image": null,
+        "snippet": "Dangerous AI incident could be weeks away, warns PM BBC",
+        "author": "",
+        "topic_tags": [
+          "artificial intelligence"
         ],
-        "date": "2026-01-01T12:00:00Z",
-        "rank": 0
+        "related_coverage_clusters": [],
+        "title": "Dangerous AI incident could be weeks away, warns PM",
+        "source": "BBC",
+        "lastUpdated": "Dec 15, 2026",
+        "url": "https://www.bbc.com/news/articles/cm0ev0nq0e40o",
+        "link": "https://www.bbc.com/news/articles/cm0ev0nq0e40o",
+        "redirect_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zLTJyNWJvNldCNi0ydy1yQkV1S2VweXBSZVFuQ2thN3hMVndNNjh1SDdCekhIcEpGS3FZOUhVMEtfRllmWFhhcmpoYV9oSEVwd3E2d2pYVFpGX0U?oc=5",
+        "imgSrc": "",
+        "thumbnail": "",
+        "favicon": "https://www.google.com/s2/favicons?domain=bbc.com",
+        "icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://bbc.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "authors": [],
+        "date": "2026-12-15T10:49:58.000Z",
+        "rank": 3
       }
     }
   ],
-  "pagination": {
-    "current": "string",
-    "next": "string"
-  },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

@@ -32,43 +32,73 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "is_live": false,
-  "username": "string",
-  "name": "string",
-  "message": "string",
-  "stream": {
-    "id": "1234567890",
-    "title": "string",
-    "game": "string",
-    "viewers": 0,
-    "started_at": "2026-01-01T12:00:00Z",
-    "language": "string",
-    "tags": [
-      "string"
-    ],
-    "stream_url": "https://example.com/...",
-    "embed_url": "https://example.com/...",
-    "thumbnail": "https://example.com/..."
-  },
-  "last_broadcast": {
-    "id": "1234567890",
-    "title": "string",
-    "game": "string",
-    "started_at": "2026-01-01T12:00:00Z",
-    "url": "https://example.com/..."
-  },
-  "broadcaster": {
-    "id": "1234567890",
-    "username": "string",
-    "name": "string",
-    "profile_url": "https://example.com/...",
-    "profile_photo": "https://example.com/...",
-    "banner": "https://example.com/...",
-    "bio": "string",
-    "followers": 0,
-    "is_partner": false,
-    "is_affiliate": false
-  },
+  "live_streams_tracked": 28,
+  "total_viewers_tracked": 343382,
+  "streams": [
+    {
+      "rank": 11,
+      "username": "kamet0",
+      "name": "Kamet0",
+      "title": "DERNIER JOUR, TOUT SE JOUE MAINTENANT | RUSH MASTER SUR LOL EN DUO AVEC DOMINGO ! JOUR 5/5 (!dpm)",
+      "game": "League of Legends",
+      "viewers": 10510,
+      "started_at": "2026-12-15T06:36:30Z",
+      "language": "FR",
+      "tags": [
+        "Français",
+        "LEC",
+        "leagueoflegends",
+        "esport",
+        "VCT"
+      ],
+      "stream_url": "https://www.twitch.tv/kamet0",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kamet0-640x360.jpg",
+      "profile_photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/dbca03f2-578c-454f-8fa8-a76b089164e4-profile_image-150x150.png",
+      "followers": 2147135
+    },
+    {
+      "rank": 26,
+      "username": "haumpah",
+      "name": "하음파_",
+      "title": "Revenge Time🔥 (12/15) 復仇之刃 .. ! 🗡️🗡️",
+      "game": "Just Chatting",
+      "viewers": 4340,
+      "started_at": "2026-12-15T11:43:43Z",
+      "language": "KO",
+      "tags": [
+        "한국어",
+        "中文",
+        "korean",
+        "Dance",
+        "kpop"
+      ],
+      "stream_url": "https://www.twitch.tv/haumpah",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_haumpah-640x360.jpg",
+      "profile_photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/27f8da21-5138-41b1-b6fb-536d4ef38058-profile_image-150x150.png",
+      "followers": 106057
+    },
+    {
+      "rank": 28,
+      "username": "dmitry_lixxx",
+      "name": "Dmitry_Lixxx",
+      "title": "100 000 ЖИТЕЛЕЙ | !tg !winline !ЯО",
+      "game": "Cities: Skylines II",
+      "viewers": 4096,
+      "started_at": "2026-12-15T08:55:13Z",
+      "language": "RU",
+      "tags": [
+        "Русский",
+        "ESL",
+        "major",
+        "CS2",
+        "IRL"
+      ],
+      "stream_url": "https://www.twitch.tv/dmitry_lixxx",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dmitry_lixxx-640x360.jpg",
+      "profile_photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/a0926e97-e614-431c-ae1d-57d668656ea5-profile_image-150x150.png",
+      "followers": 2000095
+    }
+  ],
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

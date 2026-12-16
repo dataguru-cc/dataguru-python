@@ -34,43 +34,92 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
+  "query": "Singapore",
   "destination": {
-    "geo_id": "1234567890",
-    "name": "string",
-    "title": "string",
-    "latitude": 0.0,
-    "longitude": 0.0,
-    "url": "https://example.com/..."
+    "geo_id": "294265",
+    "name": "Singapore Singapore, Asia",
+    "title": "Top 15 Things to Do in Singapore, Singapore - Singapore Attractions",
+    "latitude": null,
+    "longitude": null,
+    "url": "https://www.tripadvisor.com/Attractions-g294265-Activities-Singapore.html"
   },
-  "total_results": 0,
-  "count": 0,
+  "total_results": 4369,
+  "count": 30,
   "results": [
     {
-      "rank": 0,
-      "location_id": "1234567890",
-      "geo_id": "1234567890",
-      "name": "string",
-      "url": "https://example.com/...",
-      "rating": 0.0,
-      "review_count": 0,
+      "rank": 1,
+      "location_id": "2149128",
+      "geo_id": "294265",
+      "name": "Gardens by the Bay",
+      "url": "https://www.tripadvisor.com/Attraction_Review-g294265-d2149128-Reviews-Gardens_by_the_Bay-Singapore.html",
+      "rating": 4.7,
+      "review_count": 62650,
       "categories": [
-        "string"
+        "Points of Interest & Landmarks",
+        "Gardens"
       ],
-      "neighborhood": "string",
-      "open_status": "string",
-      "price_from": 0.0,
-      "price_currency": "string",
-      "price_text": "string",
-      "description": "string",
-      "review_snippet": "string",
-      "image": "string",
-      "award": "string",
-      "latitude": 0.0,
-      "longitude": 0.0
+      "neighborhood": "Marina Bay",
+      "open_status": "Open now",
+      "price_from": 10.0,
+      "price_currency": "USD",
+      "price_text": "Admission tickets from $10",
+      "description": "An integral part of Singapore's \"City in a Garden\" vision, Gardens by the Bay spans a total of 101 hectares of prime land at the heart of Singapore's new downtown - Marina Bay. Comprising three waterfront",
+      "review_snippet": "",
+      "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/05/d9/0e/f0/gardens-by-the-bay.jpg?w=500&h=-1&s=1",
+      "award": "Travelers' Choice 2026 Winner",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "rank": 2,
+      "location_id": "310900",
+      "geo_id": "294265",
+      "name": "Singapore Botanic Gardens",
+      "url": "https://www.tripadvisor.com/Attraction_Review-g294265-d310900-Reviews-Singapore_Botanic_Gardens-Singapore.html",
+      "rating": 4.7,
+      "review_count": 20268,
+      "categories": [
+        "Parks",
+        "Gardens"
+      ],
+      "neighborhood": "Tanglin",
+      "open_status": "Open now",
+      "price_from": 12.0,
+      "price_currency": "USD",
+      "price_text": "Admission tickets from $12",
+      "description": "",
+      "review_snippet": "IMO, the fantastic National Orchid Garden inside the larger Botanic Gardens is well-worth the admission fee.",
+      "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/7f/e5/ce/beautiful-botanic-gardens.jpg?w=500&h=400&s=1",
+      "award": "Travelers' Choice 2026 Winner",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "rank": 9,
+      "location_id": "678639",
+      "geo_id": "294265",
+      "name": "Singapore Flyer",
+      "url": "https://www.tripadvisor.com/Attraction_Review-g294265-d678639-Reviews-Singapore_Flyer-Singapore.html",
+      "rating": 4.4,
+      "review_count": 17540,
+      "categories": [
+        "Points of Interest & Landmarks",
+        "Observation Decks & Towers"
+      ],
+      "neighborhood": "Marina Bay",
+      "open_status": "Open now",
+      "price_from": 36.0,
+      "price_currency": "USD",
+      "price_text": "Admission tickets from $36",
+      "description": "At 165 metres tall, Singapore Flyer is a masterpiece of urban architecture and engineering that showcases not only the mesmerizing cosmopolitan cityscape of the tropical Lion City, but even the surrounding",
+      "review_snippet": "",
+      "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/ad/1f/18/singapore-flyer.jpg?w=500&h=400&s=1",
+      "award": "Travelers' Choice 2026 Winner",
+      "latitude": null,
+      "longitude": null
     }
   ],
-  "time_taken": 0.0,
+  "time_taken": 67.49,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

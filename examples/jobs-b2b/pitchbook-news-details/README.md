@@ -32,34 +32,50 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "url": "https://example.com/...",
-  "content_type": "string",
-  "title": "string",
-  "subtitle": "string",
-  "description": "string",
+  "url": "https://pitchbook.com/news/articles/unicorn-startups-list-trends",
+  "content_type": "article",
+  "title": "Unicorn companies tracker",
+  "subtitle": "Our global unicorn tracker allows you to see all the billion-dollar companies formed since 2016. Explore trends in unicorn formation by filtering for geography or date.",
+  "description": "Meet the latest billion-dollar startups. Explore trends in unicorn formation over time, by industry and location.",
   "authors": [
     {
-      "name": "string",
-      "url": "https://example.com/..."
+      "name": "Jordan Rubio",
+      "url": "https://pitchbook.com/news/author/jordan-rubio"
     }
   ],
-  "published_at": "2026-01-01T12:00:00Z",
-  "modified_at": "2026-01-01T12:00:00Z",
-  "section": "string",
+  "published_at": "2026-12-01T18:00:00",
+  "modified_at": "2026-12-01T20:52:25.091",
+  "section": "Dashboards & Tools",
   "tags": [
-    "string"
+    "Startups",
+    "Unicorns",
+    "Venture Capital",
+    "Data Visualization",
+    "VC Valuations"
   ],
-  "image": "string",
-  "image_alt": "string",
-  "body": "string",
+  "image": "https://pitchbook.brightspotcdn.com/dims4/default/70f90ee/2147483647/strip/true/crop/1000x563+0+29/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk2-prod-pitchbook-prod.s3.us-east-1.amazonaws.com%2Fbrightspot%2F08%2F75%2F1fec9cbfd324df07dbf3cf46c164%2Funi1000.jpg",
+  "image_alt": "uni1000.jpg",
+  "body": "PitchBook’s unicorn tracker contains all new unicorn companies formed since the beginning of 2016. Explore trends in unicorn formation by filtering the chart below by time period or geography. Click on any bar to see the list of unicorns that were created in that period.\n\nWhat is a unicorn company?\n\nThe term unicorn usually describes startups that are valued at more than $1 billion . But that…",
   "paragraphs": [
-    "string"
+    "PitchBook’s unicorn tracker contains all new unicorn companies formed since the beginning of 2016. Explore trends in unicorn formation by filtering the chart below by time period or geography. Click on any bar to see the list of unicorns that were created in that period.",
+    "What is a unicorn company?",
+    "The term unicorn usually describes startups that are valued at more than $1 billion . But that definition has its pitfalls—after all, who decides what qualifies as a startup?",
+    "For that reason, PitchBook defines a unicorn more narrowly as a venture-backed company that raised a round at post-money valuation of $1 billion or more. We stop considering the company a unicorn if it is no longer venture-backed because it goes public or is acquired, or if its valuation falls below the $1 billion threshold—for example, because it went out of business or had a down round.",
+    "How many unicorn companies are there in the world?"
   ],
-  "word_count": 0,
+  "word_count": 580,
   "links": [
     {
-      "text": "string",
-      "url": "https://example.com/..."
+      "text": "startups that are valued at more than $1 billion",
+      "url": "https://pitchbook.com/blog/what-is-a-unicorn"
+    },
+    {
+      "text": "Cowboy Ventures",
+      "url": "https://pitchbook.com/profiles/investor/54892-09"
+    },
+    {
+      "text": "Facebook",
+      "url": "https://pitchbook.com/profiles/company/10695-52"
     }
   ],
   "_metadata": {

@@ -33,23 +33,27 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "repository_url": "https://example.com/...",
-  "owner": "string",
-  "name": "string",
-  "full_name": "string",
-  "description": "string",
-  "website": "string",
-  "stars": 0,
-  "forks": 0,
-  "watchers": 0,
-  "open_issues": "string",
-  "open_pull_requests": "string",
+  "repository_url": "https://github.com/tiangolo/fastapi",
+  "owner": "fastapi",
+  "name": "fastapi",
+  "full_name": "fastapi/fastapi",
+  "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+  "website": "https://fastapi.tiangolo.com/",
+  "stars": 105408,
+  "forks": 10390,
+  "watchers": 799,
+  "open_issues": "1",
+  "open_pull_requests": "43",
   "topics": [
-    "string"
+    "api",
+    "async",
+    "fastapi",
+    "framework",
+    "json"
   ],
-  "created_date": "2026-01-01T12:00:00Z",
-  "license": "string",
-  "default_branch": "string",
+  "created_date": "2018-12-08T08:21:47.000Z",
+  "license": "MIT License",
+  "default_branch": "master",
   "is_fork": false,
   "is_archived": false,
   "_metadata": {

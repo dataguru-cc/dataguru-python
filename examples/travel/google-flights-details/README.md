@@ -35,45 +35,17 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "flight_query": "string",
-  "origin": "string",
-  "origin_hub": "string",
-  "destination": "string",
-  "destination_hub": "string",
-  "date": "2026-01-01T12:00:00Z",
-  "url": "https://example.com/...",
+  "flight_query": "Emirates",
+  "origin": "Islamabad",
+  "origin_hub": "ISB",
+  "destination": "Dubai",
+  "destination_hub": "DXB",
+  "date": "2026-12-16",
+  "url": "https://www.google.com/travel/flights?q=Emirates+flights+to+DXB+from+ISB+2026-12-16&hl=en&gl=us&curr=USD",
   "total_matched": 0,
-  "message": "string",
-  "flight_details": {},
-  "matched_flights": [
-    {
-      "airline": "string",
-      "price": "string",
-      "departure_airport": "string",
-      "departure_iata": "string",
-      "departure_time": "string",
-      "departure_date": "2026-01-01T12:00:00Z",
-      "arrival_airport": "string",
-      "arrival_iata": "string",
-      "arrival_time": "string",
-      "arrival_date": "2026-01-01T12:00:00Z",
-      "duration": "string",
-      "stops": "string",
-      "layovers": [
-        "string"
-      ],
-      "delay": "string",
-      "emissions": "string",
-      "summary": "string",
-      "booking_contact": {
-        "airline": "string",
-        "official_website": "https://example.com/...",
-        "booking_url": "https://example.com/...",
-        "customer_support": "string"
-      }
-    }
-  ],
-  "error": "string",
+  "flight_details": null,
+  "matched_flights": [],
+  "message": "There are no available flights for 2026-12-16.",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

@@ -32,75 +32,185 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "location": "string",
-  "url": "https://example.com/...",
-  "canonical_url": "https://example.com/...",
-  "heading": "string",
+  "location": "LAX",
+  "url": "https://www.kayak.com/Cheap-Los-Angeles-Car-Rentals.16078.cars.ksp",
+  "canonical_url": "https://www.kayak.com/Cheap-Los-Angeles-Car-Rentals.16078.cars.ksp",
+  "heading": "Los Angeles car rentals from $11/day",
   "base_offer": {
-    "name": "string",
-    "lowest_price": 0.0,
+    "name": "Car rentals in Los Angeles",
+    "lowest_price": 11.390000343322754,
     "currency": "USD"
   },
-  "market_stats": {},
-  "total_car_deals": 0,
+  "market_stats": {
+    "small_cars_range": "$28 - $41",
+    "all_car_types_range": "$60 - $81",
+    "most_popular_agency": "Ace",
+    "most_popular_car_type": "Medium",
+    "average_price": "$31/day",
+    "good_deal": "$23/day"
+  },
+  "total_car_deals": 12,
   "car_deals": [
     {
-      "agency": "string",
-      "vehicle_class": "string",
-      "model": "string",
-      "price_per_day": "string",
-      "total_price": "string",
-      "specs": [
-        "string"
-      ],
-      "freebies": [
-        "string"
-      ],
-      "rating": "string",
-      "logo_url": "https://example.com/...",
-      "booking_url": "https://example.com/..."
+      "model": "Toyota Yaris",
+      "category": "Small",
+      "passengers": "2",
+      "bags": "2",
+      "doors": "4-5",
+      "price": "$11/day",
+      "agency": "mexrentacar"
+    },
+    {
+      "model": "Mazda Mazda2",
+      "category": "Small",
+      "passengers": "4",
+      "bags": "2",
+      "doors": "2/4",
+      "price": "$13/day",
+      "agency": "zoomrentals"
+    },
+    {
+      "model": "Nissan Versa",
+      "category": "Medium",
+      "passengers": "5",
+      "bags": "3",
+      "doors": "2/4",
+      "price": "$13/day",
+      "agency": "zoomrentals"
     }
   ],
   "vehicle_type_comparison": [
     {
-      "type": "string",
-      "price": "string",
-      "popular_model": "string"
+      "category_question": "How much does it cost to rent a small car in Los Angeles?",
+      "summary": "Small car rentals in Los Angeles typically cost around $36 per day. The best time to book is January, when prices average $28 per day which is about 23% less than the yearly average. Small cars are usually 48% cheaper than the average rental in Los Angeles, making them ideal for budget-conscious travelers."
+    },
+    {
+      "category_question": "How much does it cost to rent a medium car in Los Angeles?",
+      "summary": "Medium car rentals in Los Angeles typically cost around $69 per day. The best time to book is November, when prices average $56 per day which is about 19% less than the yearly average. Medium cars are usually the same price as an average rental in Los Angeles."
+    },
+    {
+      "category_question": "How much does it cost to rent a large car in Los Angeles?",
+      "summary": "Large car rentals in Los Angeles typically cost around $60 per day. The best time to book is January, when prices average $50 per day which is about 17% less than the yearly average. Large cars can be 14% cheaper than the average rental in Los Angeles, offering more comfort for longer trips at a valuable price."
     }
   ],
   "insights_and_trends": [
     {
-      "question": "string",
-      "answer": "string"
+      "question": "How far in advance should you book a rental car in Los Angeles?",
+      "answer": "You should book your rental car in Los Angeles around 7 days before your trip in order to get a below-average price."
+    },
+    {
+      "question": "What is the cheapest car rental company in Los Angeles?",
+      "answer": "In the past 72 hours, the cheapest rental cars were found at Fox ($12/day), Europcar ($12/day) and Zoom Rent A Car ($13/day). The cheapest rental car price was found at Fox, 5500 W Century Boulevard (8.3 mi from city center)."
+    },
+    {
+      "question": "What is the most popular rental car in Los Angeles?",
+      "answer": "Rentals in the SUV category (Chevrolet Tahoe or similar) are the most popular option in Los Angeles, costing $80/day on average. Some users have found deals as low as $31/day."
     }
   ],
-  "total_agencies": 0,
+  "total_agencies": 78,
   "rental_agencies": [
     {
-      "name": "string",
-      "rating_score": "string",
-      "rating_label": "string",
-      "review_summary": "string",
-      "category_scores": {},
-      "location_count": 0,
+      "name": "Hertz",
+      "rating_score": "5.5",
+      "rating_label": "Fair",
+      "review_summary": "Read 228 reviews",
+      "category_scores": {
+        "cleanliness": "6.7",
+        "comfort": "6.6",
+        "pick_up_drop_off": "5.5",
+        "value_for_money": "5.9"
+      },
+      "location_count": 24,
       "branches": [
         {
-          "street": "string",
-          "postal_code": "string",
-          "city": "string",
-          "country": "string",
-          "telephone": "string"
+          "street": "10170 Mason Ave.",
+          "postal_code": "91311",
+          "city": "Los Angeles",
+          "country": "United States",
+          "telephone": "+1 555-0100"
+        },
+        {
+          "street": "10603 Venice Blvd",
+          "postal_code": "90034",
+          "city": "Los Angeles",
+          "country": "United States",
+          "telephone": "+1 555-0100"
+        }
+      ]
+    },
+    {
+      "name": "Avis",
+      "rating_score": "5.4",
+      "rating_label": "Fair",
+      "review_summary": "Read 126 reviews",
+      "category_scores": {
+        "cleanliness": "6.5",
+        "comfort": "6.6",
+        "pick_up_drop_off": "5.4",
+        "value_for_money": "5.8"
+      },
+      "location_count": 12,
+      "branches": [
+        {
+          "street": "11656 Ventura Boulevard",
+          "postal_code": "91604",
+          "city": "Los Angeles",
+          "country": "United States",
+          "telephone": "+1 555-0100"
+        },
+        {
+          "street": "11901 Santa Monica Boulevard",
+          "postal_code": "90025",
+          "city": "Los Angeles",
+          "country": "United States",
+          "telephone": "+1 555-0100"
+        }
+      ]
+    },
+    {
+      "name": "Budget",
+      "rating_score": "5.2",
+      "rating_label": "Fair",
+      "review_summary": "Read 265 reviews",
+      "category_scores": {
+        "cleanliness": "6.4",
+        "comfort": "6.4",
+        "pick_up_drop_off": "5.3",
+        "value_for_money": "5.5"
+      },
+      "location_count": 13,
+      "branches": [
+        {
+          "street": "11656 Ventura Boulevard",
+          "postal_code": "91604",
+          "city": "Los Angeles",
+          "country": "United States",
+          "telephone": "+1 555-0100"
+        },
+        {
+          "street": "11901 Santa Monica Boulevard",
+          "postal_code": "90025",
+          "city": "Los Angeles",
+          "country": "United States",
+          "telephone": "+1 555-0100"
         }
       ]
     }
   ],
   "faqs": [
     {
-      "question": "string",
-      "answer": "string"
+      "question": "How much does it cost to rent a car in Los Angeles?",
+      "answer": "On average a rental car in Los Angeles costs $31 per day. But prices differ between operators and you can save money through a price comparison of car rental deals from different agencies. The cheapest price for a car rental in Los Angeles found in the last 2 weeks is $15."
+    },
+    {
+      "question": "Which car rental companies are at Los Angeles airport (LAX)?",
+      "answer": "Car rental companies onsite at Los Angeles airport include Ace, Midway, Economy Rent a Car, MEXRENTACAR, FlexWays, Priceless, NextCar, U-Save, Routes Car & Truck Rentals and EL8 Luxury Car Rental."
+    },
+    {
+      "question": "Which car rental companies will pick you up at Los Angeles airport (LAX)?",
+      "answer": "Car rental companies that offer shuttle or pick-up services from Los Angeles airport to off-airport locations include Midway, Economy Rent a Car, Priceless, U-Save, Advantage, Budget, Avis, Thrifty, NU Car, and Sixt."
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

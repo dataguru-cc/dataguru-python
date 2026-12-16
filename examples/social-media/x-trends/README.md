@@ -36,186 +36,174 @@ The shape below comes from the API's published schema. Values are type placehold
 ```json
 {
   "x_trends": {
-    "location": "string",
-    "location_slug": "string",
-    "source_url": "https://example.com/...",
-    "scraped_at": "2026-01-01T12:00:00Z",
-    "total_trends": 0,
-    "total_hashtags": 0,
-    "total_topics": 0,
+    "location": "Worldwide",
+    "location_slug": "worldwide",
+    "source_url": "https://trends24.in/",
+    "scraped_at": "2026-12-15T13:28:10Z",
+    "total_trends": 50,
+    "total_hashtags": 5,
+    "total_topics": 45,
     "top_hashtags": [
       {
-        "rank": 0,
-        "name": "string",
+        "rank": 2,
+        "name": "#虹ヶ咲",
         "type": "hashtag",
-        "clean_name": "string",
-        "description": "string",
-        "post_url": "https://example.com/...",
-        "current_rank": 0,
-        "peak_rank": 0,
-        "hours_trending": 0,
-        "rank_change": "string",
+        "clean_name": "虹ヶ咲",
+        "description": "yoman21a (@yoman21a_SSB) on X - Howl.Link",
+        "post_url": "https://x.com/search?q=%23%E8%99%B9%E3%83%B6%E5%92%B2",
+        "current_rank": 2,
+        "peak_rank": 2,
+        "hours_trending": 1,
+        "rank_change": "NEW",
         "status": "NEW",
-        "tweet_count": "string",
-        "sample_tweets": [
-          {
-            "post_id": "1234567890",
-            "post_url": "https://example.com/...",
-            "author_username": "string",
-            "author_name": "string",
-            "author_id": "1234567890",
-            "author_profile_image": "string",
-            "text": "string",
-            "embedded_hashtags": [
-              "string"
-            ],
-            "create_time": "string",
-            "reply_count": 0,
-            "retweet_count": 0,
-            "like_count": 0,
-            "quote_count": 0,
-            "view_count": 0,
-            "save_count": 0,
-            "is_retweet": false,
-            "is_pinned": false
-          }
-        ],
-        "hashtag": "string",
-        "overall_rank": 0
+        "tweet_count": "10823",
+        "hashtag": "#虹ヶ咲",
+        "overall_rank": 2
+      },
+      {
+        "rank": 3,
+        "name": "#ViVi国宝級イケメンランキング",
+        "type": "hashtag",
+        "clean_name": "ViVi国宝級イケメンランキング",
+        "description": "ViVi国宝級イケメンランキング2026年下半期＜全順位＞を発表！NOW部門では山中柔太朗が殿堂入り！NEXT部門、ADULT部門の１位は？ - ViVi",
+        "post_url": "https://x.com/search?q=%23ViVi%E5%9B%BD%E5%AE%9D%E7%B4%9A%E3%82%A4%E3%82%B1%E3%83%A1%E3%83%B3%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0",
+        "current_rank": 4,
+        "peak_rank": 1,
+        "hours_trending": 5,
+        "rank_change": "NEW",
+        "status": "NEW",
+        "tweet_count": "48465",
+        "hashtag": "#ViVi国宝級イケメンランキング",
+        "overall_rank": 4
       }
     ],
     "popular_topics": [
       {
-        "rank": 0,
-        "name": "string",
-        "type": "hashtag",
-        "clean_name": "string",
-        "description": "string",
-        "post_url": "https://example.com/...",
-        "current_rank": 0,
-        "peak_rank": 0,
-        "hours_trending": 0,
-        "rank_change": "string",
-        "status": "NEW",
-        "tweet_count": "string",
-        "sample_tweets": [
-          {
-            "post_id": "1234567890",
-            "post_url": "https://example.com/...",
-            "author_username": "string",
-            "author_name": "string",
-            "author_id": "1234567890",
-            "author_profile_image": "string",
-            "text": "string",
-            "embedded_hashtags": [
-              "string"
-            ],
-            "create_time": "string",
-            "reply_count": 0,
-            "retweet_count": 0,
-            "like_count": 0,
-            "quote_count": 0,
-            "view_count": 0,
-            "save_count": 0,
-            "is_retweet": false,
-            "is_pinned": false
-          }
-        ],
-        "topic": "string",
-        "overall_rank": 0
+        "rank": 1,
+        "name": "GRABFOOD AND WILLIAMEST",
+        "type": "topic",
+        "clean_name": "GRABFOOD AND WILLIAMEST",
+        "description": "House of Lowlights (@HouseLowlights) on X - Howl.Link",
+        "post_url": "https://x.com/search?q=GRABFOOD%20AND%20WILLIAMEST",
+        "current_rank": 3,
+        "peak_rank": 1,
+        "hours_trending": 3,
+        "rank_change": "-2",
+        "status": "FALLING",
+        "tweet_count": null,
+        "topic": "GRABFOOD AND WILLIAMEST",
+        "overall_rank": 3
+      },
+      {
+        "rank": 5,
+        "name": "LENAMIU BLACK MAGIC SPELLBOUND",
+        "type": "topic",
+        "clean_name": "LENAMIU BLACK MAGIC SPELLBOUND",
+        "description": "",
+        "post_url": "https://x.com/search?q=LENAMIU%20BLACK%20MAGIC%20SPELLBOUND",
+        "current_rank": 10,
+        "peak_rank": 7,
+        "hours_trending": 3,
+        "rank_change": "-3",
+        "status": "FALLING",
+        "tweet_count": "36356",
+        "topic": "LENAMIU BLACK MAGIC SPELLBOUND",
+        "overall_rank": 10
       }
     ],
     "all_trends": [
       {
-        "rank": 0,
-        "name": "string",
+        "rank": 2,
+        "name": "#虹ヶ咲",
         "type": "hashtag",
-        "clean_name": "string",
-        "description": "string",
-        "post_url": "https://example.com/...",
-        "current_rank": 0,
-        "peak_rank": 0,
-        "hours_trending": 0,
-        "rank_change": "string",
+        "clean_name": "虹ヶ咲",
+        "description": "yoman21a (@yoman21a_SSB) on X - Howl.Link",
+        "post_url": "https://x.com/search?q=%23%E8%99%B9%E3%83%B6%E5%92%B2",
+        "current_rank": 2,
+        "peak_rank": 2,
+        "hours_trending": 1,
+        "rank_change": "NEW",
         "status": "NEW",
-        "tweet_count": "string",
-        "sample_tweets": [
-          {
-            "post_id": "1234567890",
-            "post_url": "https://example.com/...",
-            "author_username": "string",
-            "author_name": "string",
-            "author_id": "1234567890",
-            "author_profile_image": "string",
-            "text": "string",
-            "embedded_hashtags": [
-              "string"
-            ],
-            "create_time": "string",
-            "reply_count": 0,
-            "retweet_count": 0,
-            "like_count": 0,
-            "quote_count": 0,
-            "view_count": 0,
-            "save_count": 0,
-            "is_retweet": false,
-            "is_pinned": false
-          }
-        ]
+        "tweet_count": "10823"
+      },
+      {
+        "rank": 4,
+        "name": "#ViVi国宝級イケメンランキング",
+        "type": "hashtag",
+        "clean_name": "ViVi国宝級イケメンランキング",
+        "description": "ViVi国宝級イケメンランキング2026年下半期＜全順位＞を発表！NOW部門では山中柔太朗が殿堂入り！NEXT部門、ADULT部門の１位は？ - ViVi",
+        "post_url": "https://x.com/search?q=%23ViVi%E5%9B%BD%E5%AE%9D%E7%B4%9A%E3%82%A4%E3%82%B1%E3%83%A1%E3%83%B3%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0",
+        "current_rank": 4,
+        "peak_rank": 1,
+        "hours_trending": 5,
+        "rank_change": "NEW",
+        "status": "NEW",
+        "tweet_count": "48465"
       }
     ],
     "longest_trending": [
       {
-        "rank": 0,
-        "name": "string",
+        "rank": 19,
+        "name": "Pastor Bolaji",
+        "type": "topic",
+        "clean_name": "Pastor Bolaji",
+        "description": "",
+        "post_url": "https://x.com/search?q=Pastor%20Bolaji",
+        "current_rank": 19,
+        "peak_rank": 7,
+        "hours_trending": 17,
+        "rank_change": "-8",
+        "status": "FALLING",
+        "tweet_count": "120663"
+      },
+      {
+        "rank": 4,
+        "name": "#ViVi国宝級イケメンランキング",
         "type": "hashtag",
-        "clean_name": "string",
-        "description": "string",
-        "post_url": "https://example.com/...",
-        "current_rank": 0,
-        "peak_rank": 0,
-        "hours_trending": 0,
-        "rank_change": "string",
+        "clean_name": "ViVi国宝級イケメンランキング",
+        "description": "ViVi国宝級イケメンランキング2026年下半期＜全順位＞を発表！NOW部門では山中柔太朗が殿堂入り！NEXT部門、ADULT部門の１位は？ - ViVi",
+        "post_url": "https://x.com/search?q=%23ViVi%E5%9B%BD%E5%AE%9D%E7%B4%9A%E3%82%A4%E3%82%B1%E3%83%A1%E3%83%B3%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0",
+        "current_rank": 4,
+        "peak_rank": 1,
+        "hours_trending": 5,
+        "rank_change": "NEW",
         "status": "NEW",
-        "tweet_count": "string",
-        "sample_tweets": [
-          {
-            "post_id": "1234567890",
-            "post_url": "https://example.com/...",
-            "author_username": "string",
-            "author_name": "string",
-            "author_id": "1234567890",
-            "author_profile_image": "string",
-            "text": "string",
-            "embedded_hashtags": [
-              "string"
-            ],
-            "create_time": "string",
-            "reply_count": 0,
-            "retweet_count": 0,
-            "like_count": 0,
-            "quote_count": 0,
-            "view_count": 0,
-            "save_count": 0,
-            "is_retweet": false,
-            "is_pinned": false
-          }
-        ]
+        "tweet_count": "48465"
       }
     ],
     "new_trends": [
       {
-        "name": "string",
-        "rank": 0,
+        "name": "#YesSirJASPERmv",
+        "rank": 1,
         "type": "hashtag",
-        "post_url": "https://example.com/..."
+        "post_url": "https://x.com/search?q=%23YesSirJASPERmv"
+      },
+      {
+        "name": "#虹ヶ咲",
+        "rank": 2,
+        "type": "hashtag",
+        "post_url": "https://x.com/search?q=%23%E8%99%B9%E3%83%B6%E5%92%B2"
       }
     ],
     "hourly_timeline": [
       {
-        "time": "string",
+        "time": "Tue Dec 15 2026 12:42:25 GMT+0000 (Coordinated Universal Time)",
         "top_trends": [
-          "string"
+          "#YesSirJASPERmv",
+          "#虹ヶ咲",
+          "GRABFOOD AND WILLIAMEST",
+          "#ViVi国宝級イケメンランキング",
+          "#ホロライブ0期生"
+        ]
+      },
+      {
+        "time": "Tue Dec 15 2026 11:52:24 GMT+0000 (Coordinated Universal Time)",
+        "top_trends": [
+          "GRABFOOD AND WILLIAMEST",
+          "#バナナサンド",
+          "#ネット流行語100",
+          "#仰天ニュース",
+          "#PixVerseV7"
         ]
       }
     ]

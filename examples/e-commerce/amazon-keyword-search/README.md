@@ -34,17 +34,35 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "total_results_parsed": 0,
+  "query": "wireless mouse",
+  "total_results_parsed": 10,
   "results": [
     {
-      "asin": "string",
-      "title": "string",
-      "url": "https://example.com/...",
-      "image": "https://example.com/...",
-      "price": "string",
-      "rating": "string",
-      "reviews_count": "string"
+      "asin": "B07CMS5Q6P",
+      "title": "Logitech G305 Lightspeed Wireless Gaming Mouse, Hero 12K Sensor - Black",
+      "url": "https://www.amazon.com/Logitech-LIGHTSPEED-Wireless-Gaming-Mouse/dp/B07CMS5Q6P/ref=sr_1_1?dib=eyJ2IjoiMSJ9.FNm_Mwa6UD-Hx_ZSsD4FBuntwpFksuSZV0f5mBlqfofs074R3y3-tuvNQyDwAyg6l6-df1JxpPrENP4u2CKOR5UJ7Cc2_iM7C42V9hK-5RNJgToErCT6e-cEHTLXgYlJUWvJluA5XgYRa-ThX_YqJpaUkis-FdrkxRXxKUNFrLbwgRBE5_OXAC191ha-qR6EkEuJG5Vb83b9iGuEIZqnaI_aJ4fK2pZVki4W_r8vW50.pfZUgatbgtARTEMzhwrAmG6sFYsTQmM_ETqSEAAVcd0&dib_tag=se&keywords=wireless+mouse&qid=1797341205&sr=8-1",
+      "image": "https://m.media-amazon.com/images/I/51sg9BLSMTL._AC_UY218_.jpg",
+      "price": "$26.99",
+      "rating": "4.6",
+      "reviews_count": "41.1K"
+    },
+    {
+      "asin": "B004YAVF8I",
+      "title": "Logitech M185 Compact Ambidextrous 2.4 GHz Wireless Mouse - Swift Grey",
+      "url": "https://www.amazon.com/Logitech-Wireless-Mouse-M185-Swift/dp/B004YAVF8I/ref=sr_1_2?dib=eyJ2IjoiMSJ9.FNm_Mwa6UD-Hx_ZSsD4FBuntwpFksuSZV0f5mBlqfofs074R3y3-tuvNQyDwAyg6l6-df1JxpPrENP4u2CKOR5UJ7Cc2_iM7C42V9hK-5RNJgToErCT6e-cEHTLXgYlJUWvJluA5XgYRa-ThX_YqJpaUkis-FdrkxRXxKUNFrLbwgRBE5_OXAC191ha-qR6EkEuJG5Vb83b9iGuEIZqnaI_aJ4fK2pZVki4W_r8vW50.pfZUgatbgtARTEMzhwrAmG6sFYsTQmM_ETqSEAAVcd0&dib_tag=se&keywords=wireless+mouse&qid=1797341205&sr=8-2",
+      "image": "https://m.media-amazon.com/images/I/51WN5aXZWIL._AC_UY218_.jpg",
+      "price": "$12.99",
+      "rating": "4.5",
+      "reviews_count": "46.3K"
+    },
+    {
+      "asin": "B015NBTAOW",
+      "title": "TECKNET Wireless Mouse, 2.4G Ergonomic Computer Mouse, 2600 DPI, Purple",
+      "url": "https://www.amazon.com/TeckNet-Ergonomic-Wireless-Chromebook-Adjustment/dp/B015NBTAOW/ref=sr_1_3?dib=eyJ2IjoiMSJ9.FNm_Mwa6UD-Hx_ZSsD4FBuntwpFksuSZV0f5mBlqfofs074R3y3-tuvNQyDwAyg6l6-df1JxpPrENP4u2CKOR5UJ7Cc2_iM7C42V9hK-5RNJgToErCT6e-cEHTLXgYlJUWvJluA5XgYRa-ThX_YqJpaUkis-FdrkxRXxKUNFrLbwgRBE5_OXAC191ha-qR6EkEuJG5Vb83b9iGuEIZqnaI_aJ4fK2pZVki4W_r8vW50.pfZUgatbgtARTEMzhwrAmG6sFYsTQmM_ETqSEAAVcd0&dib_tag=se&keywords=wireless+mouse&qid=1797341205&sr=8-3",
+      "image": "https://m.media-amazon.com/images/I/71tqvuHgIlL._AC_UY218_.jpg",
+      "price": "$9.98",
+      "rating": "4.5",
+      "reviews_count": "80.3K"
     }
   ],
   "_metadata": {

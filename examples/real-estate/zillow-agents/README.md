@@ -32,44 +32,29 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "url": "https://example.com/...",
-  "title": "string",
-  "description": "string",
-  "profile_photo": "https://example.com/...",
-  "name": "string",
-  "email": "user@example.com",
-  "phone": "string",
-  "cell_phone": "string",
-  "office_phone": "string",
-  "broker_phone": "string",
-  "business_name": "string",
-  "rating": 0.0,
-  "review_count": 0,
-  "is_top_agent": false,
-  "address": {
-    "street": "string",
-    "city": "string",
-    "state": "string",
-    "zipcode": "string"
-  },
-  "service_areas": [
-    "string"
-  ],
-  "licenses": [
-    "string"
-  ],
-  "specialties": [
-    "string"
-  ],
-  "languages": [
-    "string"
-  ],
-  "website": "string",
-  "about_me": "string",
-  "query": "string",
-  "total_agents": 0,
+  "type": "directory",
+  "location": "Austin, TX",
+  "url": "https://www.zillow.com/professionals/real-estate-agent-reviews/austin-tx/",
+  "total_agents": 15,
   "agents": [
-    {}
+    {
+      "name": "Status: TEAM 5.0 stars (3,146) Realty Austin Compass Realty Austin Compass $17K - $5M team price range 284 team sales last 12 months 11,685 team sales in Austin",
+      "profile_url": "https://www.zillow.com/profile/Realty%20Austin",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "name": "Status: TEAM 5.0 stars (2,247) Eric Bramlett Bramlett Partners $99K - $9M team price range 722 team sales last 12 months 3,372 team sales in Austin",
+      "profile_url": "https://www.zillow.com/profile/ericbramlett",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "name": "Status: TEAM 5.0 stars (831) Lindsay Neuren Compass RE $150K - $12M team price range 346 team sales last 12 months 1,454 team sales in Austin",
+      "profile_url": "https://www.zillow.com/profile/speedandneurengroup",
+      "phone": "",
+      "email": ""
+    }
   ],
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",

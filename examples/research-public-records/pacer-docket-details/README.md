@@ -32,26 +32,41 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "docket_id": 0,
-  "case_name": "string",
-  "docket_number": "string",
-  "court_id": "1234567890",
-  "docket_url": "https://example.com/...",
-  "latest_entry_date": "2026-01-01T12:00:00Z",
-  "source": "string",
-  "returned_entries": 0,
-  "free_documents": 0,
+  "docket_id": 4214664,
+  "case_name": "NATIONAL VETERANS LEGAL SERVICES PROGRAM v. United States",
+  "docket_number": "1:16-cv-00745",
+  "court_id": "dcd",
+  "docket_url": "https://www.courtlistener.com/docket/4214664/national-veterans-legal-services-program-v-united-states/",
+  "latest_entry_date": "2026-06-12",
+  "source": "RECAP Archive of PACER records (Free Law Project)",
+  "returned_entries": 30,
+  "free_documents": 20,
   "entries": [
     {
-      "entry_number": 0,
-      "date_filed": "string",
-      "description": "string",
-      "document_url": "https://example.com/...",
+      "entry_number": 178,
+      "date_filed": "2026-06-12",
+      "description": "MANDATE of USCA as to 173 Notice of Appeal to the Federal Circuit filed by ERIC ALAN ISAACSON ; USCA Case Number 24-1757. (Attachments: # 1 USCA Judgment March 20, 2026)(zjm) (Entered: 06/17/2026)",
+      "document_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.178502/gov.uscourts.dcd.178502.178.0.pdf",
+      "free_document": true,
+      "entry_url": "https://www.courtlistener.com/docket/4214664/national-veterans-legal-services-program-v-united-states/?order_by=desc#entry-178"
+    },
+    {
+      "entry_number": 177,
+      "date_filed": "2024-10-30",
+      "description": "LEAVE TO FILE DENIED- Letter. This document is unavailable as the Court denied its filing. Pro Se party has been notified by first class mail. \"Leave to file DENIED.\" Signed by Judge Paul L. Friedman on 10/30/2024. (mg) (Entered: 10/30/2024)",
+      "document_url": "https://ecf.dcd.uscourts.gov/doc1/045010995476?caseid=178502",
       "free_document": false,
-      "entry_url": "https://example.com/..."
+      "entry_url": "https://www.courtlistener.com/docket/4214664/national-veterans-legal-services-program-v-united-states/?order_by=desc#entry-177"
+    },
+    {
+      "entry_number": 176,
+      "date_filed": "2024-05-24",
+      "description": "TRANSCRIPT OF STATUS CONFERENCE before Judge Paul L. Friedman held on 02/22/2023. Page Numbers: 1-13. Date of Issuance: 05/24/2024. Court Reporter: Sara Wick, telephone number 202-354-3284. Transcripts may be ordered by submitting the Transcript Order FormFor the first 90 days after this filing date, the transcript may be viewed at the courthouse at a public terminal or purchased from the court…",
+      "document_url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.178502/gov.uscourts.dcd.178502.176.0.pdf",
+      "free_document": true,
+      "entry_url": "https://www.courtlistener.com/docket/4214664/national-veterans-legal-services-program-v-united-states/?order_by=desc#entry-176"
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

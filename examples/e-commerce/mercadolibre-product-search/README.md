@@ -34,34 +34,76 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "country": "string",
-  "site": "string",
-  "total_results": 0,
-  "returned_results": 0,
+  "query": "iphone",
+  "country": "AR",
+  "site": "mercadolibre.com.ar",
+  "total_results": 4833,
+  "returned_results": 24,
   "results": [
     {
-      "item_id": "1234567890",
-      "product_id": "1234567890",
-      "title": "string",
-      "url": "https://example.com/...",
+      "item_id": "MLA1544823835",
+      "product_id": "MLA1055308917",
+      "title": "Apple iPhone 17 (256 GB) - Negro - Distribuidor Autorizado",
+      "url": "https://www.mercadolibre.com.ar/apple-iphone-17-256-gb-negro-distribuidor-autorizado/p/MLA1055308917",
       "price": {
-        "current_price": 0.0,
-        "original_price": 0.0,
-        "discount_percent": 0.0,
-        "currency": "USD",
-        "installments": "string"
+        "current_price": 2599999,
+        "original_price": 2999999,
+        "discount_percent": 13,
+        "currency": "ARS",
+        "installments": "Mismo precio 6 cuotas de ARS 433,333"
       },
-      "rating": 0.0,
-      "seller": "string",
-      "official_store": false,
-      "image": "string",
-      "shipping": "string",
-      "promotions": [
-        "string"
-      ],
-      "sold_quantity": 0,
-      "category_id": "1234567890",
+      "rating": 4.9,
+      "seller": "Apple",
+      "official_store": true,
+      "image": "https://http2.mlstatic.com/D_NQ_NP_908347-MLA104127137314_012026-O.webp",
+      "shipping": "Mañana | Gratis",
+      "promotions": [],
+      "sold_quantity": 1000,
+      "category_id": "MLA1055",
+      "sponsored": false
+    },
+    {
+      "item_id": "MLA1544340915",
+      "product_id": "MLA1027172667",
+      "title": "Apple iPhone 15 (128 GB) - Azul - Distribuidor Autorizado",
+      "url": "https://www.mercadolibre.com.ar/apple-iphone-15-128-gb-azul-distribuidor-autorizado/p/MLA1027172667",
+      "price": {
+        "current_price": 1849999,
+        "original_price": 2289999,
+        "discount_percent": 19,
+        "currency": "ARS",
+        "installments": "Mismo precio 12 cuotas de ARS 154,166"
+      },
+      "rating": 4.9,
+      "seller": "Apple",
+      "official_store": true,
+      "image": "https://http2.mlstatic.com/D_NQ_NP_901991-MLA96144091409_102025-O.webp",
+      "shipping": "Mañana | Gratis",
+      "promotions": [],
+      "sold_quantity": 100,
+      "category_id": "MLA1055",
+      "sponsored": false
+    },
+    {
+      "item_id": "MLA2395078216",
+      "product_id": "MLA1040287792",
+      "title": "Apple iPhone 16 (128 GB) - Verde azulado - Distribuidor Autorizado",
+      "url": "https://www.mercadolibre.com.ar/apple-iphone-16-128-gb-verde-azulado-distribuidor-autorizado/p/MLA1040287792",
+      "price": {
+        "current_price": 1999999,
+        "original_price": 2619999,
+        "discount_percent": 23,
+        "currency": "ARS",
+        "installments": "Mismo precio 12 cuotas de ARS 166,666"
+      },
+      "rating": 4.9,
+      "seller": "Apple",
+      "official_store": true,
+      "image": "https://http2.mlstatic.com/D_NQ_NP_943980-MLA96153388743_102025-O.webp",
+      "shipping": "Mañana | Gratis",
+      "promotions": [],
+      "sold_quantity": 50,
+      "category_id": "MLA1055",
       "sponsored": false
     }
   ],

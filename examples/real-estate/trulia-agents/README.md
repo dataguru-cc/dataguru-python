@@ -32,17 +32,33 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "target": "string",
-  "url": "https://example.com/...",
-  "total_agents": 0,
+  "target": "Austin, TX",
+  "url": "https://www.trulia.com/for_sale/Austin,TX/",
+  "total_agents": 3,
   "agents": [
     {
-      "agent_name": "string",
-      "broker_name": "string",
-      "phone": "string",
-      "listing_address": "string",
-      "listing_price": "string",
-      "listing_url": "https://example.com/..."
+      "agent_name": "Nicholas Bludau",
+      "broker_name": "Austin Marketing + Development",
+      "phone": "+1 555-0100",
+      "listing_address": "2016 Dinsdale Ln",
+      "listing_price": "$389,000",
+      "listing_url": "https://www.trulia.com/home/2016-dinsdale-ln-austin-tx-78741-145654947"
+    },
+    {
+      "agent_name": "Gary DePinto",
+      "broker_name": "Metro 512 Realty",
+      "phone": "+1 555-0100",
+      "listing_address": "10204A Oak Grove Cir",
+      "listing_price": "$599,999",
+      "listing_url": "https://www.trulia.com/home/10204a-oak-grove-cir-austin-tx-78736-467093038"
+    },
+    {
+      "agent_name": "Darsh Parikh",
+      "broker_name": "Compass RE Texas, LLC",
+      "phone": "+1 555-0100",
+      "listing_address": "1414 Karen Ave #2",
+      "listing_price": "$1,300,000",
+      "listing_url": "https://www.trulia.com/home/1414-karen-ave-2-austin-tx-78757-467092745"
     }
   ],
   "_metadata": {

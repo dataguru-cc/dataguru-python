@@ -33,20 +33,56 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "total_matches": 0,
-  "results_count": 0,
+  "query": "stripe",
+  "total_matches": 10,
+  "results_count": 10,
   "results": [
     {
-      "position": 0,
-      "name": "string",
-      "permalink": "https://example.com/...",
-      "uuid": "1234567890",
-      "url": "https://example.com/...",
-      "short_description": "string",
-      "logo": "string",
+      "position": 1,
+      "name": "Stripe",
+      "permalink": "stripe",
+      "uuid": "6f83ddd7-d637-61f8-06b2-438a0037605f",
+      "url": "https://www.crunchbase.com/organization/stripe",
+      "short_description": "Stripe provides financial infrastructure that supports online and in-person payments, billing, money movement, and financial services.",
+      "logo": "https://images.crunchbase.com/image/upload/c_pad,h_256,w_256,f_auto,q_auto:eco,dpr_1/82700c1a09d149ef87c707c065d73317",
       "data_facets": [
-        "string"
+        "aberdeen",
+        "ai_insight",
+        "apptopia",
+        "bombora",
+        "builtwith"
+      ]
+    },
+    {
+      "position": 4,
+      "name": "Stripe & Stare",
+      "permalink": "stripe-stare",
+      "uuid": "11b03a89-7b16-498f-a0df-1d6e40a390ac",
+      "url": "https://www.crunchbase.com/organization/stripe-stare",
+      "short_description": "Stripe & Stare is an online retailer of fashion, sleepwear, and underwear brands.",
+      "logo": "https://images.crunchbase.com/image/upload/c_pad,h_256,w_256,f_auto,q_auto:eco,dpr_1/ntarnzmobhsy9ncrkezt",
+      "data_facets": [
+        "aberdeen",
+        "ai_insight",
+        "builtwith",
+        "company",
+        "contact"
+      ]
+    },
+    {
+      "position": 5,
+      "name": "Stripe-A-Zone",
+      "permalink": "stripe-a-zone",
+      "uuid": "4403450e-db6e-af54-a625-5602fb873a2a",
+      "url": "https://www.crunchbase.com/organization/stripe-a-zone",
+      "short_description": "Stripe-A-Zone is a services company into airport marking, parking lot striping, airport pavement markings, and sealcoating.",
+      "logo": "https://images.crunchbase.com/image/upload/c_pad,h_256,w_256,f_auto,q_auto:eco,dpr_1/tb9chcrfvbwuqgsoyikj",
+      "data_facets": [
+        "aberdeen",
+        "ai_insight",
+        "bombora",
+        "builtwith",
+        "company"
       ]
     }
   ],

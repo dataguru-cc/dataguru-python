@@ -33,61 +33,111 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "id": "1234567890",
-  "name": "string",
-  "symbol": "string",
-  "slug": "string",
-  "url": "https://example.com/...",
-  "image": "string",
+  "id": "chainlink",
+  "name": "Chainlink",
+  "symbol": "LINK",
+  "slug": "chainlink",
+  "url": "https://www.coingecko.com/en/coins/chainlink",
+  "image": "https://coin-images.coingecko.com/coins/images/877/large/Chainlink_Logo_500.png?1760023405",
   "currency": "USD",
-  "rank": 0,
-  "price": 0.0,
-  "percent_change_1h": 0.0,
-  "percent_change_24h": 0.0,
-  "percent_change_7d": 0.0,
-  "percent_change_14d": 0.0,
-  "percent_change_30d": 0.0,
-  "percent_change_60d": 0.0,
-  "percent_change_200d": 0.0,
-  "percent_change_1y": 0.0,
-  "price_change_24h": 0.0,
-  "market_cap": 0.0,
-  "market_cap_change_24h": 0.0,
-  "fully_diluted_valuation": 0.0,
-  "total_value_locked": 0.0,
-  "volume_24h": 0.0,
-  "high_24h": 0.0,
-  "low_24h": 0.0,
-  "all_time_high": 0.0,
-  "all_time_high_change": 0.0,
-  "all_time_high_date": "2026-01-01T12:00:00Z",
-  "all_time_low": 0.0,
-  "all_time_low_change": 0.0,
-  "all_time_low_date": "2026-01-01T12:00:00Z",
-  "roi_percent": 0.0,
-  "circulating_supply": 0.0,
-  "total_supply": 0.0,
-  "max_supply": 0.0,
-  "hashing_algorithm": "string",
-  "block_time_minutes": 0,
-  "genesis_date": "2026-01-01T12:00:00Z",
-  "country_origin": "string",
-  "asset_platform": "string",
-  "sentiment_votes_up_percent": 0.0,
-  "watchlist_users": 0,
-  "last_updated": "string",
+  "rank": 17,
+  "price": 6.96,
+  "percent_change_1h": 0.36225,
+  "percent_change_24h": -3.04529,
+  "percent_change_7d": -7.23621,
+  "percent_change_14d": -24.98527,
+  "percent_change_30d": -25.35387,
+  "percent_change_60d": -44.63172,
+  "percent_change_200d": -21.61224,
+  "percent_change_1y": -49.14477,
+  "price_change_24h": -0.21862926314833242,
+  "market_cap": 5337765226.0,
+  "market_cap_change_24h": -3.04529,
+  "fully_diluted_valuation": 6960638237.0,
+  "total_value_locked": 1578147547.0,
+  "volume_24h": 210224336.0,
+  "high_24h": 7.28,
+  "low_24h": 6.74,
+  "all_time_high": 52.7,
+  "all_time_high_change": -86.79105,
+  "all_time_high_date": "2021-05-09T16:13:57.000Z",
+  "all_time_low": 0.148183,
+  "all_time_low_change": 4597.33829,
+  "all_time_low_date": "2017-11-28T16:00:00.000Z",
+  "roi_percent": null,
+  "circulating_supply": 766849970.424884,
+  "total_supply": 1000000000.0,
+  "max_supply": 1000000000.0,
+  "hashing_algorithm": null,
+  "block_time_minutes": null,
+  "genesis_date": "2017-09-16",
+  "country_origin": null,
+  "asset_platform": "ethereum",
+  "sentiment_votes_up_percent": 54.55,
+  "watchlist_users": 658904,
+  "last_updated": "2026-12-15T13:20:44.000Z",
   "categories": [
-    "string"
+    "Infrastructure",
+    "Decentralized Finance (DeFi)",
+    "Oracle",
+    "BNB Chain Ecosystem",
+    "Solana Ecosystem"
   ],
   "platforms": [
     {
-      "platform": "string",
-      "contract_address": "string",
-      "decimals": 0
+      "platform": "ethereum",
+      "contract_address": "0x514910771af9ca656af840dff83e8264ecf986ca",
+      "decimals": 18
+    },
+    {
+      "platform": "monad",
+      "contract_address": "0x76f257b1dda5cc71bee4ef637fbdde4c801310a9",
+      "decimals": 18
+    },
+    {
+      "platform": "bittensor",
+      "contract_address": "0xf09afe78d3c7d359b334d7cb88995751f7ec5e13",
+      "decimals": 18
     }
   ],
-  "links": {},
-  "description": "string",
+  "links": {
+    "website": [
+      "https://chain.link/"
+    ],
+    "whitepaper": [
+      "https://research.chain.link/whitepaper-v2.pdf"
+    ],
+    "explorers": [
+      "https://etherscan.io/token/0x514910771af9ca656af840dff83e8264ecf986ca",
+      "https://intel.arkm.com/explorer/token/chainlink",
+      "https://ethplorer.io/address/0x514910771af9ca656af840dff83e8264ecf986ca",
+      "https://monadscan.com/token/0x76f257b1dda5cc71bee4ef637fbdde4c801310a9",
+      "https://taostats.io/subnets/0xf09afe78d3c7d359b334d7cb88995751f7ec5e13/chart"
+    ],
+    "forums": [
+      "https://www.linkedin.com/company/chainlink-labs"
+    ],
+    "chat": [
+      "https://www.instagram.com/chainlinklabs"
+    ],
+    "announcements": [
+      "https://blog.chain.link/"
+    ],
+    "twitter": [
+      "https://x.com/chainlink"
+    ],
+    "telegram": [
+      "https://t.me/chainlinkofficial"
+    ],
+    "reddit": [
+      "https://www.reddit.com/r/Chainlink/"
+    ],
+    "source_code": [
+      "https://github.com/smartcontractkit/chainlink",
+      "https://github.com/smartcontractkit/chainlink-ruby"
+    ]
+  },
+  "description": "Chainlink is the industry-standard decentralized oracle network that solves the \"oracle problem\" by connecting smart contracts with real-world data. Blockchains cannot access external information on their own, so Chainlink acts as a secure bridge, enabling smart contracts to react to real-world events using verified, tamper-proof data. It is widely considered one of the first decentralized oracle…",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

@@ -37,63 +37,184 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "location": "string",
-  "latitude": 0.0,
-  "longitude": 0.0,
-  "query": "string",
+  "location": "New York, NY",
+  "latitude": 40.71277618,
+  "longitude": -74.00597382,
+  "query": "pizza",
   "order_method": "delivery",
-  "total_results": 0,
-  "count": 0,
+  "total_results": 67,
+  "count": 20,
   "restaurants": [
     {
-      "position": 0,
-      "restaurant_id": "1234567890",
-      "name": "string",
-      "url": "https://example.com/...",
-      "rating": 0.0,
-      "rating_count": 0,
-      "price_level": 0,
+      "restaurant_id": "8185328",
+      "name": "Famous Calabria Pizza",
+      "url": "https://www.grubhub.com/restaurant/famous-calabria-pizza-27-saint-james-pl-new-york/8185328",
+      "rating": 5.0,
+      "rating_count": 1360,
+      "price_level": 3,
       "cuisines": [
-        "string"
+        "Pizza",
+        "Breakfast",
+        "Pasta",
+        "Salads",
+        "Sandwiches"
       ],
-      "description": "string",
+      "description": "",
       "address": {
-        "street": "string",
-        "city": "string",
-        "state": "string",
-        "postal_code": "string"
+        "street": "27 Saint James Pl",
+        "city": "New York",
+        "state": "NY",
+        "postal_code": "10038"
       },
-      "latitude": 0.0,
-      "longitude": 0.0,
-      "phone": "string",
-      "distance_miles": 0.0,
+      "latitude": 40.7119522,
+      "longitude": -73.99932099,
+      "phone": "+1 555-0100",
+      "distance_miles": 0.35,
       "delivery_time_minutes": {
-        "min": 0,
-        "max": 0
+        "min": 45,
+        "max": 55
       },
-      "pickup_time_minutes": 0,
+      "pickup_time_minutes": 10,
       "delivery_fee": 0.0,
-      "delivery_minimum": 0.0,
-      "offers_delivery": false,
-      "offers_pickup": false,
+      "delivery_minimum": 20.0,
+      "offers_delivery": true,
+      "offers_pickup": true,
+      "open_now": true,
+      "next_open_at": "",
+      "next_closed_at": "2026-12-16T01:30:00.000Z",
+      "grubhub_plus": true,
+      "coupons_available": false,
+      "rating_facets": [
+        {
+          "name": "Delivery Speed",
+          "positive_percent": 95.9,
+          "responses": 832
+        },
+        {
+          "name": "Order Accuracy",
+          "positive_percent": 96.2,
+          "responses": 1132
+        }
+      ],
+      "logo": "https://media-cdn.grubhub.com/image/upload/v1768249308/x9o5x754onjypksyssox.png",
+      "image": "https://res.cloudinary.com/grubhub/image/upload/wwz7pyd081rgkkggytbb.jpg",
+      "time_zone": "America/New_York",
+      "position": 1
+    },
+    {
+      "restaurant_id": "4796544",
+      "name": "Ledo Pizza",
+      "url": "https://www.grubhub.com/restaurant/ledo-pizza-243-west-38th-street-new-york/4796544",
+      "rating": 4.16,
+      "rating_count": 348,
+      "price_level": 3,
+      "cuisines": [
+        "Pizza",
+        "Bowls",
+        "Hamburgers",
+        "Salads",
+        "Subs"
+      ],
+      "description": "",
+      "address": {
+        "street": "243 West 38th Street",
+        "city": "New York",
+        "state": "NY",
+        "postal_code": "10018"
+      },
+      "latitude": 40.75429153,
+      "longitude": -73.99023438,
+      "phone": "+1 555-0100",
+      "distance_miles": 2.98,
+      "delivery_time_minutes": {
+        "min": 34,
+        "max": 49
+      },
+      "pickup_time_minutes": 10,
+      "delivery_fee": 0.0,
+      "delivery_minimum": 10.0,
+      "offers_delivery": true,
+      "offers_pickup": true,
       "open_now": false,
-      "next_open_at": "2026-01-01T12:00:00Z",
-      "next_closed_at": "2026-01-01T12:00:00Z",
+      "next_open_at": "2026-12-15T15:00:00.000Z",
+      "next_closed_at": "",
       "grubhub_plus": false,
       "coupons_available": false,
       "rating_facets": [
         {
-          "name": "string",
-          "positive_percent": 0.0,
-          "responses": 0
+          "name": "Delivery Speed",
+          "positive_percent": 91.0,
+          "responses": 122
+        },
+        {
+          "name": "Order Accuracy",
+          "positive_percent": 96.3,
+          "responses": 191
         }
       ],
-      "logo": "string",
-      "image": "string",
-      "time_zone": "string"
+      "logo": "https://media-cdn.grubhub.com/image/upload/v1665044586/pjaqzgsbv0gzq5glv7fx.png",
+      "image": "https://res.cloudinary.com/grubhub/image/upload/fzdajcybjgauh5gqoeah.jpg",
+      "time_zone": "America/New_York",
+      "position": 3
+    },
+    {
+      "restaurant_id": "2151287",
+      "name": "Eataly NYC Downtown",
+      "url": "https://www.grubhub.com/restaurant/eataly-nyc-downtown-101-liberty-st-floor-3-new-york/2151287",
+      "rating": 4.74,
+      "rating_count": 576,
+      "price_level": 3,
+      "cuisines": [
+        "Pizza",
+        "Italian",
+        "Dessert",
+        "Pasta",
+        "Salads"
+      ],
+      "description": "",
+      "address": {
+        "street": "101 Liberty St Floor 3",
+        "city": "New York",
+        "state": "NY",
+        "postal_code": "10006"
+      },
+      "latitude": 40.71006393,
+      "longitude": -74.01197815,
+      "phone": "+1 555-0100",
+      "distance_miles": 0.37,
+      "delivery_time_minutes": {
+        "min": 24,
+        "max": 39
+      },
+      "pickup_time_minutes": 15,
+      "delivery_fee": 0.0,
+      "delivery_minimum": 0.0,
+      "offers_delivery": true,
+      "offers_pickup": true,
+      "open_now": true,
+      "next_open_at": "",
+      "next_closed_at": "2026-12-16T02:15:00.000Z",
+      "grubhub_plus": true,
+      "coupons_available": false,
+      "rating_facets": [
+        {
+          "name": "Delivery Speed",
+          "positive_percent": 89.7,
+          "responses": 272
+        },
+        {
+          "name": "Order Accuracy",
+          "positive_percent": 90.6,
+          "responses": 457
+        }
+      ],
+      "logo": "https://media-cdn.grubhub.com/image/upload/v1589398910/i8iojoejxfh1midth5d7.jpg",
+      "image": "https://res.cloudinary.com/grubhub/image/upload/dlrbsoppwzelghbyspf0.jpg",
+      "time_zone": "America/New_York",
+      "position": 4
     }
   ],
-  "time_taken": 0.0,
+  "time_taken": 1.32,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

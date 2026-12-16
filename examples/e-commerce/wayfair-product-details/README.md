@@ -33,44 +33,91 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "product_id": "1234567890",
-  "title": "string",
-  "brand": "string",
-  "collection": "string",
-  "url": "https://example.com/...",
-  "part_number": "string",
-  "description": "string",
+  "product_id": "W110562316",
+  "title": "Oliver 3-Person Sofa",
+  "brand": "Ebern Designs",
+  "collection": "Oliver",
+  "url": "https://www.wayfair.com/furniture/pdp/ebern-designs-oliver-3-person-sofa-w110562316.html",
+  "part_number": null,
+  "description": "This three-seat sofa is sized for apartment and condo living rooms, home offices, and guest rooms, with a footprint that leaves walking space around it. It's crafted with a solid and engineered wood frame, while its base features a mix of wood and metal for support. Seat cushions use high-density foam with a medium-firm, supportive feel that holds its shape during daily use. The cushions are…",
   "features": [
-    "string"
+    "Square arms frame the seating area for a tailored look",
+    "Loose back cushions allow for easy fluffing and adjustments",
+    "Multiple cushion seats create distinct seating spaces across the frame",
+    "High-density foam cushioning provides support while relaxing",
+    "Spot clean with a dry cloth or solvent-based cleaner"
   ],
   "price": {
-    "current_price": 0.0,
-    "regular_price": 0.0,
-    "discount": "string",
+    "current_price": 479.99,
+    "regular_price": 699.99,
+    "discount": "31% Off",
     "currency": "USD"
   },
   "rating": {
-    "average_rating": 0.0,
-    "review_count": 0
+    "average_rating": 4.4,
+    "review_count": 2706
   },
   "availability": {
-    "in_stock": false,
-    "status": "string",
-    "message": "string",
-    "delivery": "string",
-    "delivery_estimate": "string"
+    "in_stock": true,
+    "status": "IN_STOCK",
+    "message": "604 Left in Stock",
+    "delivery": "FREE 3-Day Delivery",
+    "delivery_estimate": "Get it by Fri, Dec 18"
   },
   "selected_options": [
-    "string"
+    "Gray Polyester"
   ],
   "images": [
-    "string"
+    "https://assets.wfcdn.com/im/98493380/resize-h1200-w1200%5Ecompr-r85/2733/273390357/Oliver+3-Person+Sofa-880809770.jpg",
+    "https://assets.wfcdn.com/im/19005758/resize-h1200-w1200%5Ecompr-r85/3900/390010907/Oliver+3-Person+Sofa-880809770.jpg",
+    "https://assets.wfcdn.com/im/12242076/resize-h96-w96%5Ecompr-r65/2830/283078829/Oliver+3-Person+Sofa-880809770.jpg",
+    "https://assets.wfcdn.com/im/76756818/resize-h96-w96%5Ecompr-r65/2830/283079196/Oliver+3-Person+Sofa-880809770.jpg",
+    "https://assets.wfcdn.com/im/87388232/resize-h600-w600%5Ecompr-r85/3900/390010686/default_name.jpg"
   ],
   "categories": [
-    "string"
+    "Furniture",
+    "Living Room Furniture",
+    "Sofas"
   ],
-  "dimensions": {},
-  "specifications": {},
+  "dimensions": {
+    "Seat": "18.5'' H X 24.8'' W X 21.6'' D",
+    "Overall Dimensions": "32.7'' H X 89'' W X 35'' D",
+    "Back Height - Seat to Top of Back": "18'' H",
+    "Overall Product Weight": "114.64 lb."
+  },
+  "specifications": {
+    "warranty": {
+      "Warranty": "Limited Warranty",
+      "Warranty Length": "90 Days",
+      "Commercial Warranty": "Yes",
+      "Commercial Warranty Length": "90 Days"
+    },
+    "assembly": {
+      "Assembly": "Partially Assembled - All Tools Included"
+    },
+    "details": {
+      "Product Type": "Sofa",
+      "Arm Type": "Square Arms",
+      "Upholstery Color": "Gray",
+      "Leg Color / Finish": "Black",
+      "Upholstery Material": "Polyester",
+      "Fill Material": "Foam",
+      "Frame Material": "Solid + Manufactured Wood",
+      "Leg Material": "Wood, Metal",
+      "Overall Shape": "Standard",
+      "Adjustability Features": "Removable",
+      "Construction Features": "Multiple Cushion Seat, Loose Back",
+      "Cushion Construction": "Foam",
+      "General Features": "Breathable",
+      "Removable Components": "Back Cushion, Cushion Cover",
+      "Durability": "Scratch Resistant",
+      "Seating Capacity": "3",
+      "Weight Capacity": "700 lb.",
+      "Imported Product": "Yes",
+      "Imported": "Yes",
+      "Wayfair Verified": "Yes"
+    }
+  },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

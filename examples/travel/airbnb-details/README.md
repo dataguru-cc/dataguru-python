@@ -34,83 +34,122 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "property_id": "1234567890",
-  "url": "https://example.com/...",
-  "title": "string",
-  "description": "string",
-  "property_type": "string",
+  "property_id": "49427482",
+  "url": "https://www.airbnb.com/rooms/49427482",
+  "title": "Super Mario's Sky Suite - Epic Universe 3 BD SUITE",
+  "description": "Dec 15, 2026 · Entire condo · Welcome to your ultimate Nintendo getaway where every room is artfully and thoughtfully designed with a unique Super Mario theme. From custom decor...",
+  "property_type": "Entire condo in Orlando, Florida",
   "rating_metrics": {
-    "overall_rating": 0.0,
-    "total_reviews": 0,
-    "cleanliness_rating": 0.0,
-    "accuracy_rating": 0.0,
-    "check_in_rating": 0.0,
-    "communication_rating": 0.0,
-    "location_rating": 0.0,
-    "value_rating": 0.0
+    "overall_rating": 4.96,
+    "total_reviews": 205,
+    "cleanliness_rating": 5.0,
+    "accuracy_rating": 5.0,
+    "check_in_rating": 5.0,
+    "communication_rating": 4.9,
+    "location_rating": 5.0,
+    "value_rating": 4.9
   },
   "guests_mention": [
     {
-      "mention": "string",
-      "count": 0
+      "mention": "Family",
+      "count": 76
+    },
+    {
+      "mention": "Pool",
+      "count": 26
+    },
+    {
+      "mention": "Decor",
+      "count": 42
     }
   ],
   "first_page_reviews": [
     {
-      "reviewer": "string",
-      "location": "string",
-      "rating": "string",
-      "stay_info": "string",
-      "room_stayed": "string",
-      "comment": "string"
+      "reviewer": "Alex",
+      "location": "Austin, Texas",
+      "rating": "5 stars",
+      "stay_info": "2 weeks ago · Stayed with kids",
+      "room_stayed": "",
+      "comment": "We had an absolutely amazing 5-day stay at this condo! Everything exceeded our expectations—the place was spotless, super comfortable, and had everything we needed… We had an absolutely amazing 5-day stay at this condo! Everything exceeded our expectations—the place was spotless, super comfortable, and had everything we needed to feel right at home. Great location, smooth check-in, and wonderful…"
+    },
+    {
+      "reviewer": "Christi",
+      "location": "3 years on Airbnb",
+      "rating": "5 stars",
+      "stay_info": "6 days ago · Stayed a few nights",
+      "room_stayed": "",
+      "comment": "This condo was so cute & exceptionally clean! It was 15-20 mins from all the Disney parks, had food places, Publix, coffee, whatever you need within walking distance. Victor was so nice… This condo was so cute & exceptionally clean! It was 15-20 mins from all the Disney parks, had food places, Publix, coffee, whatever you need within walking distance. Victor was so nice & responsive! My boys…"
+    },
+    {
+      "reviewer": "Ryan",
+      "location": "Port Charlotte, Florida",
+      "rating": "5 stars",
+      "stay_info": "October 2026 · Stayed with kids",
+      "room_stayed": "",
+      "comment": "Amazing! The whole place was very well thought out for its Mario theme. Our 6 year old was so happy. Highly recommend."
     }
   ],
   "property_attributes": {
-    "max_guest_capacity": 0,
-    "bedroom_count": 0,
-    "bed_count": 0,
-    "bathroom_count": 0.0,
+    "max_guest_capacity": 6,
+    "bedroom_count": 3,
+    "bed_count": 4,
+    "bathroom_count": 2.0,
     "sleeping_arrangements": [
       {
-        "room": "string",
-        "beds": "string"
+        "room": "Bedroom 1",
+        "beds": "1 king bed"
+      },
+      {
+        "room": "Bedroom 2",
+        "beds": "1 king bed"
       }
     ],
     "amenity_checklist": {
-      "wifi": false,
-      "pool": false,
-      "kitchen": false,
+      "wifi": true,
+      "pool": true,
+      "kitchen": true,
       "hot_tub": false,
       "ev_charger": false,
-      "air_conditioning": false,
-      "free_parking": false,
-      "dedicated_workspace": false
+      "air_conditioning": true,
+      "free_parking": true,
+      "dedicated_workspace": true
     },
     "all_amenities": [
-      "string"
+      "Courtyard view",
+      "Garden view",
+      "Lake access",
+      "Kitchen",
+      "Wifi"
     ],
     "house_rules": [
-      "string"
+      "Up to 6 overnight guests",
+      "No pets",
+      "No smoking: Including vaping and e-cigarettes",
+      "No parties or events",
+      "During the stay: Before checkout, please make sure all dishes are washed.\nTrash is picked up daily in the afternoon—simply place your trash in the large brown bin located just outside the front door. To help maintain cleanliness, please avoid leaving excessive trash. If there is more than one standard 13-gallon bag of trash, it is considered excessive and should be removed by the guest. Any…"
     ]
   },
   "location": {
-    "display_location": "string"
+    "display_location": "Orlando, Florida, United States"
   },
   "host_or_hotel_management": {
-    "name": "string",
-    "superhost": false,
-    "verified": false,
-    "response_rate_pct": 0,
-    "response_time": "string",
-    "years_hosting": 0,
-    "total_reviews": 0,
-    "rating": 0.0,
-    "profile_picture": "https://example.com/..."
+    "name": "Victor",
+    "superhost": true,
+    "verified": true,
+    "response_rate_pct": 94,
+    "response_time": "Responds within an hour",
+    "years_hosting": 5,
+    "total_reviews": 205,
+    "rating": 4.96,
+    "profile_picture": "https://a0.muscache.com/im/pictures/user/d0617159-6f25-4a52-a9d6-c6798cf3640d.jpg"
   },
   "photos": [
-    "https://example.com/..."
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDk0Mjc0ODI=/original/e0260f9f-8c89-41e7-a6ee-60c3ffa1bb9f.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDk0Mjc0ODI=/original/9a3a159b-d780-4e1b-ac2e-3e0869c9d8ae.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDk0Mjc0ODI=/original/f54a45e8-fbb9-49a5-b0a5-5f34dec44c1c.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDk0Mjc0ODI=/original/58830300-fd2e-4576-a173-98a6f1911247.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDk0Mjc0ODI=/original/ace444a9-13c2-40ca-893f-8e6b66f0165a.jpeg"
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

@@ -43,7 +43,102 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "...": "Fields returned by the data source",
+  "results": [
+    {
+      "name": {
+        "suffix": "Jr",
+        "full_name": "John A. Lindholm Jr",
+        "last_name": "Lindholm",
+        "first_name": "John",
+        "middle_name": "A."
+      },
+      "source": {
+        "url": "https://data.ny.gov/d/eqw2-r5nb",
+        "name": "NYS Attorney Registrations (data.ny.gov)"
+      },
+      "contact": {
+        "fax": null,
+        "email": null,
+        "phone": "+1 555-0100",
+        "address": {
+          "zip": "12601-4014",
+          "city": "Poughkeepsie",
+          "full": "OUIMETTE GOLDSTEIN & ANDREWS, 88 MARKET ST, Poughkeepsie, NY 12601-4014",
+          "state": "NY",
+          "county": "Dutchess",
+          "country": "United States",
+          "country_code": "US",
+          "organization": "OUIMETTE GOLDSTEIN & ANDREWS",
+          "street_lines": [
+            "88 MARKET ST"
+          ]
+        },
+        "website": null
+      },
+      "license": {
+        "status": "Currently registered",
+        "is_active": true,
+        "admission_year": 1984,
+        "next_registration": "Oct 2028",
+        "judicial_department": "3"
+      },
+      "bar_number": "1921386",
+      "law_school": {
+        "name": "UNION UNIV-ALBANY LAW"
+      },
+      "profile_url": null,
+      "jurisdiction": "NY"
+    },
+    {
+      "name": {
+        "suffix": "Jr",
+        "full_name": "John Martin Floegel Jr",
+        "last_name": "Floegel",
+        "first_name": "John",
+        "middle_name": "Martin"
+      },
+      "source": {
+        "url": "https://data.ny.gov/d/eqw2-r5nb",
+        "name": "NYS Attorney Registrations (data.ny.gov)"
+      },
+      "contact": {
+        "fax": null,
+        "email": null,
+        "phone": "+1 555-0100",
+        "address": {
+          "zip": "11776-2590",
+          "city": "Port Jefferson Station",
+          "full": "GTOWN PARTNERS LLC, 4699 NESCONSET HWY, Port Jefferson Station, NY 11776-2590",
+          "state": "NY",
+          "county": "Suffolk",
+          "country": "United States",
+          "country_code": "US",
+          "organization": "GTOWN PARTNERS LLC",
+          "street_lines": [
+            "4699 NESCONSET HWY"
+          ]
+        },
+        "website": null
+      },
+      "license": {
+        "status": "Currently registered",
+        "is_active": true,
+        "admission_year": 1991,
+        "next_registration": "Apr 2027",
+        "judicial_department": "2"
+      },
+      "bar_number": "2382703",
+      "law_school": {
+        "name": "UNIVERSITY PENNSYLVANIA"
+      },
+      "profile_url": null,
+      "jurisdiction": "NY"
+    }
+  ],
+  "count": 436277,
+  "page": 1,
+  "page_size": 2,
+  "total_pages": 218139,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

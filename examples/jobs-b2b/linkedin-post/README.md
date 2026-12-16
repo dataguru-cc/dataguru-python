@@ -33,40 +33,34 @@ The shape below comes from the API's published schema. Values are type placehold
 ```json
 {
   "feed_and_articles": {
-    "headline": "string",
-    "post_text": "string",
-    "author_profile": "string",
-    "author_profile_url": "https://example.com/...",
-    "timestamp": "2026-01-01T12:00:00Z",
+    "headline": "Leadership Tomorrow Develops Sector-Savvy Leaders for Regional Challenges",
+    "post_text": "Housing affordability, climate resilience, public safety: our region's toughest challenges need leaders who can work across sectors. Since 1982, Leadership Tomorrow has developed those leaders, with a network of more than 4,000 people. We close the series with one of our own.\n\nMicrosoft's Nykeesha spent four and a half months working full time on our 2017 Giving Campaign and now serves on the…",
+    "author_profile": "microsoft",
+    "author_profile_url": "https://www.linkedin.com/in/jorailaurenceo",
+    "timestamp": "",
     "reaction_breakdown": {
-      "likes": 0,
-      "loves": 0,
-      "insightful": 0,
-      "curious": 0
+      "likes": 187,
+      "loves": "",
+      "insightful": "",
+      "curious": ""
     },
-    "comment_count": 0,
-    "share_count": 0,
+    "comment_count": 30,
+    "share_count": "",
     "comment_thread": [
       {
-        "author": "string",
-        "text": "string",
-        "replies": [
-          {}
-        ]
+        "author": "Jorai Laurenceo",
+        "text": "The leaders a city really needs usually learn the job somewhere other than their day job.\n⠀\nMicrosoft letting someone spend months on a giving campaign full time is how that starts.",
+        "replies": []
+      },
+      {
+        "author": "Abdul Ali T P",
+        "text": "As a founder who works with startup communities, I believe strong ecosystems are built by people who give their time before they get anything back. Programs like Leadership Tomorrow turn that mindset into lasting impact. Inspiring example of cross-sector leadership.",
+        "replies": []
       }
     ],
-    "poll": {
-      "question": "string",
-      "vote_distributions": [
-        {
-          "option": "string",
-          "votes": 0
-        }
-      ]
-    },
-    "url": "https://example.com/..."
+    "poll": "",
+    "url": "https://www.linkedin.com/posts/microsoft_housing-affordability-climate-resilience-activity-7533220808010174464--_aR"
   },
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

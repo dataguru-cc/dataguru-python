@@ -35,19 +35,49 @@ The shape below comes from the API's published schema. Values are type placehold
 {
   "comments": [
     {
-      "comment_id": "1234567890",
-      "link": "https://example.com/...",
+      "comment_id": "UgwW_cL1iucaVqoLCZV4AaABAg",
+      "link": "https://www.youtube.com/watch?v=dQw4w9WgXcQ&lc=UgwW_cL1iucaVqoLCZV4AaABAg",
       "channel": {
-        "id": "1234567890",
-        "handle": "string",
-        "link": "https://example.com/...",
-        "thumbnail": "string"
+        "id": "UCoy2vOg3H7b3xBJ4ApgqiNw",
+        "handle": "@cal3819",
+        "link": "https://www.youtube.com/@cal3819",
+        "thumbnail": "https://yt3.ggpht.com/N2fVkwHDXMh3cTFmTROnSKyVKlofY3SDaX74aWglH4Kp7FKJKs3_qCF86EG3yMFB0mm2pyCZvQ=s88-c-k-c0x00ffffff-no-rj"
       },
-      "published_date": "2026-01-01T12:00:00Z",
-      "text": "string",
-      "likes": "string",
-      "replies": "string",
-      "replies_next_page_token": "string"
+      "published_date": "7 years ago",
+      "text": "When they put ads so you can't rickroll anymore",
+      "likes": "130K",
+      "replies": "710",
+      "replies_next_page_token": "Eg0SC2RRdzR3OVdnWGNRGAYygwEaUBIaVWd3V19jTDFpdWNhVnFvTENaVjRBYUFCQWciAggAKhhVQ3VBWEZrZ3N3MUw3eGFDZm5kNUpKT3cyC2RRdzR3OVdnWGNRQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3dXX2NMMWl1Y2FWcW9MQ1pWNEFhQUJBZw%3D%3D"
+    },
+    {
+      "comment_id": "UgwPwTibxdgqCHZxktd4AaABAg",
+      "link": "https://www.youtube.com/watch?v=dQw4w9WgXcQ&lc=UgwPwTibxdgqCHZxktd4AaABAg",
+      "channel": {
+        "id": "UCdi6tGxvFvTRGe-7dAn7m7w",
+        "handle": "@bdr8823",
+        "link": "https://www.youtube.com/@bdr8823",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_kcDoQJUNDkDzTrA5kaF5ADVujN-6UcDjMP2Kydtw=s88-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "7 years ago",
+      "text": "My algebra teacher said that this was a link to the test answers",
+      "likes": "76K",
+      "replies": "775",
+      "replies_next_page_token": "Eg0SC2RRdzR3OVdnWGNRGAYygwEaUBIaVWd3UHdUaWJ4ZGdxQ0haeGt0ZDRBYUFCQWciAggAKhhVQ3VBWEZrZ3N3MUw3eGFDZm5kNUpKT3cyC2RRdzR3OVdnWGNRQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3dQd1RpYnhkZ3FDSFp4a3RkNEFhQUJBZw%3D%3D"
+    },
+    {
+      "comment_id": "UgyyEqaBXOKgoi4cf7l4AaABAg",
+      "link": "https://www.youtube.com/watch?v=dQw4w9WgXcQ&lc=UgyyEqaBXOKgoi4cf7l4AaABAg",
+      "channel": {
+        "id": "UCNRtoaGfHCLksAz2ofEAfgA",
+        "handle": "@JetpackGamer456",
+        "link": "https://www.youtube.com/@JetpackGamer456",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nyhrpC59MDbvwlTlkeHmG6xvzXfJQdI4SBR7r8a5XLhJg=s88-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "7 years ago (edited)",
+      "text": "Ok let’s be honest here\nRick rolling is the one meme that will never die",
+      "likes": "432K",
+      "replies": "836",
+      "replies_next_page_token": "Eg0SC2RRdzR3OVdnWGNRGAYygwEaUBIaVWd5eUVxYUJYT0tnb2k0Y2Y3bDRBYUFCQWciAggAKhhVQ3VBWEZrZ3N3MUw3eGFDZm5kNUpKT3cyC2RRdzR3OVdnWGNRQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3l5RXFhQlhPS2dvaTRjZjdsNEFhQUJBZw%3D%3D"
     }
   ],
   "_metadata": {

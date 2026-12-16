@@ -33,32 +33,76 @@ The shape below comes from the API's published schema. Values are type placehold
 ```json
 {
   "category": {
-    "id": "1234567890",
-    "name": "string",
-    "slug": "string",
-    "url": "https://example.com/...",
-    "box_art": "https://example.com/...",
-    "description": "string"
+    "id": "32399",
+    "name": "Counter-Strike",
+    "slug": "counter-strike",
+    "url": "https://www.twitch.tv/directory/category/counter-strike",
+    "box_art": "https://static-cdn.jtvnw.net/ttv-boxart/32399-285x380.jpg",
+    "description": "Counter-Strike has been the pioneering tactical shooter since the franchise debuted in November 2000. This legacy continues with CS2.\n"
   },
-  "scraped_at": "2026-01-01T12:00:00Z",
-  "live_streams_count": 0,
-  "total_viewers": 0,
+  "scraped_at": "2026-12-15T13:12:13.029224+00:00",
+  "live_streams_count": 43,
+  "total_viewers": 33158,
   "streams": [
     {
-      "rank": 0,
-      "stream_id": "1234567890",
-      "title": "string",
-      "username": "string",
-      "broadcaster_name": "string",
-      "viewers": 0,
-      "started_at": "2026-01-01T12:00:00Z",
-      "language": "string",
+      "rank": 11,
+      "stream_id": "317485171926",
+      "title": "FACEIT PLACEMENT MATCHES DONE | GOING FOR RANK 1!!",
+      "username": "f0rest",
+      "broadcaster_name": "f0rest",
+      "viewers": 878,
+      "started_at": "2026-12-15T09:10:10Z",
+      "language": "SV",
       "tags": [
-        "string"
+        "Ranked",
+        "Pro",
+        "Beard",
+        "Boomer",
+        "Genius"
       ],
-      "stream_url": "https://example.com/...",
-      "thumbnail": "https://example.com/...",
-      "profile_photo": "https://example.com/..."
+      "stream_url": "https://www.twitch.tv/f0rest",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_f0rest-640x360.jpg",
+      "profile_photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/d2e480bb-5c99-48ea-b6e2-5398042afcdc-profile_image-150x150.png"
+    },
+    {
+      "rank": 18,
+      "stream_id": "319777018742",
+      "title": "🟢BRASIL NO TOPO NOVAMENTE🟢 ❗ g4❗nesha❗upgrader",
+      "username": "y4s_",
+      "broadcaster_name": "y4s_",
+      "viewers": 591,
+      "started_at": "2026-12-15T12:31:36Z",
+      "language": "PT",
+      "tags": [
+        "Português",
+        "y4s",
+        "GamersClub",
+        "csgo",
+        "lobby"
+      ],
+      "stream_url": "https://www.twitch.tv/y4s_",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_y4s_-640x360.jpg",
+      "profile_photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/226fdf05-f090-46f9-9e54-85f60d094977-profile_image-150x150.png"
+    },
+    {
+      "rank": 21,
+      "stream_id": "317485909974",
+      "title": "🟠 Возвращаем прайм 🟠new season 3500elo FACEIT🟠📍Delay 50sec 📍 !tg",
+      "username": "frinncs",
+      "broadcaster_name": "frinnCS",
+      "viewers": 500,
+      "started_at": "2026-12-15T11:36:36Z",
+      "language": "RU",
+      "tags": [
+        "Русский",
+        "English",
+        "CS2",
+        "faceit",
+        "Esports"
+      ],
+      "stream_url": "https://www.twitch.tv/frinncs",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frinncs-640x360.jpg",
+      "profile_photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/eca3914d-c677-49a8-9f05-0e79a6bedfb1-profile_image-150x150.png"
     }
   ],
   "_metadata": {

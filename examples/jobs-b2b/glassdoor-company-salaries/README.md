@@ -33,45 +33,91 @@ The shape below comes from the API's published schema. Values are type placehold
 ```json
 {
   "company": {
-    "employer_id": 0,
-    "name": "string",
-    "legal_name": "string",
-    "url": "https://example.com/...",
-    "website": "string",
-    "headquarters": "string",
-    "size": "string",
-    "industry": "string",
-    "sector": "string",
-    "description": "string",
-    "logo": "string"
+    "employer_id": 9079,
+    "name": "Google",
+    "legal_name": "Google Inc.",
+    "url": "https://www.glassdoor.com/Salary/Google-Salaries-E9079.htm",
+    "website": "https://goo.gle/4ehVuXi",
+    "headquarters": "Mountain View, CA",
+    "size": "10000+ Employees",
+    "industry": "Internet & Web Services",
+    "sector": "Information Technology",
+    "description": "Since our founding in 1998, Google has grown by leaps and bounds. Starting from two computer science students in a university dorm room, we now have over a hundred thousand employees and over one hundred offices around the world. These Googlers build products that help create opportunities for everyone, whether down the street or across the globe. So whether you want to be a part of developing…",
+    "logo": "https://media.glassdoor.com/sql/9079/google-squarelogo-1441130773284.png"
   },
-  "location": "string",
-  "pay_period": "string",
-  "salary_count": 0,
-  "job_title_count": 0,
+  "location": "United States",
+  "pay_period": "annual",
+  "salary_count": 197635,
+  "job_title_count": 9453,
   "salaries": [
     {
-      "job_title": "string",
-      "job_title_id": 0,
-      "salary_count": 0,
+      "job_title": "Software Engineer",
+      "job_title_id": 4279,
+      "salary_count": 51672,
       "currency": "USD",
       "base_pay": {
-        "p10": 0.0,
-        "p25": 0.0,
-        "p50": 0.0,
-        "p75": 0.0,
-        "p90": 0.0
+        "p10": 144297.03,
+        "p25": 158855.54,
+        "p50": 176776.22,
+        "p75": 196718.56,
+        "p90": 216566.01
       },
       "total_pay": {
-        "p10": 0.0,
-        "p25": 0.0,
-        "p50": 0.0,
-        "p75": 0.0,
-        "p90": 0.0
+        "p10": 208646.9,
+        "p25": 242066.58,
+        "p50": 287724.28,
+        "p75": 351875.19,
+        "p90": 419600.96
       },
-      "median_base_pay": 0.0,
-      "median_total_pay": 0.0,
-      "most_recent": "string"
+      "median_base_pay": 176776.22,
+      "median_total_pay": 287724.28,
+      "most_recent": "2026-12-10T17:31:48.447"
+    },
+    {
+      "job_title": "Senior Software Engineer",
+      "job_title_id": 17959,
+      "salary_count": 3899,
+      "currency": "USD",
+      "base_pay": {
+        "p10": 183147.29,
+        "p25": 201267.74,
+        "p50": 223531.11,
+        "p75": 248257.16,
+        "p90": 272819.54
+      },
+      "total_pay": {
+        "p10": 294007.56,
+        "p25": 344621.54,
+        "p50": 414669.51,
+        "p75": 515850.92,
+        "p90": 622602.81
+      },
+      "median_base_pay": 223531.11,
+      "median_total_pay": 414669.51,
+      "most_recent": "2026-12-09T05:57:15.610"
+    },
+    {
+      "job_title": "Program Manager",
+      "job_title_id": 61502,
+      "salary_count": 2545,
+      "currency": "USD",
+      "base_pay": {
+        "p10": 137272.75,
+        "p25": 154437.26,
+        "p50": 176056.47,
+        "p75": 200702.08,
+        "p90": 225797.76
+      },
+      "total_pay": {
+        "p10": 198328.02,
+        "p25": 233388.04,
+        "p50": 281324.18,
+        "p75": 348076.87,
+        "p90": 418437.67
+      },
+      "median_base_pay": 176056.47,
+      "median_total_pay": 281324.18,
+      "most_recent": "2026-12-07T15:34:11.933"
     }
   ],
   "_metadata": {

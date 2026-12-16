@@ -33,27 +33,46 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "profile_url": "https://example.com/...",
-  "username": "string",
-  "full_name": "string",
-  "bio": "string",
-  "company": "string",
-  "location": "string",
-  "website": "string",
-  "public_email": "user@example.com",
+  "profile_url": "https://github.com/sindresorhus",
+  "username": "sindresorhus",
+  "full_name": "Sindre Sorhus",
+  "bio": "Full-Time Open-Sourcerer. Focused on Swift & JavaScript. Makes macOS apps, CLI tools, npm packages.",
+  "company": "",
+  "location": "",
+  "website": "https://sindresorhus.com/apps",
+  "public_email": "",
   "social_links": [
-    "string"
+    "https://twitter.com/sindresorhus",
+    "https://mastodon.social/@sindresorhus",
+    "https://bsky.app/profile/sindresorhus.com",
+    "https://instagram.com/sindresorhus"
   ],
-  "followers": "string",
-  "following": "string",
+  "followers": "84.8k",
+  "following": "16",
   "pinned_repositories": [
     {
-      "name": "string",
-      "url": "https://example.com/...",
-      "description": "string",
-      "language": "string",
-      "stars": "string",
-      "forks": "string"
+      "name": "type-fest",
+      "url": "https://github.com/sindresorhus/type-fest",
+      "description": "A collection of essential TypeScript types",
+      "language": "TypeScript",
+      "stars": "17.6k",
+      "forks": "744"
+    },
+    {
+      "name": "ky",
+      "url": "https://github.com/sindresorhus/ky",
+      "description": "🌳 Tiny & elegant JavaScript HTTP client based on the Fetch API",
+      "language": "TypeScript",
+      "stars": "17.3k",
+      "forks": "1.1k"
+    },
+    {
+      "name": "KeyboardShortcuts",
+      "url": "https://github.com/sindresorhus/KeyboardShortcuts",
+      "description": "⌨️ Add user-customizable global keyboard shortcuts (hotkeys) to your macOS app in minutes",
+      "language": "Swift",
+      "stars": "2.7k",
+      "forks": "253"
     }
   ],
   "_metadata": {

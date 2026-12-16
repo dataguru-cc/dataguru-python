@@ -32,53 +32,60 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "arxiv_id": "1234567890",
-  "version": "string",
-  "latest_version": "string",
-  "title": "string",
-  "abstract": "string",
+  "arxiv_id": "hep-th/9711200",
+  "version": "v3",
+  "latest_version": "v3",
+  "title": "The Large N Limit of Superconformal Field Theories and Supergravity",
+  "abstract": "We show that the large $N$ limit of certain conformal field theories in various dimensions include in their Hilbert space a sector describing supergravity on the product of Anti-deSitter spacetimes, spheres and other compact manifolds. This is shown by taking some branes in the full M/string theory and then taking a low energy limit where the field theory on the brane decouples from the bulk. We…",
   "authors": [
     {
-      "name": "string",
-      "affiliations": [
-        "string"
-      ]
+      "name": "Juan M. Maldacena",
+      "affiliations": []
     }
   ],
-  "submitter": "string",
-  "published": "string",
-  "updated": "string",
-  "primary_category": "string",
+  "submitter": "Juan Maldacena",
+  "published": "1997-11-27T23:53:13Z",
+  "updated": "1998-01-22T15:42:41Z",
+  "primary_category": "hep-th",
   "categories": [
-    "string"
+    "hep-th"
   ],
   "subjects": [
     {
-      "name": "string",
-      "code": "string"
+      "name": "High Energy Physics - Theory",
+      "code": "hep-th"
     }
   ],
-  "comment": "string",
-  "journal_ref": "string",
-  "report_number": "string",
-  "msc_class": "string",
-  "acm_class": "string",
-  "doi": "string",
-  "doi_url": "https://example.com/...",
-  "arxiv_doi": "string",
-  "license": "string",
+  "comment": "20 pages, harvmac, v2: section on AdS_2 corrected, references added, v3: More references and a sign in eqns 2.8 and 2.9 corrected",
+  "journal_ref": "Adv.Theor.Math.Phys.2:231-252,1998",
+  "report_number": "HUTP-98/A097",
+  "msc_class": "",
+  "acm_class": "",
+  "doi": "10.1023/A:1026654312961",
+  "doi_url": "https://doi.org/10.1023/A:1026654312961",
+  "arxiv_doi": "10.48550/arXiv.hep-th/9711200",
+  "license": "http://arxiv.org/licenses/assumed-1991-2003/",
   "versions": [
     {
-      "version": "string",
-      "date": "2026-01-01T12:00:00Z",
-      "size": "string"
+      "version": "v1",
+      "date": "1997-11-27T23:53:13Z",
+      "size": "22 KB"
+    },
+    {
+      "version": "v2",
+      "date": "1997-12-08T18:59:11Z",
+      "size": "23 KB"
+    },
+    {
+      "version": "v3",
+      "date": "1998-01-22T15:42:41Z",
+      "size": "23 KB"
     }
   ],
-  "url": "https://example.com/...",
-  "pdf_url": "https://example.com/...",
-  "html_url": "https://example.com/...",
-  "source_url": "https://example.com/...",
-  "error": "string",
+  "url": "https://arxiv.org/abs/hep-th/9711200",
+  "pdf_url": "https://arxiv.org/pdf/hep-th/9711200",
+  "html_url": "",
+  "source_url": "https://arxiv.org/src/hep-th/9711200",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

@@ -32,41 +32,40 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "id": "1234567890",
-  "username": "string",
-  "name": "string",
-  "profile_url": "https://example.com/...",
-  "profile_photo": "https://example.com/...",
-  "banner": "https://example.com/...",
-  "bio": "string",
-  "followers": 0,
-  "following": 0,
-  "is_verified": false,
+  "id": "668",
+  "username": "xqc",
+  "name": "xQc",
+  "profile_url": "https://kick.com/xqc",
+  "profile_photo": "https://files.kick.com/images/user/676/profile_image/conversion/931b4e8f-5445-427c-bd82-b473530390cc-fullsize.webp",
+  "banner": "https://files.kick.com/images/channel/668/banner_image/conversion/6fcf7418-df00-460b-9467-1fa95b8eb981-fullsize.jpg",
+  "bio": "THE BEST AT ABSOLUTELY EVERYTHING. THE JUICER. LEADER OF THE JUICERS.",
+  "followers": 1998420,
+  "following": null,
+  "is_verified": true,
   "is_banned": false,
-  "subscription_enabled": false,
-  "chatroom_id": 0,
+  "subscription_enabled": true,
+  "chatroom_id": 668,
   "is_live": false,
-  "stream": {
-    "id": "1234567890",
-    "title": "string",
-    "game": "string",
-    "game_slug": "string",
-    "viewers": 0,
-    "started_at": "2026-01-01T12:00:00Z",
-    "language": "string",
-    "is_mature": false,
-    "stream_url": "https://example.com/...",
-    "embed_url": "https://example.com/...",
-    "thumbnail": "https://example.com/..."
-  },
+  "stream": null,
   "social_links": [
     {
-      "platform": "string",
-      "url": "https://example.com/..."
+      "platform": "twitter",
+      "url": "https://twitter.com/xqc"
+    },
+    {
+      "platform": "instagram",
+      "url": "https://instagram.com/xqcow1/"
+    },
+    {
+      "platform": "youtube",
+      "url": "https://youtube.com/channel/UCmDTrq0LNgPodDOFZiSbsww"
     }
   ],
   "external_links": [
-    "string"
+    "https://twitter.com/xqc",
+    "https://instagram.com/xqcow1/",
+    "https://youtube.com/channel/UCmDTrq0LNgPodDOFZiSbsww",
+    "https://discord.gg/xqcow"
   ],
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",

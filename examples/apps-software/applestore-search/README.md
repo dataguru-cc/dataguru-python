@@ -35,35 +35,97 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "search_query": "string",
-  "country": "string",
-  "platform": "string",
-  "total_results": 0,
+  "search_query": "spotify",
+  "country": "us",
+  "platform": "iphone",
+  "total_results": 11,
   "results": [
     {
-      "position": 0,
-      "app_store_id": "1234567890",
-      "app_bundle_id": "1234567890",
-      "app_title": "string",
-      "subtitle": "string",
-      "developer_name": "string",
-      "app_url": "https://example.com/...",
-      "app_icon_url": "https://example.com/...",
-      "star_rating": 0.0,
-      "rating_count": "string",
-      "content_age_rating": "string",
+      "position": 1,
+      "app_store_id": "324684580",
+      "app_bundle_id": "com.spotify.client",
+      "app_title": "Spotify: Music and Podcasts",
+      "subtitle": "Songs, Playlists & Audiobooks",
+      "developer_name": "Spotify",
+      "app_url": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580",
+      "app_icon_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/31/5a/05315af8-03be-c4fe-dc90-1b3378e81907/Placeholder.mill/1024x1024Icon.ApSiOS01.jpg",
+      "star_rating": 4.8,
+      "rating_count": "44M",
+      "content_age_rating": "13+",
       "is_editors_choice": false,
       "price": {
-        "model": "string",
-        "display_price": "string",
-        "is_free": false,
+        "model": "Free",
+        "display_price": "Free",
+        "is_free": true,
         "has_in_app_purchases": false
       },
-      "editorial_tagline": "string",
+      "editorial_tagline": "",
       "preview_screenshots": [
-        "string"
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/e0/c5/52e0c588-54d4-7f85-d6a9-c6b7c29f6bea/IOS_-_6.5_-_S01_-_EN_-_US.png/1284x2778bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/eb/dd/13ebdd39-b35a-1fae-a451-efa0bf6883d0/IOS_-_6.5_-_S02_-_EN_-_US.png/1284x2778bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/d5/63/92d5632a-bf6a-1145-f35a-e3edd26198a6/IOS_-_6.5_-_S02_-__U005bEnglish__U0028US_U0029_U005d.png/1284x2778bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/a3/bc/7da3bca2-71a1-359f-acaa-4e764f49462b/IOS_-_6.5_-_S03_-_EN_-_US.png/1284x2778bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/84/8d/c2848dfa-cad1-3463-b41d-7d5b7d8bd26b/IOS_-_6.5_-_S04_-_EN_-_US.png/1284x2778bb.jpg"
       ],
-      "video_promo_link": "https://example.com/..."
+      "video_promo_link": ""
+    },
+    {
+      "position": 3,
+      "app_store_id": "835599320",
+      "app_bundle_id": "com.zhiliaoapp.musically",
+      "app_title": "TikTok - Videos, Shop & LIVE",
+      "subtitle": "Watch, discover and stream!",
+      "developer_name": "TikTok Ltd.",
+      "app_url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320",
+      "app_icon_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/78/29/c378291e-b4fb-631d-5e79-9c7eac4d4e5c/Placeholder.mill/1024x1024Icon.ApSiOS01.jpg",
+      "star_rating": 4.7,
+      "rating_count": "18M",
+      "content_age_rating": "13+",
+      "is_editors_choice": true,
+      "price": {
+        "model": "Free with in-app purchases",
+        "display_price": "Free",
+        "is_free": true,
+        "has_in_app_purchases": true
+      },
+      "editorial_tagline": "Share your best videos",
+      "preview_screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/62/46/8e624667-07ca-3077-1d10-d3280af7cf3d/oIBiEALDg7vSpAA8ksZLbCAgixZPCPIksi6Ay.png/1242x2688bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/a2/c2/4aa2c2f1-2107-401f-2c0a-cb7e57007cb7/441e43e3-89b2-4c48-8ebc-c5df7d15a31d_STEM_iOS_2688.png/1242x2688bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/a1/94/eda194cc-bf67-1649-7eb7-1335ed7ce31d/6eccded7-462a-4aa7-9487-3ec05960d1dd_Mother_iOS_2688.png/1242x2688bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/2b/75/e52b75e9-3ad4-f63b-b5c1-5948ab9c5d9d/fddb1f6c-e83a-4842-8aae-a5b5682ee5e8_Recipe_iOS_2688.png/1242x2688bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/87/0d/f8870d8c-da94-e9b4-4b7c-229ffca3653b/e5879dad-3711-4211-a3e3-d5ad1d35a8a8_Winter_AI_iOS_2688.png/1242x2688bb.jpg"
+      ],
+      "video_promo_link": "https://apptrailers.itunes.apple.com/itunes-assets/PurpleVideo221/v4/25/ec/23/25ec2357-6a75-3fe7-a01d-9ecfd4633c59/P1530270508_default.m3u8"
+    },
+    {
+      "position": 10,
+      "app_store_id": "284035177",
+      "app_bundle_id": "com.pandora",
+      "app_title": "Pandora: Music & Podcasts",
+      "subtitle": "Discover New Songs & Artists",
+      "developer_name": "Pandora Media, LLC",
+      "app_url": "https://apps.apple.com/us/app/pandora-music-podcasts/id284035177",
+      "app_icon_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/4f/50/d34f5087-5531-4b79-014d-093ad6220fbf/Placeholder.mill/1024x1024Icon.ApSiOS01.jpg",
+      "star_rating": 4.8,
+      "rating_count": "11M",
+      "content_age_rating": "13+",
+      "is_editors_choice": false,
+      "price": {
+        "model": "Free with in-app purchases",
+        "display_price": "Free",
+        "is_free": true,
+        "has_in_app_purchases": true
+      },
+      "editorial_tagline": "Now on HomePod",
+      "preview_screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/3a/aa/a13aaaf8-0139-7ead-3637-19d6320906d8/Pandora_Media_Pandora_US_iOS_SS-Mockups_261123_01.png/1320x2868bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/56/e6/af56e610-5b8b-121e-3ed0-310a6970e26f/Pandora_Media_Pandora_US_iOS_SS-Mockups_261123_02.png/1320x2868bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/55/c7/1d55c790-0b67-cfa5-c29c-46376716ec68/Pandora_Media_Pandora_US_iOS_SS-Mockups_261123_03.png/1320x2868bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/07/be/4407be32-e3b0-125f-4684-fa766168042d/Pandora_Media_Pandora_US_iOS_SS-Mockups_261123_04.png/1320x2868bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/fb/72/d9fb72e6-eb51-bb4a-51e6-754402f2ad86/Pandora_Media_Pandora_US_iOS_SS-Mockups_261123_05.png/1320x2868bb.jpg"
+      ],
+      "video_promo_link": ""
     }
   ],
   "_metadata": {

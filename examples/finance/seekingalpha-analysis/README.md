@@ -35,31 +35,27 @@ The shape below comes from the API's published schema. Values are type placehold
 {
   "technical_and_fundamental_analysis": {
     "technical_indicator_summaries": {
-      "rsi": "string",
-      "macd": "string",
-      "moving_averages": "string"
+      "rsi": "Neutral",
+      "macd": "Buy",
+      "moving_averages": "Buy"
     },
     "author_opinions": [
       {
-        "author": "string",
-        "stance": "string",
-        "summary": "string"
+        "author": "Tangerine Tan Capital",
+        "stance": "Bullish",
+        "summary": "Apple: Rented AI, Hidden Costs, And A Premium Valuation (Rating Downgrade)"
+      },
+      {
+        "author": "Delta Analyst",
+        "stance": "Bullish",
+        "summary": "Apple: The $599 Million Test For Preserving Services Margins"
       }
     ],
     "bull_vs_bear_arguments": {
-      "bull": [
-        "string"
-      ],
-      "bear": [
-        "string"
-      ]
+      "bull": [],
+      "bear": []
     },
-    "earnings_call_transcripts": [
-      {
-        "speaker": "string",
-        "text": "string"
-      }
-    ]
+    "earnings_call_transcripts": []
   },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",

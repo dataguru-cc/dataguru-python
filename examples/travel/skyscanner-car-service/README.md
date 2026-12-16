@@ -32,39 +32,56 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "location": "string",
-  "title": "string",
-  "url": "https://example.com/...",
+  "location": "JFK",
+  "title": "New York John F. Kennedy Airport car hire",
+  "url": "https://www.skyscanner.net/car-hire-from/jfk/",
   "base_offer": {
-    "name": "string",
-    "lowest_price": 0.0,
-    "currency": "USD"
+    "name": "New York John F. Kennedy Airport car hire",
+    "lowest_price": 21,
+    "currency": "GBP"
   },
   "airport_service_facts": {
-    "average_daily_price": "string",
-    "most_popular_car": "string",
-    "cheapest_price_found": "string",
-    "cheapest_month_to_rent": "string",
-    "most_popular_provider": "string",
-    "best_time_to_book": "string"
+    "average_daily_price": "£158",
+    "most_popular_car": "Medium",
+    "cheapest_price_found": "£21",
+    "cheapest_month_to_rent": "February",
+    "providers_at_new_york_john_f._kennedy_airport": "20",
+    "most_popular_provider": "Budget",
+    "best_time_to_book": "3 weeks before"
   },
   "available_vehicles": [
     {
-      "model": "string",
-      "category": "string"
+      "model": "Volkswagen Taos",
+      "category": "compact SUV"
+    },
+    {
+      "model": "Toyota Corolla",
+      "category": "intermediate"
+    },
+    {
+      "model": "Mitsubishi Mirage",
+      "category": "economy"
     }
   ],
   "airport_pickup_spots": [
     {
-      "pickup_spot": "string",
-      "price_per_day": "string",
-      "url": "https://example.com/..."
+      "pickup_spot": "New York Newark Airport26",
+      "price_per_day": "£35",
+      "url": "https://www.skyscanner.net/car-hire-from/ewr/car-hire-from-new-york-newark-airport.html"
+    },
+    {
+      "pickup_spot": "New York LaGuardia Airport26",
+      "price_per_day": "£40",
+      "url": "https://www.skyscanner.net/car-hire-from/lga/car-hire-from-new-york-laguardia-airport.html"
     }
   ],
   "top_providers": [
-    "string"
+    "Budget",
+    "Enterprise",
+    "Hertz",
+    "Avis",
+    "Sixt"
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

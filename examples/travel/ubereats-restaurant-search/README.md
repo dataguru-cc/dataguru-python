@@ -34,42 +34,79 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "address": "string",
-  "resolved_address": "string",
-  "latitude": 0.0,
-  "longitude": 0.0,
-  "count": 0,
-  "has_more": false,
-  "time_taken": 0.0,
+  "query": "pizza",
+  "address": "1 Market St, San Francisco, CA",
+  "resolved_address": "1 Market St, San Francisco, CA 94105, USA",
+  "latitude": 37.7937454,
+  "longitude": -122.3951532,
+  "count": 50,
+  "has_more": true,
   "restaurants": [
     {
-      "position": 0,
-      "store_id": "1234567890",
-      "name": "string",
-      "url": "https://example.com/...",
-      "rating": 0.0,
-      "review_count": 0,
-      "review_count_display": "string",
-      "eta_min_minutes": 0,
-      "eta_max_minutes": 0,
-      "eta_text": "string",
-      "is_open": false,
+      "store_id": "4842e6fb-3666-4b5c-9551-ea2f78c4c497",
+      "name": "Cali's Sports Bar & Kitchen",
+      "url": "https://www.ubereats.com/store/calis-sports-bar-%26-kitchen/SELm-zZmS1yVUeoveMTElw",
+      "rating": 4.46,
+      "review_count": 22,
+      "review_count_display": "22",
+      "eta_min_minutes": 43,
+      "eta_max_minutes": 73,
+      "eta_text": "Delivered in 43 to 73 min",
+      "is_open": true,
       "badges": [
-        "string"
+        "Great value"
       ],
-      "latitude": 0.0,
-      "longitude": 0.0,
-      "image": "string",
-      "matching_items": [
-        {
-          "name": "string",
-          "price": 0.0,
-          "image": "string"
-        }
-      ]
+      "latitude": 37.8675,
+      "longitude": -122.2588,
+      "image": "https://tb-static.uber.com/prod/image-proc/processed_images/bd03e29be517a5eca7683e43dc8becf9/cc592037c936600295e9961933037e19.jpeg",
+      "matching_items": [],
+      "position": 12
+    },
+    {
+      "store_id": "ff362c73-28e8-5ed7-aa67-fd01465db90d",
+      "name": "Safeway",
+      "url": "https://www.ubereats.com/store/safeway-15-marina-blvd/_zYscyjoXteqZ_0BRl25DQ",
+      "rating": 4.8,
+      "review_count": 6000,
+      "review_count_display": "6,000+",
+      "eta_min_minutes": 49,
+      "eta_max_minutes": 88,
+      "eta_text": "6:01AM",
+      "is_open": true,
+      "badges": [
+        "Benefits eligible",
+        "SNAP"
+      ],
+      "latitude": 37.8047,
+      "longitude": -122.433,
+      "image": "https://tb-static.uber.com/prod/image-proc/processed_images/e35beae6427b90620baf0d39b20ba80c/8dc943a74b6bb40c68ebe46123465da2.jpeg",
+      "matching_items": [],
+      "position": 18
+    },
+    {
+      "store_id": "df016065-47db-5fae-80d0-d5ac4989da71",
+      "name": "The Posh Bagel",
+      "url": "https://www.ubereats.com/store/the-posh-bagel/3wFgZUfbX66A0NWsSYnacQ",
+      "rating": 4.75,
+      "review_count": 4,
+      "review_count_display": "4",
+      "eta_min_minutes": 43,
+      "eta_max_minutes": 72,
+      "eta_text": "",
+      "is_open": true,
+      "badges": [
+        "14.4 mi",
+        "New",
+        "Great value"
+      ],
+      "latitude": 37.5861,
+      "longitude": -122.3652,
+      "image": "https://tb-static.uber.com/prod/image-proc/processed_images/357d3e7ada16c5d1971b186a644fca9f/3d6a90d5a1201fa9b18624b830505f40.jpeg",
+      "matching_items": [],
+      "position": 22
     }
   ],
+  "time_taken": 2.64,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

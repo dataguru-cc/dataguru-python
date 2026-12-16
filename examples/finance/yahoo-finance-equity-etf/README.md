@@ -34,67 +34,95 @@ The shape below comes from the API's published schema. Values are type placehold
 ```json
 {
   "equity_and_etf_data": {
-    "ticker_symbol": "string",
-    "company_name": "string",
-    "exchange": "string",
-    "real_time_price": 0.0,
-    "change_points": 0.0,
-    "change_percentage": 0.0,
-    "previous_close": 0.0,
-    "open": 0.0,
+    "ticker_symbol": "AAPL",
+    "company_name": "Apple Inc.",
+    "exchange": "NASDAQ",
+    "real_time_price": 333.11,
+    "change_points": 0.44,
+    "change_percentage": 0.13,
+    "previous_close": 332.67,
+    "open": 332.21,
     "bid_ask": {
-      "bid": 0.0,
-      "ask": 0.0,
-      "bid_size": 0,
-      "ask_size": 0
+      "bid": 330.02,
+      "ask": 334.97,
+      "bid_size": 400,
+      "ask_size": 400
     },
     "days_range": {
-      "low": 0.0,
-      "high": 0.0
+      "low": 330.38,
+      "high": 333.37
     },
     "fifty_two_week_range": {
-      "low": 0.0,
-      "high": 0.0
+      "low": 243.42,
+      "high": 360.83
     },
-    "volume": 0,
-    "average_volume": 0,
+    "volume": 2483175,
+    "average_volume": 42717063,
     "currency": "USD"
   },
-  "extended_hours": {
-    "session": "string",
-    "price": 0.0,
-    "change_points": 0.0,
-    "change_percentage": 0.0
+  "extended_hours": {},
+  "additional_quote_statistics": {
+    "market_cap_intraday": 4841000000000,
+    "beta_5y_monthly": 1.07,
+    "pe_ratio_ttm": 37.09,
+    "eps_ttm": 8.98,
+    "earnings_date_est": "Jan 28, 2027",
+    "forward_dividend_yield": "1.08 (0.32%)",
+    "1y_target_est": 350.33,
+    "morningstar_rating": "Rating available with Stock Picks access"
   },
-  "additional_quote_statistics": {},
   "company_overview": {
-    "description": "string",
-    "website": "string",
-    "full_time_employees": 0,
-    "fiscal_year_ends": "string",
-    "sector": "string",
-    "industry": "string",
-    "fund_family": "string",
-    "fund_category": "string",
-    "net_assets": 0,
-    "inception_date": "2026-01-01T12:00:00Z"
+    "description": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories, including Apple Watch, AirPods, Beats products, Apple Vision Pro, Apple TV 4K, HomePod, and Apple HomeView, as well as…",
+    "website": "https://www.apple.com",
+    "full_time_employees": 167000,
+    "fiscal_year_ends": "September 26",
+    "sector": "Technology",
+    "industry": "Consumer Electronics"
   },
-  "performance_overview": {},
+  "performance_overview": {
+    "ytd_return": {
+      "AAPL": 22.95,
+      "S&P 500 (^GSPC)": 2.38
+    },
+    "1_year_return": {
+      "AAPL": 21.94,
+      "S&P 500 (^GSPC)": 2.82
+    },
+    "3_year_return": {
+      "AAPL": 70.78,
+      "S&P 500 (^GSPC)": 48.51
+    },
+    "5_year_return": {
+      "AAPL": 90.34,
+      "S&P 500 (^GSPC)": 48.8
+    }
+  },
   "analyst_price_targets": {
-    "low": 0.0,
-    "average": 0.0,
-    "current": 0.0,
-    "high": 0.0
+    "low": 250.0,
+    "average": 350.33,
+    "current": 333.11,
+    "high": 425.0
   },
   "people_also_watch": [
     {
-      "ticker_symbol": "string",
-      "company_name": "string",
-      "price": 0.0,
-      "change_percentage": 0.0
+      "ticker_symbol": "AMZN",
+      "company_name": "Amazon.com, Inc.",
+      "price": 256.67,
+      "change_percentage": 1.34
+    },
+    {
+      "ticker_symbol": "TSLA",
+      "company_name": "Tesla, Inc.",
+      "price": 376.58,
+      "change_percentage": 3.86
+    },
+    {
+      "ticker_symbol": "GOOG",
+      "company_name": "Alphabet Inc.",
+      "price": 264.85,
+      "change_percentage": 0.69
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

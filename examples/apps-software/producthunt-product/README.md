@@ -34,60 +34,87 @@ The shape below comes from the API's published schema. Values are type placehold
 ```json
 {
   "product_launches": {
-    "product_name": "string",
-    "tagline": "string",
-    "description": "string",
+    "product_name": "Linear",
+    "tagline": "The product development system for teams and agents.",
+    "description": "Linear is a new species of product tool. Purpose-built for product teams with agent workflows at its core, it sets a new standard for planning and building products.\n\nLinear is the tool of choice for 20,000+ companies including OpenAI, Ramp, and Vercel.",
     "maker_user_profiles": [
-      {
-        "name": "string",
-        "headline": "string",
-        "profile_url": "https://example.com/...",
-        "avatar_url": "https://example.com/..."
-      }
+      "@laander",
+      "@cjc",
+      "@griveau"
     ],
-    "launch_date": "2026-01-01T12:00:00Z",
-    "total_upvote_count": 0,
-    "daily_rank": "string",
-    "comment_discussions_count": 0,
-    "external_website_link": "https://example.com/...",
-    "rating": 0.0,
-    "reviews_count": 0,
-    "followers_count": 0,
-    "pricing_type": "string",
-    "pricing_details": [
-      {}
-    ],
-    "logo_url": "https://example.com/...",
+    "launch_date": "2019-10-30",
+    "total_upvote_count": 2,
+    "daily_rank": null,
+    "comment_discussions_count": 1,
+    "external_website_link": "https://linear.app/?ref=producthunt&utm_source=producthunt",
+    "rating": 4.9,
+    "reviews_count": 480,
+    "followers_count": "3.3K",
+    "pricing_type": "Free",
+    "pricing_details": {
+      "price": 0,
+      "currency": "USD"
+    },
+    "logo_url": "https://ph-files.imgix.net/9d9aa008-ca0e-4f10-84a1-211ae6875f45.png?auto=format",
     "screenshot_urls": [
-      "https://example.com/..."
+      "https://ph-files.imgix.net/35d1d856-e430-4765-8be8-69e6d2b501c5.png?auto=format&fit=crop",
+      "https://ph-files.imgix.net/6e3637a5-34df-4be6-a901-e09a0ea27bfb.png?auto=format&fit=crop",
+      "https://ph-files.imgix.net/9adc9dbe-b061-4ee2-807a-e08c7d980198.png?auto=format&fit=crop"
     ],
-    "topics": [
-      "string"
-    ],
+    "topics": [],
     "categories": [
-      "string"
+      "Project management software",
+      "Issue tracking software",
+      "AI Agents"
     ],
-    "awards": [
-      "string"
-    ],
+    "awards": [],
     "social_links": {
-      "twitter": "string",
-      "facebook": "string",
-      "linkedin": "string",
-      "instagram": "string",
-      "github": "string"
+      "linkedin": "https://www.linkedin.com/company/linearapp/",
+      "twitter": "https://x.com/linear"
     },
     "positive_tags": [
-      "string"
+      "task management",
+      "fast performance",
+      "clean interface",
+      "project management",
+      "intuitive design"
     ],
     "negative_tags": [
-      "string"
+      "task management",
+      "fast performance",
+      "clean interface",
+      "project management",
+      "intuitive design"
     ],
     "similar_products": [
-      {}
+      {
+        "name": "Jira",
+        "url": "https://www.producthunt.com/products/jira"
+      },
+      {
+        "name": "Iteration X",
+        "url": "https://www.producthunt.com/products/iteration-x"
+      }
     ],
     "featured_reviews": [
-      {}
+      {
+        "author_name": "Leslie Depond",
+        "author_profile": "https://www.producthunt.com/@leslie_depond",
+        "rating": 4,
+        "date": "2026-04-09",
+        "positive_feedback": "Onboarding with Linear is near-instant, and the daily user experience is incredibly smooth. I’m a huge fan of the clean, focused interface and how seamlessly it integrates with Slack and GitHub. It’s exceptionally reliable—performance is snappy, and bugs are a rarity. While I’d love a bit more flexibility for custom workflows, I suspect that’s already on their roadmap. Highly recommended for…",
+        "negative_feedback": "limited customization",
+        "review_url": "https://www.producthunt.com/products/linear/reviews?review=491690"
+      },
+      {
+        "author_name": "Emma Burrows",
+        "author_profile": "https://www.producthunt.com/@emma_burrows1",
+        "rating": 4,
+        "date": "2025-01-27",
+        "positive_feedback": "project management",
+        "negative_feedback": "confusing structure",
+        "review_url": "https://www.producthunt.com/products/linear/reviews?review=203515"
+      }
     ]
   },
   "_metadata": {

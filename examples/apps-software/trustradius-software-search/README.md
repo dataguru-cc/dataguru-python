@@ -36,33 +36,74 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
+  "query": "hubspot",
   "sort": "relevant",
-  "page": 0,
-  "search_url": "https://example.com/...",
-  "total_results": 0,
-  "result_count": 0,
+  "page": 1,
+  "search_url": "https://www.trustradius.com/search?t=product&q=hubspot",
+  "total_results": 304,
+  "result_count": 24,
   "results": [
     {
-      "position": 0,
-      "name": "string",
-      "slug": "string",
-      "url": "https://example.com/...",
-      "logo": "string",
-      "star_rating": 0.0,
-      "ratings_count": 0,
-      "review_count": 0,
-      "has_score": false,
+      "position": 1,
+      "name": "HubSpot Academy",
+      "slug": "hubspot-academy",
+      "url": "https://www.trustradius.com/products/hubspot-academy/reviews",
+      "logo": "https://media.trustradius.com/product-logos/sN/3J/I810AKO1I1H4-180x180.JPEG",
+      "star_rating": 4.5,
+      "ratings_count": 112,
+      "review_count": 8,
+      "has_score": true,
       "customer_verified": false,
+      "top_rated_in": [],
+      "primary_category": {
+        "name": "eLearning Content Providers",
+        "url": "https://www.trustradius.com/elearning-content"
+      },
+      "alternatives_url": "https://www.trustradius.com/products/hubspot-academy/competitors",
+      "description": "HubSpot Academy is a free online training for inbound marketing, sales, and customer service professionals. This eLearning platform, that is available"
+    },
+    {
+      "position": 2,
+      "name": "HubSpot CRM",
+      "slug": "hubspot-crm",
+      "url": "https://www.trustradius.com/products/hubspot-crm/reviews",
+      "logo": "https://media.trustradius.com/product-logos/kG/MD/54OQMXSHX37V-180x180.PNG",
+      "star_rating": 4.5,
+      "ratings_count": 5576,
+      "review_count": 1780,
+      "has_score": true,
+      "customer_verified": true,
       "top_rated_in": [
-        "string"
+        "Customer Relationship Management (CRM)",
+        "Contact Management",
+        "Lead Management",
+        "Quote to Cash"
       ],
       "primary_category": {
-        "name": "string",
-        "url": "https://example.com/..."
+        "name": "Customer Relationship Management (CRM)",
+        "url": "https://www.trustradius.com/crm"
       },
-      "alternatives_url": "https://example.com/...",
-      "description": "string"
+      "alternatives_url": "https://www.trustradius.com/products/hubspot-crm/competitors",
+      "description": "HubSpot’s CRM enables growth-minded businesses to optimize their relationships with leads and customers. Through harnessing the power of carefully crafted"
+    },
+    {
+      "position": 4,
+      "name": "HubSpot Service Hub",
+      "slug": "hubspot-service-hub",
+      "url": "https://www.trustradius.com/products/hubspot-service-hub/reviews",
+      "logo": "https://media.trustradius.com/product-logos/GP/rr/STBNKNXHND81-180x180.PNG",
+      "star_rating": 4.0,
+      "ratings_count": 60,
+      "review_count": 18,
+      "has_score": true,
+      "customer_verified": false,
+      "top_rated_in": [],
+      "primary_category": {
+        "name": "Help Desk",
+        "url": "https://www.trustradius.com/help-desk"
+      },
+      "alternatives_url": "https://www.trustradius.com/products/hubspot-service-hub/competitors",
+      "description": "HubSpot Service Hub aims to bring customer service data and channels together in one place, and helps scale support through automation and self-service … Feedback collection by providing these capabilities within the unified HubSpot environment. Who Should Use Service Hub:Service Hub is desig"
     }
   ],
   "_metadata": {

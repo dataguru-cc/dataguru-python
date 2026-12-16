@@ -34,19 +34,37 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "page": 0,
-  "total_pages": 0,
-  "results_count": 0,
+  "query": "stripe",
+  "page": 1,
+  "total_pages": 8,
+  "results_count": 15,
   "results": [
     {
-      "position": 0,
-      "name": "string",
-      "profile_type": "string",
-      "profile_kind": "string",
-      "pitchbook_id": "1234567890",
-      "url": "https://example.com/...",
-      "logo": "string"
+      "position": 1,
+      "name": "Stripe Theory",
+      "profile_type": "Company",
+      "profile_kind": "company",
+      "pitchbook_id": "439834-78",
+      "url": "https://pitchbook.com/profiles/company/439834-78",
+      "logo": "https://image.pitchbook.com/llGaQS51jLDbvGoisogvTOq35qI1785304888993_200x200"
+    },
+    {
+      "position": 2,
+      "name": "Stripe Communications",
+      "profile_type": "Company",
+      "profile_kind": "company",
+      "pitchbook_id": "144558-37",
+      "url": "https://pitchbook.com/profiles/company/144558-37",
+      "logo": "https://image.pitchbook.com/0Jsg5eWOQYbBxfffq2BLiSlDz9Q1682670529792_200x200"
+    },
+    {
+      "position": 3,
+      "name": "Stripe",
+      "profile_type": "Company",
+      "profile_kind": "company",
+      "pitchbook_id": "54782-29",
+      "url": "https://pitchbook.com/profiles/company/54782-29",
+      "logo": "https://image.pitchbook.com/myiyrcWQFQ4FmsDfgLyHzNw9QYK1769706917290_200x200"
     }
   ],
   "_metadata": {

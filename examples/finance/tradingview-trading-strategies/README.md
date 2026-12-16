@@ -35,15 +35,37 @@ The shape below comes from the API's published schema. Values are type placehold
 {
   "trading_strategies": [
     {
-      "title": "string",
-      "author": "string",
-      "badge": "string",
-      "summary": "string",
-      "url": "https://example.com/...",
-      "publication_date": "2026-01-01T12:00:00Z",
+      "title": "FVGStructure",
+      "author": "PyneSys",
+      "badge": "Library",
+      "summary": "FVGStructure This library holds the building blocks of fair value gap entry models: the three-candle gap, swing points, breaks of structure and changes of character, the order block before a move, and the extreme of a range of bars. We wrote it for our research scripts, and you can import it into yours. How it works 1. Gaps. Three candles leave a fair value gap when the wicks of the first and the…",
+      "url": "https://www.tradingview.com/script/NTy4fO0s-FVGStructure/",
+      "publication_date": "2026-12-05T12:14:58.000Z",
+      "boosts": 3,
+      "comments_count": 0,
+      "preview_image": "https://s3.tradingview.com/n/NTy4fO0s_mid.png?v=1796482235"
+    },
+    {
+      "title": "VirtualPortfolio",
+      "author": "fly_coolbot",
+      "badge": "Library",
+      "summary": "VirtualPortfolio lets a Pine script hold and trade several symbols at once : a stock/bond/gold mix, a sector rotation, or a risk-parity portfolio. TradingView's built-in strategy engine trades only the chart's symbol, so multi-asset ideas usually cannot be backtested properly. This library keeps a virtual portfolio for you, with cash, positions, commissions, and the performance statistics you'd…",
+      "url": "https://www.tradingview.com/script/uhEQqq3i/",
+      "publication_date": "2026-11-30T04:01:43.000Z",
       "boosts": 0,
       "comments_count": 0,
-      "preview_image": "string"
+      "preview_image": "https://s3.tradingview.com/u/uhEQqq3i_mid.png?v=1796040241"
+    },
+    {
+      "title": "YearlyPerformanceTable",
+      "author": "Ku_Hero",
+      "badge": "Library",
+      "summary": "Yearly Performance Table (library) This library is for strategy authors. It reads the closed trades of your strategy and draws a table with one row per calendar year: Year | Net profit | Max drawdown | Trades | Profit factor | Win rate plus an \"All\" row for the whole history, labelled with the first and last year that has closed trades, e.g. \"All (2012-2026)\". An optional second table shows net…",
+      "url": "https://www.tradingview.com/script/gRtG6oS4-YearlyPerformanceTable/",
+      "publication_date": "2026-11-13T10:11:28.000Z",
+      "boosts": 2,
+      "comments_count": 0,
+      "preview_image": "https://s3.tradingview.com/g/gRtG6oS4_mid.png?v=1794567116"
     }
   ],
   "_metadata": {

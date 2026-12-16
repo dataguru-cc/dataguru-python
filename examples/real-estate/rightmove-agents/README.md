@@ -32,29 +32,59 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "location_name": "string",
-  "url": "https://example.com/...",
-  "page": 0,
-  "total_pages": 0,
-  "total_agents": 0,
+  "query": "Manchester",
+  "location_name": "Manchester, Greater Manchester",
+  "url": "https://www.rightmove.co.uk/estate-agents/find.html?locationIdentifier=REGION%5E904&page=1",
+  "page": 1,
+  "total_pages": 28,
+  "total_agents": 20,
   "agents": [
     {
-      "branch_id": "1234567890",
-      "agent_name": "string",
-      "company_name": "string",
-      "branch_name": "string",
-      "url": "https://example.com/...",
-      "address": "string",
+      "branch_id": "51893",
+      "agent_name": "222 Estates Ltd, Warrington",
+      "company_name": "222 Estates Ltd",
+      "branch_name": "Warrington",
+      "url": "https://www.rightmove.co.uk/estate-agents/agent/222-Estates-Ltd/Warrington-51893.html",
+      "address": "222 Orford Lane, Warrington, WA2 7BB",
       "services": [
-        "string"
+        "Sales",
+        "Lettings"
       ],
-      "logo_url": "https://example.com/...",
-      "description": "string",
-      "contact_url": "https://example.com/..."
+      "logo_url": "https://media.rightmove.co.uk/partner-logo/17826530-LOGO-1765966191.jpeg",
+      "description": "Warrington is a thriving town with many landmarks and companies. There has been Mr Smiths, The Golden Gates, Warrington Wolves.......and Key Lettings. 2017 marks the end for what we once knew as Key Lettings. We thought this year is a chance for us to freshen things up a little, offer the same great service we always have- but with a few extra products.......and a new name of course!We are an…",
+      "contact_url": "https://www.rightmove.co.uk/estate-agents/contactBranch.html?branchId=51893&backListLink={backQueryParam}"
+    },
+    {
+      "branch_id": "279053",
+      "agent_name": "A To Bee Property, Bury",
+      "company_name": "A To Bee Property",
+      "branch_name": "Bury",
+      "url": "https://www.rightmove.co.uk/estate-agents/agent/A-To-Bee-Property/Bury-279053.html",
+      "address": "24 Mountbatten Close, Unsworth, Bury, BL9 8PU",
+      "services": [
+        "Sales",
+        "Lettings"
+      ],
+      "logo_url": "https://media.rightmove.co.uk/partner-logo/33868574-LOGO-1765968059.png",
+      "description": "A To Bee Property is an independent estate agent based in Bury, run by directors Andy Burns and Kieran Anderson. We sell homes across Bury, Whitefield, Prestwich, Radcliffe and wider Greater Manchester. Andy does every valuation himself, so you deal with someone who knows your home from the first visit. We're members of The Property Ombudsman, and client money is protected through Propertymark…",
+      "contact_url": "https://www.rightmove.co.uk/estate-agents/contactBranch.html?branchId=279053&backListLink={backQueryParam}"
+    },
+    {
+      "branch_id": "103879",
+      "agent_name": "A Wilson Estates, Stalybridge",
+      "company_name": "A Wilson Estates",
+      "branch_name": "Stalybridge",
+      "url": "https://www.rightmove.co.uk/estate-agents/agent/A-Wilson-Estates/Stalybridge-103879.html",
+      "address": "122 Mottram Road, Stalybridge, SK15 2QU",
+      "services": [
+        "Sales",
+        "Lettings"
+      ],
+      "logo_url": "https://media.rightmove.co.uk/partner-logo/13895212-LOGO-1765971536.jpeg",
+      "description": "Welcome to A Wilson EstatesA Wilson Estates is a positive and friendly Independent Estate Agency for Residential Sales, Lettings & Property Management in Stalybridge and surrounding areas.Fully committed to provide a quality service which achieves results time after time..We recognise how difficult and demanding moving home can be and as such our aim is to provide you with a service that ensures…",
+      "contact_url": "https://www.rightmove.co.uk/estate-agents/contactBranch.html?branchId=103879&backListLink={backQueryParam}"
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

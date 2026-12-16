@@ -32,45 +32,65 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "target": "string",
-  "url": "https://example.com/...",
-  "community_name": "string",
-  "description": "string",
+  "target": "https://www.redfin.com/city/30818/TX/Austin/apartments-for-rent",
+  "url": "https://www.redfin.com/city/30818/TX/Austin/apartments-for-rent",
+  "community_name": "Apartments for Rent in Austin, TX",
+  "description": "Find apartments for rent in Austin, TX, view photos, request tours, and more. Use our Austin, TX rental filters to find an apartment you'll love.",
   "address": {
-    "street_address": "string",
-    "city": "string",
-    "state": "string",
-    "zip_code": "string",
-    "full_address": "string"
+    "street_address": "",
+    "city": "Austin",
+    "state": "TX",
+    "zip_code": "",
+    "full_address": "Austin, TX"
   },
-  "rent_range": "string",
-  "contact_phone": "string",
-  "total_floor_plans": 0,
+  "rent_range": "$450 - $2,168/mo",
+  "contact_phone": "",
+  "total_floor_plans": 41,
   "floor_plans": [
     {
-      "plan_name": "string",
-      "url": "https://example.com/...",
-      "beds": 0,
-      "baths": 0.0,
-      "sqft": 0,
-      "price": "string",
-      "availability": "string",
-      "photo": "https://example.com/..."
+      "plan_name": "Mark Embers",
+      "url": "https://www.redfin.com/TX/Austin/3106-Speedway-78705/home/31411205",
+      "beds": 2,
+      "baths": 2.0,
+      "sqft": 550,
+      "price": "2 bd: $1,569",
+      "availability": null,
+      "photo": "https://ssl.cdn-redfin.com/photo/rent/587702e1-3c97-482e-b822-690893b09174/islphoto/genIsl.0_7.webp"
+    },
+    {
+      "plan_name": "The Springs Garden Homes",
+      "url": "https://www.redfin.com/TX/Austin/4716-Duval-Rd-78727/home/31927939",
+      "beds": 2,
+      "baths": 2.0,
+      "sqft": 1020,
+      "price": "$1,625+",
+      "availability": null,
+      "photo": "https://ssl.cdn-redfin.com/photo/rent/d2585926-9a1f-4a09-882c-4ff2ea263b6b/islphoto/genIsl.0_5.webp"
+    },
+    {
+      "plan_name": "The Darby",
+      "url": "https://www.redfin.com/TX/Manor/9910-Hill-Ln-78653/home/31478922",
+      "beds": 1,
+      "baths": 1.0,
+      "sqft": 757,
+      "price": "$1,128+",
+      "availability": null,
+      "photo": "https://ssl.cdn-redfin.com/photo/rent/4324de36-394a-4383-b6a1-ff500f039f07/islphoto/genIsl.0_4.webp"
     }
   ],
-  "pet_policy": [
-    "string"
-  ],
-  "amenities": [
-    "string"
-  ],
-  "primary_photo": "https://example.com/...",
+  "pet_policy": [],
+  "amenities": [],
+  "primary_photo": "https://ssl.cdn-redfin.com/photo/rent/587702e1-3c97-482e-b822-690893b09174/bcsphoto/genBcs.0_7.jpg",
   "photos": [
-    "https://example.com/..."
+    "https://ssl.cdn-redfin.com/vLATEST/images/logos/rocket-mortgage-logo.svg",
+    "https://ssl.cdn-redfin.com/photo/rent/587702e1-3c97-482e-b822-690893b09174/islphoto/genIsl.0_7.webp",
+    "https://ssl.cdn-redfin.com/photo/rent/587702e1-3c97-482e-b822-690893b09174/islphoto/genIsl.1_6.webp",
+    "https://ssl.cdn-redfin.com/photo/rent/587702e1-3c97-482e-b822-690893b09174/islphoto/genIsl.8_4.webp",
+    "https://ssl.cdn-redfin.com/photo/rent/d2585926-9a1f-4a09-882c-4ff2ea263b6b/islphoto/genIsl.0_5.webp"
   ],
   "coordinates": {
-    "latitude": 0.0,
-    "longitude": 0.0
+    "latitude": null,
+    "longitude": null
   },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",

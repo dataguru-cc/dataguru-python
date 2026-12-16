@@ -33,19 +33,39 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "total_results": 0,
-  "returned_results": 0,
+  "query": "apple",
+  "total_results": 93,
+  "returned_results": 20,
   "results": [
     {
-      "id": "1234567890",
-      "name": "string",
-      "symbol": "string",
-      "asset_type": "string",
-      "type_label": "string",
-      "exchange": "string",
-      "country": "string",
-      "url": "https://example.com/..."
+      "id": "6408",
+      "name": "Apple Inc",
+      "symbol": "AAPL",
+      "asset_type": "equities",
+      "type_label": "Stock - NASDAQ",
+      "exchange": "NASDAQ",
+      "country": "USA",
+      "url": "https://www.investing.com/equities/apple-computer-inc"
+    },
+    {
+      "id": "959642",
+      "name": "Apple Hospitality REIT Inc",
+      "symbol": "APLE",
+      "asset_type": "equities",
+      "type_label": "Stock - NYSE",
+      "exchange": "NYSE",
+      "country": "USA",
+      "url": "https://www.investing.com/equities/apple-hospitality-reit-inc"
+    },
+    {
+      "id": "1210734",
+      "name": "T-Rex 2X Long Apple Daily Target ETF",
+      "symbol": "AAPX",
+      "asset_type": "etf",
+      "type_label": "ETF - NYSE",
+      "exchange": "NYSE",
+      "country": "USA",
+      "url": "https://www.investing.com/etfs/aapx"
     }
   ],
   "_metadata": {

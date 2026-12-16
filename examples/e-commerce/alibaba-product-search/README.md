@@ -34,34 +34,96 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "query": "string",
-  "total_results": 0,
-  "returned_results": 0,
+  "query": "wireless headphones",
+  "total_results": 78564,
+  "returned_results": 24,
   "results": [
     {
-      "product_id": "1234567890",
-      "title": "string",
-      "url": "https://example.com/...",
+      "product_id": "1601984906560",
+      "title": "Fast Delivery Over Ear Stable Connection 5.3 Trucker Headset 30M Wireless Range Single Ear Headset With Windproof Mic",
+      "url": "https://www.alibaba.com/product-detail/Fast-Delivery-Over-Ear-Stable-Connection_1601984906560.html",
       "price": {
-        "min_price": 0.0,
-        "max_price": 0.0,
-        "formatted_price": "string",
+        "min_price": 12.99,
+        "max_price": 14.99,
+        "formatted_price": "$12.99-14.99",
         "currency": "USD"
       },
-      "min_order": "string",
-      "image": "string",
+      "min_order": "1,000 pieces",
+      "image": "https://s.alicdn.com/@sc04/kf/H9e748416e6724263a65d6fd5c8d333d8j.png_220x220.png",
       "images": [
-        "string"
+        "https://s.alicdn.com/@sc04/kf/H9e748416e6724263a65d6fd5c8d333d8j.png_220x220.png",
+        "https://s.alicdn.com/@sc04/kf/Hb1d3b3490f31449196d367ea1b6d63e7B.jpg_220x220.jpg",
+        "https://s.alicdn.com/@sc04/kf/H1fadf71f9f6842729a40f60116fcbacbV.jpg_220x220.jpg",
+        "https://s.alicdn.com/@sc04/kf/Hcf2b99501cb94affa4a2890ee5c7a57co.jpg_220x220.jpg",
+        "https://s.alicdn.com/@sc04/kf/Hfcc704296cca441fa72978310a79b463C.jpg_220x220.jpg"
       ],
       "supplier": {
-        "name": "string",
-        "url": "https://example.com/...",
-        "country": "string",
-        "years_on_platform": "string",
-        "average_rating": 0.0,
-        "review_count": 0
+        "name": "Shenzhen Link Dream Electronics Co., Ltd.",
+        "url": "https://linkdream.en.alibaba.com/company_profile.html",
+        "country": "CN",
+        "years_on_platform": "14 yrs",
+        "average_rating": 4.9,
+        "review_count": 49
       },
-      "sponsored": false
+      "sponsored": true
+    },
+    {
+      "product_id": "1602044045280",
+      "title": "Wholesale Items For Business ONIKUMA X92 Gaming Headphones With Mic RGB Colouring Light Wired High Quality 3.5mm For PS5 PS4",
+      "url": "https://www.alibaba.com/product-detail/Wholesale-Items-For-Business-ONIKUMA-X92_1602044045280.html",
+      "price": {
+        "min_price": 6.41,
+        "max_price": 7.44,
+        "formatted_price": "$6.41-7.44",
+        "currency": "USD"
+      },
+      "min_order": "200 pieces",
+      "image": "https://s.alicdn.com/@sc04/kf/He0cac094f95844dc9b84b064a18a944dI.jpg_220x220.jpg",
+      "images": [
+        "https://s.alicdn.com/@sc04/kf/He0cac094f95844dc9b84b064a18a944dI.jpg_220x220.jpg",
+        "https://s.alicdn.com/@sc04/kf/Hef3cf0c36b5d400fa32051977ead6bc6m.jpg_220x220.jpg",
+        "https://s.alicdn.com/@sc04/kf/He5ad54e51acb48b98095a353d560146ea.jpg_220x220.jpg",
+        "https://s.alicdn.com/@sc04/kf/Ha382baa3b25a43d38ad0bd20b2015cd55.jpg_220x220.jpg",
+        "https://s.alicdn.com/@sc04/kf/H7b789f328e3a446c9b12d9ac34aa5ae3T.jpg_220x220.jpg"
+      ],
+      "supplier": {
+        "name": "Shenzhen Ouni Technology Co., Ltd.",
+        "url": "https://oni-kuma.en.alibaba.com/company_profile.html",
+        "country": "CN",
+        "years_on_platform": "10 yrs",
+        "average_rating": 4.9,
+        "review_count": 10
+      },
+      "sponsored": true
+    },
+    {
+      "product_id": "1601984954412",
+      "title": "New Bee Unidirectional Mic Handsfree Driving Wireless Headset Single Ear Mono 5.3 Headphones For Semi Truck Drivers",
+      "url": "https://www.alibaba.com/product-detail/New-Bee-Unidirectional-Mic-Handsfree-Driving_1601984954412.html",
+      "price": {
+        "min_price": 12.99,
+        "max_price": 14.99,
+        "formatted_price": "$12.99-14.99",
+        "currency": "USD"
+      },
+      "min_order": "1,000 pieces",
+      "image": "https://s.alicdn.com/@sc04/kf/H9f0c10a8b2894cd49b32cef4ae388f55F.jpg_220x220.jpg",
+      "images": [
+        "https://s.alicdn.com/@sc04/kf/H9f0c10a8b2894cd49b32cef4ae388f55F.jpg_220x220.jpg",
+        "https://s.alicdn.com/@sc04/kf/H5cacb5d39f5d4f3f82c4e5c68e23db69K.jpg_220x220.jpg",
+        "https://s.alicdn.com/@sc04/kf/Hde0334cbd5ce4e8686211c661fb2e763g.jpg_220x220.jpg",
+        "https://s.alicdn.com/@sc04/kf/Ha6717fde14df44918e957dfb29c70273t.jpg_220x220.jpg",
+        "https://s.alicdn.com/@sc04/kf/Hb2e457b9084a4e53846359b9bd41151b2.jpg_220x220.jpg"
+      ],
+      "supplier": {
+        "name": "Shenzhen Link Dream Electronics Co., Ltd.",
+        "url": "https://linkdream.en.alibaba.com/company_profile.html",
+        "country": "CN",
+        "years_on_platform": "14 yrs",
+        "average_rating": 4.9,
+        "review_count": 49
+      },
+      "sponsored": true
     }
   ],
   "_metadata": {

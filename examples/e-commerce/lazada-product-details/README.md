@@ -32,71 +32,47 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "product_id": "1234567890",
-  "sku_id": "1234567890",
-  "title": "string",
-  "url": "https://example.com/...",
-  "brand": "string",
+  "product_id": "3474455104",
+  "sku_id": "125037587415",
+  "title": "[New Launch] Xiaomi Smart Band 11 & 10 | 1.72\" AMOLED, 21-Day Battery, 150+ Sports Modes, Heart Rate & Sleep Tracking, 5ATM",
+  "url": "https://www.lazada.sg/products/pdp-i3474455104.html",
+  "brand": "Xiaomi",
   "price": {
-    "current_price": 0.0,
-    "original_price": 0.0,
-    "formatted_price": "string",
-    "formatted_original_price": "string",
-    "discount": "string",
-    "currency": "USD"
+    "current_price": 75.9,
+    "original_price": 119,
+    "formatted_price": "$75.90",
+    "formatted_original_price": null,
+    "discount": "36% Off",
+    "currency": "SGD"
   },
-  "in_stock": false,
+  "in_stock": true,
   "rating": {
-    "average_rating": 0.0,
-    "review_count": 0,
-    "star_counts": [
-      0
-    ]
+    "average_rating": 4.98,
+    "review_count": 190,
+    "star_counts": []
   },
-  "sold": "string",
+  "sold": "748 sold",
   "images": [
-    "string"
+    "https://sg-live-01.slatic.net/p/40bdfea48a0b03173c08601e882f0db6.jpg"
   ],
   "options": {},
-  "variants": [
-    {
-      "sku_id": "1234567890",
-      "options": {},
-      "price": {
-        "current_price": 0.0,
-        "original_price": 0.0,
-        "formatted_price": "string",
-        "formatted_original_price": "string",
-        "discount": "string",
-        "currency": "USD"
-      },
-      "image": "string",
-      "in_stock": false,
-      "url": "https://example.com/..."
-    }
-  ],
-  "highlights": [
-    "string"
-  ],
-  "description": "string",
+  "variants": [],
+  "highlights": [],
+  "description": null,
   "specifications": {},
-  "box_contents": "string",
-  "categories": [
-    "string"
-  ],
+  "box_contents": null,
+  "categories": [],
   "seller": {
-    "name": "string",
-    "id": "1234567890",
-    "url": "https://example.com/...",
-    "positive_rating": "string",
-    "highlights": [
-      "string"
-    ]
+    "name": "Xiaomi Official Store",
+    "id": "1493712082",
+    "url": null,
+    "positive_rating": null,
+    "highlights": []
   },
-  "ships_from": "string",
+  "ships_from": "Singapore",
   "delivery": {
-    "option": "string",
-    "estimate": "string"
+    "option": null,
+    "estimate": null
   },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",

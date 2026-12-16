@@ -34,31 +34,28 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "job_id": "1234567890",
-  "title": "string",
-  "url": "https://example.com/...",
-  "company": "string",
-  "location": "string",
+  "job_id": "ec2283ab-ae09-4b1b-ae5b-47e1f8757442",
+  "title": "Product Manager - Category Merchandise (Truck-Jeep/Hot Rod Accessories/ Oil-Chemicals)",
+  "url": "https://www.monster.com/job-openings/product-manager-category-merchandise-truck-jeep-hot-rod-accessories-oil-chemicals-watervliet-mi--ec2283ab-ae09-4b1b-ae5b-47e1f8757442",
+  "company": "Lane Automotive",
+  "location": "Watervliet, MI",
   "locations": [
     {
-      "city": "string",
-      "region": "string",
-      "country": "string",
-      "display": "string"
+      "city": "Watervliet",
+      "region": "MI",
+      "country": "US",
+      "display": "Watervliet, MI"
     }
   ],
-  "workplace_type": "string",
-  "remote": "string",
   "employment_types": [
-    "string"
+    "other"
   ],
-  "date_posted": "string",
-  "date_recency": "string",
-  "short_description": "string",
-  "description": "string",
-  "apply_url": "https://example.com/...",
-  "status": "string",
-  "error": "string",
+  "date_posted": "2026-12-08T05:48:18.988Z",
+  "date_recency": "7 days ago",
+  "short_description": "Determine stocking levels for new and current SKUs and brands, using trend analysis, vendor input, and category insights to ensure the right products are available for customers. Lane Automotive Values: Integrity : Be g",
+  "apply_url": "https://www.monster.com/job-openings/product-manager-category-merchandise-truck-jeep-hot-rod-accessories-oil-chemicals-watervliet-mi--ec2283ab-ae09-4b1b-ae5b-47e1f8757442",
+  "description": "Determine stocking levels for new and current SKUs and brands, using trend analysis, vendor input, and category insights to ensure the right products are available for customers. Lane Automotive Values: Integrity : Be g",
+  "status": "active",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

@@ -33,20 +33,42 @@ The shape below comes from the API's published schema. Values are type placehold
 
 ```json
 {
-  "topic": "string",
-  "source_url": "https://example.com/...",
-  "results_count": 0,
+  "topic": null,
+  "source_url": "https://pitchbook.com/news",
+  "results_count": 20,
   "results": [
     {
-      "position": 0,
-      "title": "string",
-      "url": "https://example.com/...",
-      "content_type": "string",
-      "category": "string",
-      "summary": "string",
-      "date": "2026-01-01T12:00:00Z",
-      "read_time": "string",
-      "image": "string"
+      "position": 5,
+      "title": "94% of AI assistant funding is in startups Big Tech could copy today",
+      "url": "https://pitchbook.com/news/articles/94-of-ai-assistant-funding-is-in-startups-big-tech-could-copy-today",
+      "content_type": "article",
+      "category": "AI & ML",
+      "summary": null,
+      "date": "Today",
+      "read_time": "2 min read",
+      "image": null
+    },
+    {
+      "position": 11,
+      "title": "Artificial Intelligence Outlook: Generational Opportunities Emerge—Our Top 12 Investment Ideas",
+      "url": "https://pitchbook.com/news/reports/2027-artificial-intelligence-outlook-generational-opportunities-emerge-our-top-12-investment-ideas",
+      "content_type": "report",
+      "category": "AI Outlook",
+      "summary": "Our 2027 Artificial Intelligence Outlook identifies the top AI subsectors to watch within our emerging technology verticals in the upcoming year.",
+      "date": "November 23rd, 2026",
+      "read_time": null,
+      "image": "https://pitchbook.brightspotcdn.com/dims4/default/5734517/2147483647/strip/true/crop/1650x2200+50+0/resize/375x500!/quality/90/?url=https%3A%2F%2Fk2-prod-pitchbook-prod.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8e%2Ff6%2F531ad7c548a19c32015de540bc7c%2F2027-outlooks-ai-socials-1700x2200-vertical-cover.png"
+    },
+    {
+      "position": 12,
+      "title": "Sector-by-Sector PE Outlook",
+      "url": "https://pitchbook.com/news/reports/2027-sector-by-sector-pe-outlook",
+      "content_type": "report",
+      "category": "Industry PE Outlook",
+      "summary": "Our 2027 Sector-by-Sector PE Outlook forecasts trends that will shape PE-backed industries in the upcoming year.",
+      "date": "November 23rd, 2026",
+      "read_time": null,
+      "image": "https://pitchbook.brightspotcdn.com/dims4/default/0537d18/2147483647/strip/true/crop/1650x2200+0+0/resize/375x500!/quality/90/?url=https%3A%2F%2Fk2-prod-pitchbook-prod.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbb%2Fb8%2Ff76c43044237a6f8c3883d094cc5%2F2027-outlooks-industry-pe-socials-1700x2200-vertical-cover.png"
     }
   ],
   "_metadata": {

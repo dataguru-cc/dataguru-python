@@ -35,15 +35,37 @@ The shape below comes from the API's published schema. Values are type placehold
 {
   "custom_indicators": [
     {
-      "title": "string",
-      "author": "string",
-      "badge": "string",
-      "summary": "string",
-      "url": "https://example.com/...",
-      "publication_date": "2026-01-01T12:00:00Z",
-      "boosts": 0,
+      "title": "Ehlers Fractal Integrity Trail [SchizoQuant]",
+      "author": "SchizoQuant",
+      "badge": "Indicator",
+      "summary": "🟣Ehlers Fractal Integrity Trail is an adaptive trend-following indicator built around John Ehlers' Fractal Adaptive Moving Average (FRAMA), tracking-error-based defensive boundaries, and structural reversal confirmation. Rather than relying on conventional moving-average crossovers, the indicator evaluates price roughness to adjust filtering sensitivity. It combines fractal dimension analysis…",
+      "url": "https://www.tradingview.com/script/BssuTLg0-Ehlers-Fractal-Integrity-Trail-SchizoQuant/",
+      "publication_date": "2026-12-14T08:50:42.000Z",
+      "boosts": 140,
+      "comments_count": 4,
+      "preview_image": "https://s3.tradingview.com/b/BssuTLg0_mid.png?v=1797249084"
+    },
+    {
+      "title": "Apex Sniper PRO V3",
+      "author": "Aashu_Analytics",
+      "badge": "Indicator",
+      "summary": "# 🚀 Apex Sniper PRO V3 | Smart Money Concepts (SMC), Liquidity Sweeps, BOS & Auto Entry/SL/TP **Apex Sniper PRO V3** is a Pine Script v6 trading indicator designed to help traders identify potential market reversals and continuation opportunities using Smart Money Concepts (SMC) and liquidity-based market structure. Instead of filling your chart with unnecessary drawings and multiple indicators…",
+      "url": "https://www.tradingview.com/script/2zCuJSdl-Apex-Sniper-PRO-V3/",
+      "publication_date": "2026-12-13T17:40:45.000Z",
+      "boosts": 26,
       "comments_count": 0,
-      "preview_image": "string"
+      "preview_image": "https://s3.tradingview.com/2/2zCuJSdl_mid.png?v=1797244509"
+    },
+    {
+      "title": "Value Zone Trend [QuantAlgo]",
+      "author": "QuantAlgo",
+      "badge": "Indicator",
+      "summary": "🟢 Overview The Value Zone Trend is a trend-following indicator that reads the trend from initiative volume: the volume that carries price out of the zone where the market has recently accepted value. It helps traders follow trends backed by buyers or sellers acting beyond value, and spot when price has returned to balance, across every timeframe and market. 🟢 How It Works The indicator is built…",
+      "url": "https://www.tradingview.com/script/2fWLVhrL-Value-Zone-Trend-QuantAlgo/",
+      "publication_date": "2026-12-11T13:19:56.000Z",
+      "boosts": 464,
+      "comments_count": 1,
+      "preview_image": "https://s3.tradingview.com/2/2fWLVhrL_mid.png?v=1797000996"
     }
   ],
   "_metadata": {
