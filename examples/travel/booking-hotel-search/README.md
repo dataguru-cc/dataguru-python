@@ -26,6 +26,8 @@ See [`example.py`](example.py).
 | `adults` | integer | no | Number of adult guests (default 2). |
 | `checkin` | string | no | Check-in date (YYYY-MM-DD). Defaults to 14 days from today. |
 | `checkout` | string | no | Checkout date (YYYY-MM-DD). Defaults to one night after check-in; stays up to 30 nights. |
+| `children` | integer | no | Number of children (0-10), e.g. 2. Give each child's age in children_ages. |
+| `children_ages` | string | no | Age of each child from 0 to 17, comma-separated (e.g. 6,10). One age per child; prices are for this party. |
 | `currency` | string | no | Three-letter currency code for prices (default USD). |
 | `limit` | integer | no | Maximum number of properties to return (1-100). Default: `25`. |
 | `location` | string | no | Two-letter country code to search from (default US). |
@@ -40,212 +42,205 @@ The shape below comes from the API's published schema. Values are type placehold
 ```json
 {
   "search_parameters": {
-    "query": "Singapore",
-    "checkin": "2026-12-29",
-    "checkout": "2026-12-30",
-    "nights": 1,
+    "query": "Paris",
+    "checkin": "2027-01-15",
+    "checkout": "2027-01-17",
+    "nights": 2,
     "adults": 2,
+    "children": 2,
+    "children_ages": [
+      6,
+      10
+    ],
     "rooms": 1,
-    "currency": "USD",
+    "currency": "EUR",
     "location": "US",
     "limit": 25,
-    "url": "https://www.booking.com/searchresults.html?ss=Singapore&checkin=2026-12-29&checkout=2026-12-30&group_adults=2&no_rooms=1&group_children=0&lang=en-us&selected_currency=USD"
+    "url": "https://www.booking.com/searchresults.html?ss=Paris&checkin=2027-01-15&checkout=2027-01-17&group_adults=2&no_rooms=1&group_children=2&age=6&age=10&lang=en-us&selected_currency=EUR"
   },
   "destination": {
-    "name": "Singapore",
+    "name": "Paris",
     "breadcrumbs": [
-      "Singapore",
-      "Singapore"
+      "France",
+      "Ile de France",
+      "Paris"
     ],
-    "dest_id": "-73635",
+    "dest_id": "-1456928",
     "dest_type": "CITY"
   },
-  "heading": "Singapore: 425 properties found",
-  "total_results": 425,
+  "heading": "Paris: 3,479 properties found",
+  "total_results": 3479,
   "returned_results": 25,
   "properties": [
     {
-      "position": 4,
-      "hotel_id": "5998811",
-      "name": "The Clan Hotel Singapore by Far East Hospitality",
-      "url": "https://www.booking.com/hotel/sg/the-clan-singapore.html",
+      "position": 1,
+      "hotel_id": "8473698",
+      "name": "Ibis Paris Gare Montparnasse Catalogne",
+      "url": "https://www.booking.com/hotel/fr/ibis-paris-gare-montparnasse-catalogne.html",
       "property_type_id": 204,
-      "star_rating": 5,
-      "review_score": 9.0,
-      "review_score_word": "Wonderful",
-      "review_count": 4950,
-      "secondary_score": {
-        "name": "Location",
-        "score": 9.7
-      },
-      "address": "10 Cross Street",
-      "city": "Singapore",
-      "country_code": "sg",
-      "display_location": "Downtown Singapore, Singapore",
-      "distance_from_center": "0.6 miles from downtown",
-      "public_transport": "Telok Ayer station is within 50 yards",
+      "star_rating": 3,
+      "review_score": 8.6,
+      "review_score_word": "Excellent",
+      "review_count": 5358,
+      "secondary_score": null,
+      "address": "11 Rue Du Texel",
+      "city": "Paris",
+      "country_code": "fr",
+      "display_location": "14th arr., Paris",
+      "distance_from_center": "2.1 miles from downtown",
+      "public_transport": "Pernety station is within 400 yards",
       "beach_distance": "",
-      "latitude": 1.282487,
-      "longitude": 103.849051,
-      "main_photo": "https://cf.bstatic.com/xdata/images/hotel/square600/306215211.jpg?k=a5f7d4ea09586e4963469f17c544a41b8763dab65c76c1b2596e90271a611c3b&o=",
+      "latitude": 48.8368205,
+      "longitude": 2.3178964,
+      "main_photo": "https://cf.bstatic.com/xdata/images/hotel/square600/947714093.jpg?k=43a6da5bbfc78cdc7903a696bd546396ebc3e77c986e9a75e94558da9edab4ef&o=",
       "price": {
-        "total": 225.77,
-        "total_formatted": "$225.77",
-        "per_night": 203.64,
-        "per_night_formatted": "$203.64",
-        "currency": "USD",
-        "original_total": 318.28,
-        "original_total_formatted": "$318.28",
-        "excluded_charges": 21.91,
-        "excluded_charges_formatted": "$21.91",
-        "hotel_currency_total": 293.39,
-        "hotel_currency": "SGD",
-        "discounts": [
-          {
-            "name": "Late Escape Deal",
-            "amount": "$42.97"
-          },
-          {
-            "name": "Genius discount",
-            "amount": "$31.83"
-          }
-        ]
+        "total": 779.55,
+        "total_formatted": "€ 779.55",
+        "per_night": 389.77,
+        "per_night_formatted": "€ 389.77",
+        "currency": "EUR",
+        "original_total": null,
+        "original_total_formatted": "",
+        "excluded_charges": 22.12,
+        "excluded_charges_formatted": "€ 22.12",
+        "hotel_currency_total": null,
+        "hotel_currency": "",
+        "discounts": []
       },
       "rooms": [
-        "Deluxe Room"
+        "Standard Family Suite with Two Connecting Rooms"
       ],
-      "free_cancellation": false,
-      "free_cancellation_until": null,
-      "no_prepayment": false,
-      "meal_plan": "",
+      "free_cancellation": true,
+      "free_cancellation_until": "2027-01-14T23:00:00Z",
+      "no_prepayment": true,
+      "meal_plan": "Breakfast included",
       "availability_message": "",
       "sold_out": false,
-      "badges": [
-        "HFC_ROOFTOP_POOL",
-        "HFC_BEACH_CHAIRS_LOUNGERS",
-        "HFC_ROOMSERVICE"
-      ],
+      "badges": [],
       "preferred_partner": true,
       "sponsored": false
     },
     {
-      "position": 10,
-      "hotel_id": "9027866",
-      "name": "QT Singapore",
-      "url": "https://www.booking.com/hotel/sg/telegraph-singapore.html",
+      "position": 24,
+      "hotel_id": "488614",
+      "name": "Hôtel Océanic - Grands Magasins",
+      "url": "https://www.booking.com/hotel/fr/ha-tel-oca-c-anic.html",
       "property_type_id": 204,
-      "star_rating": 5,
-      "review_score": 9.0,
-      "review_score_word": "Wonderful",
-      "review_count": 1468,
+      "star_rating": 3,
+      "review_score": 8.7,
+      "review_score_word": "Excellent",
+      "review_count": 1405,
       "secondary_score": {
         "name": "Location",
-        "score": 9.7
+        "score": 9.5
       },
-      "address": "35 Robinson Road",
-      "city": "Singapore",
-      "country_code": "sg",
-      "display_location": "Marina Bay, Singapore",
-      "distance_from_center": "0.7 miles from downtown",
-      "public_transport": "Telok Ayer station is within 350 yards",
+      "address": "17 rue de la Pépinière",
+      "city": "Paris",
+      "country_code": "fr",
+      "display_location": "8th arr., Paris",
+      "distance_from_center": "1.8 miles from downtown",
+      "public_transport": "Saint-Augustin station is within 200 yards",
       "beach_distance": "",
-      "latitude": 1.279973,
-      "longitude": 103.849728,
-      "main_photo": "https://cf.bstatic.com/xdata/images/hotel/square600/601170671.jpg?k=efd4d5bc94d94251470451875978709dbea7da7ea6e7aa5ef5df1a7e59d8423c&o=",
+      "latitude": 48.875037124415954,
+      "longitude": 2.3223651945590973,
+      "main_photo": "https://cf.bstatic.com/xdata/images/hotel/square600/776427373.jpg?k=fb8f3fdbbbbd65de37330f67106a027fda3b4c962d6a6ece6c924fda4419b060&o=",
       "price": {
-        "total": 366.95,
-        "total_formatted": "$366.95",
-        "per_night": 333.59,
-        "per_night_formatted": "$333.59",
-        "currency": "USD",
-        "original_total": 431.7,
-        "original_total_formatted": "$431.70",
-        "excluded_charges": 33.03,
-        "excluded_charges_formatted": "$33.03",
-        "hotel_currency_total": 476.85,
-        "hotel_currency": "SGD",
+        "total": 483.73,
+        "total_formatted": "€ 483.73",
+        "per_night": 241.87,
+        "per_night_formatted": "€ 241.87",
+        "currency": "EUR",
+        "original_total": 569.09,
+        "original_total_formatted": "€ 569.09",
+        "excluded_charges": 70.49,
+        "excluded_charges_formatted": "€ 70.49",
+        "hotel_currency_total": null,
+        "hotel_currency": "",
         "discounts": [
           {
             "name": "Bonus savings",
-            "amount": "$64.76"
+            "amount": "€ 85.36"
           }
         ]
       },
       "rooms": [
-        "QT King"
+        "Superior Room"
       ],
       "free_cancellation": true,
-      "free_cancellation_until": "2026-12-27T16:00:00Z",
-      "no_prepayment": false,
+      "free_cancellation_until": "2027-01-12T23:00:00Z",
+      "no_prepayment": true,
       "meal_plan": "",
       "availability_message": "",
       "sold_out": false,
       "badges": [
-        "HFC_ROOFTOP_POOL",
-        "HFC_BEACH_CHAIRS_LOUNGERS",
-        "HFC_ROOMSERVICE",
-        "HFC_AIRPORT_SHUTTLE"
+        "HFC_FAMILY_ROOMS",
+        "HFC_AIRCONDITIONING",
+        "HFC_TWENTY_FOUR_HOUR_FRONT_DESK",
+        "HFC_BREAKFAST_IN_THE_ROOM"
       ],
       "preferred_partner": true,
       "sponsored": false
     },
     {
       "position": 25,
-      "hotel_id": "571241",
-      "name": "Holiday Inn Express Singapore Orchard Road by IHG",
-      "url": "https://www.booking.com/hotel/sg/holiday-inn-express-singapore-orchard-road.html",
+      "hotel_id": "54487",
+      "name": "Hotel De Suede Saint Germain",
+      "url": "https://www.booking.com/hotel/fr/de-suede-saint-germain.html",
       "property_type_id": 204,
       "star_rating": 4,
-      "review_score": 8.4,
+      "review_score": 8.3,
       "review_score_word": "Very Good",
-      "review_count": 1570,
-      "secondary_score": {
-        "name": "Location",
-        "score": 9.5
-      },
-      "address": "20 Bideford Road",
-      "city": "Singapore",
-      "country_code": "sg",
-      "display_location": "Orchard, Singapore",
-      "distance_from_center": "1.4 miles from downtown",
-      "public_transport": "Somerset station is within 450 yards",
+      "review_count": 1453,
+      "secondary_score": null,
+      "address": "31 Rue Vaneau",
+      "city": "Paris",
+      "country_code": "fr",
+      "display_location": "7th arr., Paris",
+      "distance_from_center": "1.5 miles from downtown",
+      "public_transport": "Saint-François-Xavier station is within 450 yards",
       "beach_distance": "",
-      "latitude": 1.3034465008724745,
-      "longitude": 103.83671700954437,
-      "main_photo": "https://cf.bstatic.com/xdata/images/hotel/square600/632017226.jpg?k=198413e3bebc81558f61ade54c8c7be2873a6fd63bad5a73a6aeec27999ea87d&o=",
+      "latitude": 48.85256849460968,
+      "longitude": 2.3191170394420624,
+      "main_photo": "https://cf.bstatic.com/xdata/images/hotel/square600/171315993.jpg?k=c9a0ef91d2120ef84b4aa94fa4f165f5f5d13de679702c31741fccd1c3f00ed6&o=",
       "price": {
-        "total": 183.86,
-        "total_formatted": "$183.86",
-        "per_night": 167.14,
-        "per_night_formatted": "$167.14",
-        "currency": "USD",
-        "original_total": null,
-        "original_total_formatted": "",
-        "excluded_charges": 16.55,
-        "excluded_charges_formatted": "$16.55",
-        "hotel_currency_total": 238.92,
-        "hotel_currency": "SGD",
-        "discounts": []
+        "total": 650.91,
+        "total_formatted": "€ 650.91",
+        "per_night": 325.45,
+        "per_night_formatted": "€ 325.45",
+        "currency": "EUR",
+        "original_total": 813.64,
+        "original_total_formatted": "€ 813.64",
+        "excluded_charges": 98.89,
+        "excluded_charges_formatted": "€ 98.89",
+        "hotel_currency_total": null,
+        "hotel_currency": "",
+        "discounts": [
+          {
+            "name": "Early 2027 Deal",
+            "amount": "€ 162.73"
+          }
+        ]
       },
       "rooms": [
-        "Standard Queen Room - Free Breakfast"
+        "Quadruple Room"
       ],
-      "free_cancellation": false,
-      "free_cancellation_until": null,
+      "free_cancellation": true,
+      "free_cancellation_until": "2027-01-12T23:00:00Z",
       "no_prepayment": false,
-      "meal_plan": "Breakfast included",
-      "availability_message": "We have 6 left at this price",
+      "meal_plan": "",
+      "availability_message": "",
       "sold_out": false,
       "badges": [
-        "HFC_LUGGAGE_STORAGE",
-        "HFC_GARDEN",
-        "HFC_TWENTY_FOUR_HOUR_FRONT_DESK"
+        "HFC_FAMILY_ROOMS",
+        "HFC_AIRCONDITIONING",
+        "HFC_TWENTY_FOUR_HOUR_FRONT_DESK",
+        "HFC_BREAKFAST_IN_THE_ROOM"
       ],
       "preferred_partner": true,
       "sponsored": false
     }
   ],
-  "time_taken": 11.08,
+  "time_taken": 3.28,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,

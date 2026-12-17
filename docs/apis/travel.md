@@ -152,6 +152,8 @@ if __name__ == "__main__":
 | `adults` | integer | no | Number of adult guests (default 2). |
 | `checkin` | string | no | Optional check-in date (YYYY-MM-DD) to get room offers and prices. |
 | `checkout` | string | no | Optional checkout date (YYYY-MM-DD). Defaults to one night after check-in. |
+| `children` | integer | no | Number of children (0-10), e.g. 2. Give each child's age in children_ages. |
+| `children_ages` | string | no | Age of each child from 0 to 17, comma-separated (e.g. 6,10). One age per child; prices are for this party. |
 | `currency` | string | no | Three-letter currency code for prices (default USD). |
 | `hotel_url` | string | yes | Full Booking.com hotel URL (e.g. https://www.booking.com/hotel/sg/marina-bay-sands.html). |
 | `location` | string | no | Two-letter country code to fetch the page from (default US). |
@@ -194,6 +196,8 @@ if __name__ == "__main__":
 | `adults` | integer | no | Number of adult guests (default 2). |
 | `checkin` | string | no | Check-in date (YYYY-MM-DD). Defaults to 14 days from today. |
 | `checkout` | string | no | Checkout date (YYYY-MM-DD). Defaults to one night after check-in; stays up to 30 nights. |
+| `children` | integer | no | Number of children (0-10), e.g. 2. Give each child's age in children_ages. |
+| `children_ages` | string | no | Age of each child from 0 to 17, comma-separated (e.g. 6,10). One age per child; prices are for this party. |
 | `currency` | string | no | Three-letter currency code for prices (default USD). |
 | `limit` | integer | no | Maximum number of properties to return (1-100). Default: `25`. |
 | `location` | string | no | Two-letter country code to search from (default US). |
