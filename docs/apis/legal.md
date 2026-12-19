@@ -195,3 +195,53 @@ if __name__ == "__main__":
 | `state` | string | no | Two-letter state of the address on file, e.g. PA or NJ. |
 | `status` | string | no | Registration status, e.g. Active, Inactive, Retired, Administrative Suspension. |
 | `zip` | string | no | ZIP code or its beginning, e.g. 191. |
+
+## Texas Attorneys API
+
+Search every member of the State Bar of Texas by bar card number, name, firm, city, ZIP, practice area, law school or status. Returns license date and status, firm, address, phone, website, practice areas, courts of admittance, law school and public discipline. Refreshed weekly from the Bar's public directory.
+
+- API page: [https://dataguru.cc/apis/texas-attorneys/](https://dataguru.cc/apis/texas-attorneys/)
+- Endpoint: `GET https://api.dataguru.cc/api/v1/texas/attorneys`
+- Price: $0.001 per record returned ($1.00 per 1,000)
+- Example: [examples/legal/texas-attorneys](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/legal/texas-attorneys)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "texas-attorneys",
+            city="Houston",
+            page_size=5,
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `admission_year` | integer | no | Year first licensed in Texas, e.g. 2015. |
+| `bar_number` | string | no | Texas bar card number, e.g. 24138951. |
+| `city` | string | no | City of the address on file, e.g. Houston. |
+| `firm` | string | no | Part of the firm or organisation name, e.g. Greenberg. |
+| `first_name` | string | no | First name or its beginning. |
+| `last_name` | string | no | Last name or its beginning, e.g. Smi. |
+| `law_school` | string | no | Part of the law school name, e.g. Baylor. |
+| `page` | integer | no | Page number (default 1). |
+| `page_size` | integer | no | Results per page, 1-100 (default 20). |
+| `practice_area` | string | no | Practice area, e.g. Family, Criminal or Intellectual Property. |
+| `q` | string | no | Free-text search across name, firm, city, law school and practice areas. |
+| `state` | string | no | Two-letter state of the address on file, e.g. TX. |
+| `status` | string | no | License status, e.g. Eligible to Practice in Texas, Inactive, Deceased. |
+| `zip` | string | no | ZIP code or its beginning, e.g. 770. |

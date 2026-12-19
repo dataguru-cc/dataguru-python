@@ -891,6 +891,13 @@
    "query": "airpods"
   }
  },
+ "texas-attorneys": {
+  "brand": "State Bar of Texas",
+  "params": {
+   "city": "Houston",
+   "page_size": 5
+  }
+ },
  "tiktok-post": {
   "brand": "TikTok",
   "params": {

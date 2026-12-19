@@ -1,6 +1,6 @@
 # DataGuru API examples
 
-Runnable Python examples for all 184 DataGuru APIs, generated from the live catalog by [`scripts/generate_examples.py`](../scripts/generate_examples.py). Each folder has an `example.py` and a README with the parameters, response shape, price and a cURL equivalent.
+Runnable Python examples for all 185 DataGuru APIs, generated from the live catalog by [`scripts/generate_examples.py`](../scripts/generate_examples.py). Each folder has an `example.py` and a README with the parameters, response shape, price and a cURL equivalent.
 
 ```bash
 pip install dataguru-sdk
@@ -128,6 +128,7 @@ python examples/e-commerce/1688-product-search/example.py
 | [Florida Attorneys](https://dataguru.cc/apis/florida-attorneys/) | $0.001 | [legal/florida-attorneys](legal/florida-attorneys/) |
 | [New York Attorneys](https://dataguru.cc/apis/new-york-attorneys/) | $0.001 | [legal/new-york-attorneys](legal/new-york-attorneys/) |
 | [Pennsylvania Attorneys](https://dataguru.cc/apis/pennsylvania-attorneys/) | $0.001 | [legal/pennsylvania-attorneys](legal/pennsylvania-attorneys/) |
+| [Texas Attorneys](https://dataguru.cc/apis/texas-attorneys/) | $0.001 | [legal/texas-attorneys](legal/texas-attorneys/) |
 
 ## Real Estate
 
