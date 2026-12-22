@@ -34,7 +34,7 @@ def main():
             "shein-product-search",
             query="dress",
         )
-        url = first_url(search, r"https?://[^"\s]*(?:shein\.com/.*-p-\d+\.html)[^"\s]*")
+        url = first_url(search, r"https://[a-z]+\.shein\.com/[\w%./~-]+-p-\d+\.html")
 
         # 2. Get the full details for it.
         data = dg.call(

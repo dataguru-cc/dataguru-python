@@ -35,7 +35,7 @@ def main():
             query="pizza",
             location="New York, NY",
         )
-        url = first_url(search, r"https?://[^"\s]*(?:yelp\.com/biz/[^?"]+)[^"\s]*")
+        url = first_url(search, r"https://www\.yelp\.com/biz/[\w%-]+")
 
         # 2. Get the full details for it.
         data = dg.call(

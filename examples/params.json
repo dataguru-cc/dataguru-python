@@ -854,7 +854,7 @@
    "params": {
     "query": "dress"
    },
-   "match": "https?://[^\"\\s]*(?:shein\\.com/.*-p-\\d+\\.html)[^\"\\s]*",
+   "match": "https://[a-z]+\\.shein\\.com/[\\w%./~-]+-p-\\d+\\.html",
    "param": "product_url"
   }
  },
@@ -1178,7 +1178,7 @@
     "query": "pizza",
     "location": "New York, NY"
    },
-   "match": "https?://[^\"\\s]*(?:yelp\\.com/biz/[^?\"]+)[^\"\\s]*",
+   "match": "https://www\\.yelp\\.com/biz/[\\w%-]+",
    "param": "target"
   }
  },
