@@ -1265,3 +1265,99 @@ if __name__ == "__main__":
 | `check_in` | string | no | Check-in date (YYYY-MM-DD) |
 | `check_out` | string | no | Check-out date (YYYY-MM-DD) |
 | `destination` | string | yes | City, destination, or region, e.g. Miami Beach |
+
+## Yelp Business & Restaurant Details API
+
+Extract full Yelp business details including address, coordinates, phone, website, menu link, hours, categories, price range, amenities, and photos.
+
+- API page: [https://dataguru.cc/apis/yelp-details/](https://dataguru.cc/apis/yelp-details/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/yelp/details`
+- Price: $0.0015 per successful request ($1.50 per 1,000)
+- Example: [examples/travel/yelp-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/yelp-details)
+
+```python
+# See the linked example: it runs a search first to find a URL.
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `geolocation` | string | no | Two-letter country code the page is fetched from (default US) |
+| `target` | string | yes | Yelp business slug (e.g. sightglass-coffee-san-francisco-7) or full Yelp business URL |
+
+## Yelp Business Search API
+
+Search local businesses and restaurants on Yelp by keyword and location, extracting names, ratings, review counts, price tiers, categories, status, snippets and photos from the first page of results.
+
+- API page: [https://dataguru.cc/apis/yelp-search/](https://dataguru.cc/apis/yelp-search/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/yelp/search`
+- Price: $0.014 per successful request ($14.00 per 1,000)
+- Example: [examples/travel/yelp-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/yelp-search)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "yelp-search",
+            query="pizza",
+            location="New York, NY",
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `geolocation` | string | no | Two-letter country code the page is fetched from (default US) |
+| `location` | string | no | City, neighborhood, or ZIP code (e.g. San Francisco, CA) |
+| `query` | string | yes | Search term (e.g. coffee, pizza) or full Yelp search URL |
+
+## Yelp Reviews & Owner Replies API
+
+Extract Yelp user reviews, ratings, dates, reviewer stats, review highlights, and business owner replies.
+
+- API page: [https://dataguru.cc/apis/yelp-reviews/](https://dataguru.cc/apis/yelp-reviews/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/yelp/reviews`
+- Price: $0.005 per successful request ($5.00 per 1,000)
+- Example: [examples/travel/yelp-reviews](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/yelp-reviews)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "yelp-reviews",
+            target="sightglass-coffee-san-francisco-7",
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `geolocation` | string | no | Two-letter country code the page is fetched from (default US) |
+| `sort_by` | string | no | Sort order, relevance_desc (default), date_desc, date_asc, rating_desc, rating_asc or elites_desc |
+| `start` | integer | no | Offset of the first review, in steps of 10 (0, 10, 20, ...) Default: `0`. |
+| `target` | string | yes | Yelp business slug or business URL (e.g. sightglass-coffee-san-francisco-7). A not_recommended_reviews URL returns Yelp's filtered reviews instead |

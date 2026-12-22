@@ -860,6 +860,62 @@ if __name__ == "__main__":
 | `location` | string | no | Two-letter code of the Mercado Libre country site to search (default AR). One of AR, MX, BR, CO, CL, PE, UY, EC. |
 | `query` | string | yes | Search keywords, e.g. "iphone" |
 
+## SHEIN Product Details API
+
+Get SHEIN product details including price, brand, images, variants, specifications, ratings, and breadcrumbs from a product URL or goods id.
+
+- API page: [https://dataguru.cc/apis/shein-product-details/](https://dataguru.cc/apis/shein-product-details/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/shein/products/details`
+- Price: $0.0053 per successful request ($5.30 per 1,000)
+- Example: [examples/e-commerce/shein-product-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/shein-product-details)
+
+```python
+# See the linked example: it runs a search first to find a URL.
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `location` | string | no | Two-letter country code used for geolocation (default US). |
+| `product_url` | string | yes | Full SHEIN product URL or numeric goods id (e.g. https://us.shein.com/Avenya-Halter-Neck-Tie-Back-Sexy-Ruffle-Mini-Dress-Party-Dress-Wedding-Guest-Outfit-Night-Out-Event-Birthday-Party-p-559080414.html). |
+
+## SHEIN Product Search API
+
+Search SHEIN products by keyword and get titles, prices, ratings, categories, images, and product URLs.
+
+- API page: [https://dataguru.cc/apis/shein-product-search/](https://dataguru.cc/apis/shein-product-search/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/shein/products/search`
+- Price: $0.005 per request ($5.00 per 1,000)
+- Example: [examples/e-commerce/shein-product-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/shein-product-search)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "shein-product-search",
+            query="dress",
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `limit` | integer | no | Number of products to return (up to 20). Default: `20`. |
+| `location` | string | no | Two-letter country code used for geolocation (default US). |
+| `query` | string | yes | Search keywords, e.g. "dress" or "sneakers" |
+
 ## Shopee Product Details API
 
 Get maximum detailed product data from a Shopee product URL including full specifications, pricing, ratings, high-res images, seller location, promotional badges, and parsed features.

@@ -1,6 +1,6 @@
 # DataGuru API examples
 
-Runnable Python examples for all 185 DataGuru APIs, generated from the live catalog by [`scripts/generate_examples.py`](../scripts/generate_examples.py). Each folder has an `example.py` and a README with the parameters, response shape, price and a cURL equivalent.
+Runnable Python examples for all 196 DataGuru APIs, generated from the live catalog by [`scripts/generate_examples.py`](../scripts/generate_examples.py). Each folder has an `example.py` and a README with the parameters, response shape, price and a cURL equivalent.
 
 ```bash
 pip install dataguru-sdk
@@ -61,6 +61,8 @@ python examples/e-commerce/1688-product-search/example.py
 | [Lazada Product Search](https://dataguru.cc/apis/lazada-product-search/) | $0.0032 | [e-commerce/lazada-product-search](e-commerce/lazada-product-search/) |
 | [Mercado Libre Product Details](https://dataguru.cc/apis/mercadolibre-product-details/) | $0.0022 | [e-commerce/mercadolibre-product-details](e-commerce/mercadolibre-product-details/) |
 | [Mercado Libre Product Search](https://dataguru.cc/apis/mercadolibre-product-search/) | $0.0012 | [e-commerce/mercadolibre-product-search](e-commerce/mercadolibre-product-search/) |
+| [SHEIN Product Details](https://dataguru.cc/apis/shein-product-details/) | $0.0053 | [e-commerce/shein-product-details](e-commerce/shein-product-details/) |
+| [SHEIN Product Search](https://dataguru.cc/apis/shein-product-search/) | $0.005 | [e-commerce/shein-product-search](e-commerce/shein-product-search/) |
 | [Shopee Product Details](https://dataguru.cc/apis/shopee-product-details/) | $0.0022 | [e-commerce/shopee-product-details](e-commerce/shopee-product-details/) |
 | [Target Product Details](https://dataguru.cc/apis/target-product-details/) | $0.0022 | [e-commerce/target-product-details](e-commerce/target-product-details/) |
 | [Target Product Search](https://dataguru.cc/apis/target-product-search/) | $0.0012 | [e-commerce/target-product-search](e-commerce/target-product-search/) |
@@ -167,6 +169,12 @@ python examples/e-commerce/1688-product-search/example.py
 | [PACER Docket Search](https://dataguru.cc/apis/pacer-docket-search/) | $0.0012 | [research-public-records/pacer-docket-search](research-public-records/pacer-docket-search/) |
 | [PubMed Article Details](https://dataguru.cc/apis/pubmed-article-details/) | $0.0022 | [research-public-records/pubmed-article-details](research-public-records/pubmed-article-details/) |
 | [PubMed Article Search](https://dataguru.cc/apis/pubmed-article-search/) | $0.0012 | [research-public-records/pubmed-article-search](research-public-records/pubmed-article-search/) |
+| [USPTO Patent & Trademark Search](https://dataguru.cc/apis/uspto-search/) | $0.0126 | [research-public-records/uspto-search](research-public-records/uspto-search/) |
+| [USPTO Patent Details](https://dataguru.cc/apis/uspto-patent-details/) | $0.0015 | [research-public-records/uspto-patent-details](research-public-records/uspto-patent-details/) |
+| [USPTO Trademark Details](https://dataguru.cc/apis/uspto-trademark-details/) | $0.0018 | [research-public-records/uspto-trademark-details](research-public-records/uspto-trademark-details/) |
+| [WIPO Law Details](https://dataguru.cc/apis/wipo-law-details/) | $0.0015 | [research-public-records/wipo-law-details](research-public-records/wipo-law-details/) |
+| [WIPO Trademark & IP Law Search](https://dataguru.cc/apis/wipo-search/) | $0.004 | [research-public-records/wipo-search](research-public-records/wipo-search/) |
+| [WIPO Trademark Details](https://dataguru.cc/apis/wipo-trademark-details/) | $0.004 | [research-public-records/wipo-trademark-details](research-public-records/wipo-trademark-details/) |
 | [arXiv Paper Details](https://dataguru.cc/apis/arxiv-paper-details/) | $0.0022 | [research-public-records/arxiv-paper-details](research-public-records/arxiv-paper-details/) |
 | [arXiv Paper Search](https://dataguru.cc/apis/arxiv-paper-search/) | $0.0012 | [research-public-records/arxiv-paper-search](research-public-records/arxiv-paper-search/) |
 
@@ -247,3 +255,6 @@ python examples/e-commerce/1688-product-search/example.py
 | [Vrbo Pricing & Availability](https://dataguru.cc/apis/vrbo-pricing-availability/) | $0.0022 | [travel/vrbo-pricing-availability](travel/vrbo-pricing-availability/) |
 | [Vrbo Property Details](https://dataguru.cc/apis/vrbo-details/) | $0.0022 | [travel/vrbo-details](travel/vrbo-details/) |
 | [Vrbo Vacation Rentals Search](https://dataguru.cc/apis/vrbo-search/) | $0.0012 | [travel/vrbo-search](travel/vrbo-search/) |
+| [Yelp Business & Restaurant Details](https://dataguru.cc/apis/yelp-details/) | $0.0015 | [travel/yelp-details](travel/yelp-details/) |
+| [Yelp Business Search](https://dataguru.cc/apis/yelp-search/) | $0.014 | [travel/yelp-search](travel/yelp-search/) |
+| [Yelp Reviews & Owner Replies](https://dataguru.cc/apis/yelp-reviews/) | $0.005 | [travel/yelp-reviews](travel/yelp-reviews/) |

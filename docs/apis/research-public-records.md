@@ -529,6 +529,234 @@ if __name__ == "__main__":
 | `year_from` | integer | no | Only return articles published in or after this year, e.g. 2020. |
 | `year_to` | integer | no | Only return articles published in or before this year, e.g. 2024. |
 
+## USPTO Patent & Trademark Search API
+
+Search USPTO patents (PPUBS) and/or trademark records (TTABVUE/TSDR raw HTML) by keyword, owner, or serial/patent number.
+
+- API page: [https://dataguru.cc/apis/uspto-search/](https://dataguru.cc/apis/uspto-search/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/uspto/search`
+- Price: $0.0126 per request ($12.60 per 1,000)
+- Example: [examples/research-public-records/uspto-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/uspto-search)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "uspto-search",
+            query="nike",
+            limit=10,
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `limit` | integer | no | Maximum results per record type Default: `25`. |
+| `page` | integer | no | Results page number Default: `1`. |
+| `query` | string | yes | Search query, BRS expression (e.g. Apple.as.), brand name, or patent/serial number |
+| `record_type` | string | no | Record scope to search (all, patent, or trademark) Default: `all`. |
+| `sort` | string | no | Patent sort order, score desc (relevance, default) or date_publ desc (newest first) |
+
+## USPTO Patent Details API
+
+Extract full patent metadata, abstract, claims, description, classifications, and prior art citations from USPTO PPUBS.
+
+- API page: [https://dataguru.cc/apis/uspto-patent-details/](https://dataguru.cc/apis/uspto-patent-details/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/uspto/patent-details`
+- Price: $0.0015 per successful request ($1.50 per 1,000)
+- Example: [examples/research-public-records/uspto-patent-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/uspto-patent-details)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "uspto-patent-details",
+            target="US-11000000-B2",
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `target` | string | yes | Patent publication number, application number, or PPUBS URL (e.g. US-11000000-B2, 16/568903) |
+
+## USPTO Trademark Details API
+
+Extract full trademark status, owner, goods & services classes, prosecution history, and file-wrapper documents from USPTO TSDR.
+
+- API page: [https://dataguru.cc/apis/uspto-trademark-details/](https://dataguru.cc/apis/uspto-trademark-details/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/uspto/trademark-details`
+- Price: $0.0018 per successful request ($1.80 per 1,000)
+- Example: [examples/research-public-records/uspto-trademark-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/uspto-trademark-details)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "uspto-trademark-details",
+            target="sn88888888",
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `include_documents` | boolean | no | Include trademark file-wrapper document list from TSDR docsview Default: `True`. |
+| `target` | string | yes | Trademark serial number, registration number, or TSDR URL (e.g. sn88888888, rn6865381) |
+
+## WIPO Law Details API
+
+Extract full IP legislation, treaty, or judicial decision metadata and PDF links from WIPO Lex.
+
+- API page: [https://dataguru.cc/apis/wipo-law-details/](https://dataguru.cc/apis/wipo-law-details/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/wipo/law-details`
+- Price: $0.0015 per successful request ($1.50 per 1,000)
+- Example: [examples/research-public-records/wipo-law-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/wipo-law-details)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "wipo-law-details",
+            target="https://www.wipo.int/wipolex/en/legislation/details/11262",
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `record_type` | string | no | Record type when passing a bare ID (legislation, treaty, judgment, or auto) Default: `auto`. |
+| `target` | string | yes | WIPO Lex record ID or full detail URL (e.g. 11262, https://www.wipo.int/wipolex/en/legislation/details/11262) |
+
+## WIPO Trademark & IP Law Search API
+
+Search WIPO Madrid Monitor international trademarks and WIPO Lex IP legislation, treaties, and judgments by keyword or registration number.
+
+- API page: [https://dataguru.cc/apis/wipo-search/](https://dataguru.cc/apis/wipo-search/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/wipo/search`
+- Price: $0.004 per request ($4.00 per 1,000)
+- Example: [examples/research-public-records/wipo-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/wipo-search)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "wipo-search",
+            query="copyright",
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `limit` | integer | no | Maximum results per record type Default: `25`. |
+| `page` | integer | no | Results page number Default: `1`. |
+| `query` | string | yes | Brand name, IRN, Madrid field expression (e.g. BRAND:nike), or legal keyword |
+| `record_type` | string | no | Record scope to search (all, trademark, legislation, treaty, or judgment) Default: `all`. |
+| `sort` | string | no | Madrid Monitor sort order (e.g. score desc) Default: `score desc`. |
+
+## WIPO Trademark Details API
+
+Extract international trademark registration details, designated countries, classes, and real-time transaction history from WIPO Madrid Monitor.
+
+- API page: [https://dataguru.cc/apis/wipo-trademark-details/](https://dataguru.cc/apis/wipo-trademark-details/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/wipo/trademark-details`
+- Price: $0.004 per successful request ($4.00 per 1,000)
+- Example: [examples/research-public-records/wipo-trademark-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/wipo-trademark-details)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "wipo-trademark-details",
+            target="652471",
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `include_history` | boolean | no | Include real-time transaction history from Madrid Monitor Default: `True`. |
+| `target` | string | yes | Madrid International Registration Number (IRN), document ID, or Madrid Monitor URL (e.g. 652471, ROM.0652471) |
+
 ## arXiv Paper Details API
 
 Get an arXiv paper's full record, including abstract, authors, subjects, submission and revision dates, version history, comments, journal reference, DOI, license and PDF, HTML and source links.

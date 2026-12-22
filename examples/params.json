@@ -847,6 +847,23 @@
   "brand": "Seeking Alpha",
   "params": {}
  },
+ "shein-product-details": {
+  "brand": "SHEIN",
+  "chain": {
+   "api": "shein-product-search",
+   "params": {
+    "query": "dress"
+   },
+   "match": "https?://[^\"\\s]*(?:shein\\.com/.*-p-\\d+\\.html)[^\"\\s]*",
+   "param": "product_url"
+  }
+ },
+ "shein-product-search": {
+  "brand": "SHEIN",
+  "params": {
+   "query": "dress"
+  }
+ },
  "shopee-product-details": {
   "brand": "Shopee",
   "params": {
@@ -1030,6 +1047,25 @@
    "query": "react developer"
   }
  },
+ "uspto-patent-details": {
+  "brand": "USPTO",
+  "params": {
+   "target": "US-11000000-B2"
+  }
+ },
+ "uspto-search": {
+  "brand": "USPTO",
+  "params": {
+   "query": "nike",
+   "limit": 10
+  }
+ },
+ "uspto-trademark-details": {
+  "brand": "USPTO",
+  "params": {
+   "target": "sn88888888"
+  }
+ },
  "vrbo-details": {
   "brand": "Vrbo",
   "chain": {
@@ -1082,6 +1118,24 @@
    "query": "blue velvet armchair"
   }
  },
+ "wipo-law-details": {
+  "brand": "WIPO",
+  "params": {
+   "target": "https://www.wipo.int/wipolex/en/legislation/details/11262"
+  }
+ },
+ "wipo-search": {
+  "brand": "WIPO",
+  "params": {
+   "query": "copyright"
+  }
+ },
+ "wipo-trademark-details": {
+  "brand": "WIPO",
+  "params": {
+   "target": "652471"
+  }
+ },
  "x-profile": {
   "brand": "X (Twitter)",
   "params": {
@@ -1114,6 +1168,31 @@
   "brand": "Yahoo Finance",
   "params": {
    "target": "AAPL"
+  }
+ },
+ "yelp-details": {
+  "brand": "Yelp",
+  "chain": {
+   "api": "yelp-search",
+   "params": {
+    "query": "pizza",
+    "location": "New York, NY"
+   },
+   "match": "https?://[^\"\\s]*(?:yelp\\.com/biz/[^?\"]+)[^\"\\s]*",
+   "param": "target"
+  }
+ },
+ "yelp-reviews": {
+  "brand": "Yelp",
+  "params": {
+   "target": "sightglass-coffee-san-francisco-7"
+  }
+ },
+ "yelp-search": {
+  "brand": "Yelp",
+  "params": {
+   "query": "pizza",
+   "location": "New York, NY"
   }
  },
  "youtube-channel": {
