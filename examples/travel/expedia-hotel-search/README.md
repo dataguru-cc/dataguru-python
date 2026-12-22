@@ -32,7 +32,7 @@ See [`example.py`](example.py).
 
 ## Response
 
-Top-level fields: `search_parameters`, `destination`, `heading`, `results_summary`, `total_results`, `returned_results`, `time_taken`, `properties`, plus `_metadata`.
+Top-level fields: `search_parameters`, `destination`, `heading`, `results_summary`, `total_results`, `returned_results`, `properties`, plus `_metadata`.
 The shape below comes from the API's published schema. Values are type placeholders, not real data.
 
 ```json
@@ -55,7 +55,6 @@ The shape below comes from the API's published schema. Values are type placehold
   "results_summary": "string",
   "total_results": 0,
   "returned_results": 0,
-  "time_taken": 0.0,
   "properties": [
     {
       "position": 0,

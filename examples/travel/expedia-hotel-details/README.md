@@ -28,7 +28,7 @@ See [`example.py`](example.py).
 
 ## Response
 
-Top-level fields: `hotel_id`, `name`, `url`, `star_rating`, `address`, `latitude`, `longitude`, `rating`, `tagline`, `description`, `about`, `amenities`, `policies`, `important_information`, `location`, `faqs`, `photo_count`, `photo_categories`, `photos`, `time_taken`, plus `_metadata`.
+Top-level fields: `hotel_id`, `name`, `url`, `star_rating`, `address`, `latitude`, `longitude`, `rating`, `tagline`, `description`, `about`, `amenities`, `policies`, `important_information`, `location`, `faqs`, `photo_count`, `photo_categories`, `photos`, plus `_metadata`.
 The shape below comes from the API's published schema. Values are type placeholders, not real data.
 
 ```json
@@ -114,7 +114,6 @@ The shape below comes from the API's published schema. Values are type placehold
       "description": "string"
     }
   ],
-  "time_taken": 0.0,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
