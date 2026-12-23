@@ -130,7 +130,7 @@ Run a Google web search and get the organic results with titles, links and snipp
 
 - API page: [https://dataguru.cc/apis/google-search/](https://dataguru.cc/apis/google-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/google/search`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0058 per request ($5.80 per 1,000)
 - Example: [examples/search-engine/google-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/search-engine/google-search)
 
 ```python
@@ -170,7 +170,7 @@ Search Google Shopping for products, prices, merchants, ratings, reviews, and st
 
 - API page: [https://dataguru.cc/apis/google-shopping/](https://dataguru.cc/apis/google-shopping/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/google/shopping`
-- Price: $0.005 per successful request ($5.00 per 1,000)
+- Price: $0.015 per request ($15.00 per 1,000)
 - Example: [examples/search-engine/google-shopping](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/search-engine/google-shopping)
 
 ```python

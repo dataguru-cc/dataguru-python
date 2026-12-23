@@ -292,7 +292,7 @@ Scrape comprehensive Zillow home details, Zestimate, price history, property tax
 
 ## Zillow Property Search API
 
-Search homes for sale or rent on Zillow by city, neighborhood, or ZIP code.
+Search homes for sale, for rent or recently sold on Zillow by city, neighborhood, or ZIP code.
 
 - API page: [https://dataguru.cc/apis/zillow-search/](https://dataguru.cc/apis/zillow-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/zillow/search`
@@ -324,7 +324,7 @@ if __name__ == "__main__":
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `listing_type` | string | no | Listing type: sale, rent Default: `sale`. |
+| `listing_type` | string | no | Listing type: sale, rent or sold Default: `sale`. |
 | `query` | string | yes | City, State or ZIP, e.g. Austin, TX |
 
 ## Zillow Real Estate Agents API

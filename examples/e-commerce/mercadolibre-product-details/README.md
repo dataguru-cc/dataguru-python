@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Mercado Libre Product Details API**,
 - API page: https://dataguru.cc/apis/mercadolibre-product-details/
 - Documentation: https://dataguru.cc/documentation/mercadolibre-product-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/mercadolibre/products/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0048 per successful request ($4.80 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

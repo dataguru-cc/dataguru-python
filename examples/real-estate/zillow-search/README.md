@@ -1,6 +1,6 @@
 # Zillow Property Search API: Python example
 
-Search homes for sale or rent on Zillow by city, neighborhood, or ZIP code.
+Search homes for sale, for rent or recently sold on Zillow by city, neighborhood, or ZIP code.
 
 A working Python example for the DataGuru **Zillow Property Search API**, a Zillow scraper API that returns clean JSON. DataGuru runs the scraping, proxies and retries; you send one request.
 
@@ -23,12 +23,12 @@ See [`example.py`](example.py).
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `listing_type` | string | no | Listing type: sale, rent Default: `sale`. |
+| `listing_type` | string | no | Listing type: sale, rent or sold Default: `sale`. |
 | `query` | string | yes | City, State or ZIP, e.g. Austin, TX |
 
 ## Response
 
-Top-level fields: `query`, `url`, `listing_type`, `total_results`, `results`, plus `_metadata`.
+Top-level fields: `query`, `url`, `region`, `listing_type`, `total_results`, `results`, plus `_metadata`.
 The shape below comes from the API's published schema. Values are type placeholders, not real data.
 
 ```json

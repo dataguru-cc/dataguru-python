@@ -4,7 +4,7 @@ Get SHEIN product details including price, brand, images, variants, specificatio
 breadcrumbs from a product URL or goods id.
 
 API page: https://dataguru.cc/apis/shein-product-details/
-Price:    $0.0053 per successful request ($5.30 per 1,000)
+Price:    $0.0017 per successful request ($1.70 per 1,000)
           This example also runs shein-product-search first to find a URL, billed separately.
 
 Run:

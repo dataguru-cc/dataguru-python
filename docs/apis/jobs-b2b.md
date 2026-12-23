@@ -44,7 +44,7 @@ Search Crunchbase by company name or keyword and get matching organizations with
 
 - API page: [https://dataguru.cc/apis/crunchbase-organization-search/](https://dataguru.cc/apis/crunchbase-organization-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/crunchbase/organizations/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0272 per request ($27.20 per 1,000)
 - Example: [examples/jobs-b2b/crunchbase-organization-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/crunchbase-organization-search)
 
 ```python
@@ -117,7 +117,7 @@ Search Fiverr gigs by keyword and get matching services with titles, starting pr
 
 - API page: [https://dataguru.cc/apis/fiverr-gig-search/](https://dataguru.cc/apis/fiverr-gig-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/fiverr/gigs/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0094 per request ($9.40 per 1,000)
 - Example: [examples/jobs-b2b/fiverr-gig-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/fiverr-gig-search)
 
 ```python
@@ -570,7 +570,7 @@ Search PitchBook by company, investor or firm name and get matching profiles wit
 
 - API page: [https://dataguru.cc/apis/pitchbook-profile-search/](https://dataguru.cc/apis/pitchbook-profile-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pitchbook/profiles/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0244 per request ($24.40 per 1,000)
 - Example: [examples/jobs-b2b/pitchbook-profile-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/pitchbook-profile-search)
 
 ```python
@@ -625,7 +625,7 @@ Search Upwork freelancers by skill or keyword and get matching talent with names
 
 - API page: [https://dataguru.cc/apis/upwork-freelancer-search/](https://dataguru.cc/apis/upwork-freelancer-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/upwork/freelancers/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.025 per request ($25.00 per 1,000)
 - Example: [examples/jobs-b2b/upwork-freelancer-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/upwork-freelancer-search)
 
 ```python

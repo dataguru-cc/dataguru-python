@@ -1,7 +1,7 @@
 """eBay Search API example.
 
-Scrape eBay search results including listings, prices, sellers, filters, categories, and
-pagination.
+Scrape eBay search results including listings, prices, conditions, filters, categories, related
+searches, and pagination. Accepts a keyword or an eBay search or category browse URL.
 
 API page: https://dataguru.cc/apis/ebay-search/
 Price:    $0.0013 per successful request ($1.30 per 1,000)

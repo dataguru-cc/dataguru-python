@@ -3,7 +3,7 @@
 Get the current Amazon Best Sellers ranking for a category, with rank, title, price and rating.
 
 API page: https://dataguru.cc/apis/amazon-bestsellers/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.006 per request ($6.00 per 1,000)
 
 Run:
     pip install dataguru-sdk

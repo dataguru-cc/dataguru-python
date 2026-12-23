@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Booking.com Hotel Search API**, a Bo
 - API page: https://dataguru.cc/apis/booking-hotel-search/
 - Documentation: https://dataguru.cc/documentation/booking-hotel-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/booking/hotels/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.012 per request ($12.00 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

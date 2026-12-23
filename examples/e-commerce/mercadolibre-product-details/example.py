@@ -5,7 +5,7 @@ installments, ratings, seller reputation, stock, specifications, variations, ima
 description.
 
 API page: https://dataguru.cc/apis/mercadolibre-product-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0048 per successful request ($4.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

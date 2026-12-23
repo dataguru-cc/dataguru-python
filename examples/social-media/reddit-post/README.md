@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Reddit Post API**, a Reddit scraper 
 - API page: https://dataguru.cc/apis/reddit-post/
 - Documentation: https://dataguru.cc/documentation/reddit-post/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/reddit/post`
-- Price: $0.001 per successful request ($1.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0088 per request ($8.80 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

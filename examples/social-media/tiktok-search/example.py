@@ -3,7 +3,7 @@
 Search TikTok for videos by keyword or hashtag with metrics, music details, and media URLs.
 
 API page: https://dataguru.cc/apis/tiktok-search/
-Price:    $0.0009 per successful request ($0.90 per 1,000)
+Price:    $0.0013 per request ($1.30 per 1,000)
 
 Run:
     pip install dataguru-sdk

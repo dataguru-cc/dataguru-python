@@ -39,29 +39,29 @@ python examples/e-commerce/1688-product-search/example.py
 | API | Price | Example |
 | --- | --- | --- |
 | [1688 Product Details](https://dataguru.cc/apis/1688-product-details/) | $0.0022 | [e-commerce/1688-product-details](e-commerce/1688-product-details/) |
-| [1688 Product Search](https://dataguru.cc/apis/1688-product-search/) | $0.0012 | [e-commerce/1688-product-search](e-commerce/1688-product-search/) |
+| [1688 Product Search](https://dataguru.cc/apis/1688-product-search/) | $0.008 | [e-commerce/1688-product-search](e-commerce/1688-product-search/) |
 | [ASOS Product Details](https://dataguru.cc/apis/asos-product-details/) | $0.0022 | [e-commerce/asos-product-details](e-commerce/asos-product-details/) |
 | [ASOS Product Search](https://dataguru.cc/apis/asos-product-search/) | $0.0012 | [e-commerce/asos-product-search](e-commerce/asos-product-search/) |
 | [AliExpress Product Search](https://dataguru.cc/apis/aliexpress-product-search/) | $0.0018 | [e-commerce/aliexpress-product-search](e-commerce/aliexpress-product-search/) |
 | [Alibaba Product Details](https://dataguru.cc/apis/alibaba-product-details/) | $0.0022 | [e-commerce/alibaba-product-details](e-commerce/alibaba-product-details/) |
 | [Alibaba Product Search](https://dataguru.cc/apis/alibaba-product-search/) | $0.0012 | [e-commerce/alibaba-product-search](e-commerce/alibaba-product-search/) |
 | [Amazon Appstore](https://dataguru.cc/apis/amazon-appstore/) | $0.0012 | [e-commerce/amazon-appstore](e-commerce/amazon-appstore/) |
-| [Amazon Best Sellers](https://dataguru.cc/apis/amazon-bestsellers/) | $0.0012 | [e-commerce/amazon-bestsellers](e-commerce/amazon-bestsellers/) |
-| [Amazon Keyword Search](https://dataguru.cc/apis/amazon-keyword-search/) | $0.0012 | [e-commerce/amazon-keyword-search](e-commerce/amazon-keyword-search/) |
+| [Amazon Best Sellers](https://dataguru.cc/apis/amazon-bestsellers/) | $0.006 | [e-commerce/amazon-bestsellers](e-commerce/amazon-bestsellers/) |
+| [Amazon Keyword Search](https://dataguru.cc/apis/amazon-keyword-search/) | $0.006 | [e-commerce/amazon-keyword-search](e-commerce/amazon-keyword-search/) |
 | [Amazon Product Search](https://dataguru.cc/apis/amazon-products-search/) | $0.0012 | [e-commerce/amazon-products-search](e-commerce/amazon-products-search/) |
 | [Best Buy Product Details](https://dataguru.cc/apis/bestbuy-product-details/) | $0.02 | [e-commerce/bestbuy-product-details](e-commerce/bestbuy-product-details/) |
 | [Costco Product Details](https://dataguru.cc/apis/costco-product-details/) | $0.0032 | [e-commerce/costco-product-details](e-commerce/costco-product-details/) |
 | [Etsy Product Details](https://dataguru.cc/apis/etsy-product-details/) | $0.0032 | [e-commerce/etsy-product-details](e-commerce/etsy-product-details/) |
-| [Etsy Product Search](https://dataguru.cc/apis/etsy-product-search/) | $0.0032 | [e-commerce/etsy-product-search](e-commerce/etsy-product-search/) |
+| [Etsy Product Search](https://dataguru.cc/apis/etsy-product-search/) | $0.015 | [e-commerce/etsy-product-search](e-commerce/etsy-product-search/) |
 | [Flipkart Product Details](https://dataguru.cc/apis/flipkart-product-details/) | $0.0022 | [e-commerce/flipkart-product-details](e-commerce/flipkart-product-details/) |
 | [Flipkart Product Search](https://dataguru.cc/apis/flipkart-product-search/) | $0.0012 | [e-commerce/flipkart-product-search](e-commerce/flipkart-product-search/) |
 | [Home Depot Product Details](https://dataguru.cc/apis/homedepot-product-details/) | $0.0022 | [e-commerce/homedepot-product-details](e-commerce/homedepot-product-details/) |
 | [Home Depot Product Search](https://dataguru.cc/apis/homedepot-product-search/) | $0.0012 | [e-commerce/homedepot-product-search](e-commerce/homedepot-product-search/) |
 | [Lazada Product Details](https://dataguru.cc/apis/lazada-product-details/) | $0.0032 | [e-commerce/lazada-product-details](e-commerce/lazada-product-details/) |
 | [Lazada Product Search](https://dataguru.cc/apis/lazada-product-search/) | $0.0032 | [e-commerce/lazada-product-search](e-commerce/lazada-product-search/) |
-| [Mercado Libre Product Details](https://dataguru.cc/apis/mercadolibre-product-details/) | $0.0022 | [e-commerce/mercadolibre-product-details](e-commerce/mercadolibre-product-details/) |
-| [Mercado Libre Product Search](https://dataguru.cc/apis/mercadolibre-product-search/) | $0.0012 | [e-commerce/mercadolibre-product-search](e-commerce/mercadolibre-product-search/) |
-| [SHEIN Product Details](https://dataguru.cc/apis/shein-product-details/) | $0.0053 | [e-commerce/shein-product-details](e-commerce/shein-product-details/) |
+| [Mercado Libre Product Details](https://dataguru.cc/apis/mercadolibre-product-details/) | $0.0048 | [e-commerce/mercadolibre-product-details](e-commerce/mercadolibre-product-details/) |
+| [Mercado Libre Product Search](https://dataguru.cc/apis/mercadolibre-product-search/) | $0.01 | [e-commerce/mercadolibre-product-search](e-commerce/mercadolibre-product-search/) |
+| [SHEIN Product Details](https://dataguru.cc/apis/shein-product-details/) | $0.0017 | [e-commerce/shein-product-details](e-commerce/shein-product-details/) |
 | [SHEIN Product Search](https://dataguru.cc/apis/shein-product-search/) | $0.005 | [e-commerce/shein-product-search](e-commerce/shein-product-search/) |
 | [Shopee Product Details](https://dataguru.cc/apis/shopee-product-details/) | $0.0022 | [e-commerce/shopee-product-details](e-commerce/shopee-product-details/) |
 | [Target Product Details](https://dataguru.cc/apis/target-product-details/) | $0.0022 | [e-commerce/target-product-details](e-commerce/target-product-details/) |
@@ -102,9 +102,9 @@ python examples/e-commerce/1688-product-search/example.py
 | API | Price | Example |
 | --- | --- | --- |
 | [Crunchbase Organization Details](https://dataguru.cc/apis/crunchbase-organization-details/) | $0.0022 | [jobs-b2b/crunchbase-organization-details](jobs-b2b/crunchbase-organization-details/) |
-| [Crunchbase Organization Search](https://dataguru.cc/apis/crunchbase-organization-search/) | $0.0012 | [jobs-b2b/crunchbase-organization-search](jobs-b2b/crunchbase-organization-search/) |
+| [Crunchbase Organization Search](https://dataguru.cc/apis/crunchbase-organization-search/) | $0.0272 | [jobs-b2b/crunchbase-organization-search](jobs-b2b/crunchbase-organization-search/) |
 | [Fiverr Gig Details](https://dataguru.cc/apis/fiverr-gig-details/) | $0.0022 | [jobs-b2b/fiverr-gig-details](jobs-b2b/fiverr-gig-details/) |
-| [Fiverr Gig Search](https://dataguru.cc/apis/fiverr-gig-search/) | $0.0012 | [jobs-b2b/fiverr-gig-search](jobs-b2b/fiverr-gig-search/) |
+| [Fiverr Gig Search](https://dataguru.cc/apis/fiverr-gig-search/) | $0.0094 | [jobs-b2b/fiverr-gig-search](jobs-b2b/fiverr-gig-search/) |
 | [Glassdoor Company Interviews](https://dataguru.cc/apis/glassdoor-company-interviews/) | $0.0022 | [jobs-b2b/glassdoor-company-interviews](jobs-b2b/glassdoor-company-interviews/) |
 | [Glassdoor Company Reviews](https://dataguru.cc/apis/glassdoor-company-reviews/) | $0.0022 | [jobs-b2b/glassdoor-company-reviews](jobs-b2b/glassdoor-company-reviews/) |
 | [Glassdoor Company Salaries](https://dataguru.cc/apis/glassdoor-company-salaries/) | $0.0022 | [jobs-b2b/glassdoor-company-salaries](jobs-b2b/glassdoor-company-salaries/) |
@@ -117,9 +117,9 @@ python examples/e-commerce/1688-product-search/example.py
 | [PitchBook Latest News](https://dataguru.cc/apis/pitchbook-news-latest/) | $0.0012 | [jobs-b2b/pitchbook-news-latest](jobs-b2b/pitchbook-news-latest/) |
 | [PitchBook News Article Details](https://dataguru.cc/apis/pitchbook-news-details/) | $0.0022 | [jobs-b2b/pitchbook-news-details](jobs-b2b/pitchbook-news-details/) |
 | [PitchBook Profile Details](https://dataguru.cc/apis/pitchbook-profile-details/) | $0.0022 | [jobs-b2b/pitchbook-profile-details](jobs-b2b/pitchbook-profile-details/) |
-| [PitchBook Profile Search](https://dataguru.cc/apis/pitchbook-profile-search/) | $0.0012 | [jobs-b2b/pitchbook-profile-search](jobs-b2b/pitchbook-profile-search/) |
+| [PitchBook Profile Search](https://dataguru.cc/apis/pitchbook-profile-search/) | $0.0244 | [jobs-b2b/pitchbook-profile-search](jobs-b2b/pitchbook-profile-search/) |
 | [Upwork Freelancer Details](https://dataguru.cc/apis/upwork-freelancer-details/) | $0.0022 | [jobs-b2b/upwork-freelancer-details](jobs-b2b/upwork-freelancer-details/) |
-| [Upwork Freelancer Search](https://dataguru.cc/apis/upwork-freelancer-search/) | $0.0012 | [jobs-b2b/upwork-freelancer-search](jobs-b2b/upwork-freelancer-search/) |
+| [Upwork Freelancer Search](https://dataguru.cc/apis/upwork-freelancer-search/) | $0.025 | [jobs-b2b/upwork-freelancer-search](jobs-b2b/upwork-freelancer-search/) |
 | [ZoomInfo Company Search](https://dataguru.cc/apis/zoominfo-company-search/) | $0.0012 | [jobs-b2b/zoominfo-company-search](jobs-b2b/zoominfo-company-search/) |
 
 ## Legal
@@ -169,9 +169,9 @@ python examples/e-commerce/1688-product-search/example.py
 | [PACER Docket Search](https://dataguru.cc/apis/pacer-docket-search/) | $0.0012 | [research-public-records/pacer-docket-search](research-public-records/pacer-docket-search/) |
 | [PubMed Article Details](https://dataguru.cc/apis/pubmed-article-details/) | $0.0022 | [research-public-records/pubmed-article-details](research-public-records/pubmed-article-details/) |
 | [PubMed Article Search](https://dataguru.cc/apis/pubmed-article-search/) | $0.0012 | [research-public-records/pubmed-article-search](research-public-records/pubmed-article-search/) |
-| [USPTO Patent & Trademark Search](https://dataguru.cc/apis/uspto-search/) | $0.0126 | [research-public-records/uspto-search](research-public-records/uspto-search/) |
+| [USPTO Patent & Trademark Search](https://dataguru.cc/apis/uspto-search/) | $0.0066 | [research-public-records/uspto-search](research-public-records/uspto-search/) |
 | [USPTO Patent Details](https://dataguru.cc/apis/uspto-patent-details/) | $0.0015 | [research-public-records/uspto-patent-details](research-public-records/uspto-patent-details/) |
-| [USPTO Trademark Details](https://dataguru.cc/apis/uspto-trademark-details/) | $0.0018 | [research-public-records/uspto-trademark-details](research-public-records/uspto-trademark-details/) |
+| [USPTO Trademark Details](https://dataguru.cc/apis/uspto-trademark-details/) | $0.0015 | [research-public-records/uspto-trademark-details](research-public-records/uspto-trademark-details/) |
 | [WIPO Law Details](https://dataguru.cc/apis/wipo-law-details/) | $0.0015 | [research-public-records/wipo-law-details](research-public-records/wipo-law-details/) |
 | [WIPO Trademark & IP Law Search](https://dataguru.cc/apis/wipo-search/) | $0.004 | [research-public-records/wipo-search](research-public-records/wipo-search/) |
 | [WIPO Trademark Details](https://dataguru.cc/apis/wipo-trademark-details/) | $0.004 | [research-public-records/wipo-trademark-details](research-public-records/wipo-trademark-details/) |
@@ -185,8 +185,8 @@ python examples/e-commerce/1688-product-search/example.py
 | [Brave Web Search](https://dataguru.cc/apis/brave-web-search/) | $0.0022 | [search-engine/brave-web-search](search-engine/brave-web-search/) |
 | [Google Images](https://dataguru.cc/apis/google-images/) | $0.005 | [search-engine/google-images](search-engine/google-images/) |
 | [Google News](https://dataguru.cc/apis/google-news/) | $0.005 | [search-engine/google-news](search-engine/google-news/) |
-| [Google Search](https://dataguru.cc/apis/google-search/) | $0.0022 | [search-engine/google-search](search-engine/google-search/) |
-| [Google Shopping](https://dataguru.cc/apis/google-shopping/) | $0.005 | [search-engine/google-shopping](search-engine/google-shopping/) |
+| [Google Search](https://dataguru.cc/apis/google-search/) | $0.0058 | [search-engine/google-search](search-engine/google-search/) |
+| [Google Shopping](https://dataguru.cc/apis/google-shopping/) | $0.015 | [search-engine/google-shopping](search-engine/google-shopping/) |
 
 ## Social Media
 
@@ -201,15 +201,15 @@ python examples/e-commerce/1688-product-search/example.py
 | [Kick Stream Details](https://dataguru.cc/apis/kick-stream/) | $0.0022 | [social-media/kick-stream](social-media/kick-stream/) |
 | [Kick Streamer Profile](https://dataguru.cc/apis/kick-profile/) | $0.0022 | [social-media/kick-profile](social-media/kick-profile/) |
 | [Reddit Comments](https://dataguru.cc/apis/reddit-comments/) | $0.001 | [social-media/reddit-comments](social-media/reddit-comments/) |
-| [Reddit Post](https://dataguru.cc/apis/reddit-post/) | $0.001 | [social-media/reddit-post](social-media/reddit-post/) |
+| [Reddit Post](https://dataguru.cc/apis/reddit-post/) | $0.0088 | [social-media/reddit-post](social-media/reddit-post/) |
 | [TikTok Post](https://dataguru.cc/apis/tiktok-post/) | $0.0009 | [social-media/tiktok-post](social-media/tiktok-post/) |
 | [TikTok Profile](https://dataguru.cc/apis/tiktok-profile/) | $0.0009 | [social-media/tiktok-profile](social-media/tiktok-profile/) |
-| [TikTok Search](https://dataguru.cc/apis/tiktok-search/) | $0.0009 | [social-media/tiktok-search](social-media/tiktok-search/) |
+| [TikTok Search](https://dataguru.cc/apis/tiktok-search/) | $0.0013 | [social-media/tiktok-search](social-media/tiktok-search/) |
 | [Twitch Channel Profile](https://dataguru.cc/apis/twitch-profile/) | $0.0022 | [social-media/twitch-profile](social-media/twitch-profile/) |
 | [Twitch Game Category](https://dataguru.cc/apis/twitch-category/) | $0.0012 | [social-media/twitch-category](social-media/twitch-category/) |
 | [Twitch Live Stream](https://dataguru.cc/apis/twitch-stream/) | $0.0022 | [social-media/twitch-stream](social-media/twitch-stream/) |
 | [X (Twitter) Profile](https://dataguru.cc/apis/x-profile/) | $0.0025 | [social-media/x-profile](social-media/x-profile/) |
-| [X (Twitter) Search](https://dataguru.cc/apis/x-search/) | $0.001 | [social-media/x-search](social-media/x-search/) |
+| [X (Twitter) Search](https://dataguru.cc/apis/x-search/) | $0.0028 | [social-media/x-search](social-media/x-search/) |
 | [X (Twitter) Trends](https://dataguru.cc/apis/x-trends/) | $0.003 | [social-media/x-trends](social-media/x-trends/) |
 | [YouTube Channel Details](https://dataguru.cc/apis/youtube-channel/) | $0.0022 | [social-media/youtube-channel](social-media/youtube-channel/) |
 | [YouTube Video Comments](https://dataguru.cc/apis/youtube-comments/) | $0.0012 | [social-media/youtube-comments](social-media/youtube-comments/) |
@@ -224,11 +224,11 @@ python examples/e-commerce/1688-product-search/example.py
 | [Airbnb Property Details](https://dataguru.cc/apis/airbnb-details/) | $0.02 | [travel/airbnb-details](travel/airbnb-details/) |
 | [Airbnb Search](https://dataguru.cc/apis/airbnb-search/) | $0.0012 | [travel/airbnb-search](travel/airbnb-search/) |
 | [Booking.com Hotel Details](https://dataguru.cc/apis/booking-hotel-details/) | $0.0022 | [travel/booking-hotel-details](travel/booking-hotel-details/) |
-| [Booking.com Hotel Search](https://dataguru.cc/apis/booking-hotel-search/) | $0.0012 | [travel/booking-hotel-search](travel/booking-hotel-search/) |
+| [Booking.com Hotel Search](https://dataguru.cc/apis/booking-hotel-search/) | $0.012 | [travel/booking-hotel-search](travel/booking-hotel-search/) |
 | [DoorDash Restaurant Details](https://dataguru.cc/apis/doordash-restaurant-details/) | $0.0022 | [travel/doordash-restaurant-details](travel/doordash-restaurant-details/) |
 | [DoorDash Restaurant Search](https://dataguru.cc/apis/doordash-restaurant-search/) | $0.0012 | [travel/doordash-restaurant-search](travel/doordash-restaurant-search/) |
 | [Expedia Hotel Details](https://dataguru.cc/apis/expedia-hotel-details/) | $0.0022 | [travel/expedia-hotel-details](travel/expedia-hotel-details/) |
-| [Expedia Hotel Search](https://dataguru.cc/apis/expedia-hotel-search/) | $0.02 | [travel/expedia-hotel-search](travel/expedia-hotel-search/) |
+| [Expedia Hotel Search](https://dataguru.cc/apis/expedia-hotel-search/) | $0.01 | [travel/expedia-hotel-search](travel/expedia-hotel-search/) |
 | [Google Flights Details](https://dataguru.cc/apis/google-flights-details/) | $0.0022 | [travel/google-flights-details](travel/google-flights-details/) |
 | [Google Flights Search](https://dataguru.cc/apis/google-flights-search/) | $0.0012 | [travel/google-flights-search](travel/google-flights-search/) |
 | [Grubhub Restaurant Details](https://dataguru.cc/apis/grubhub-restaurant-details/) | $0.0022 | [travel/grubhub-restaurant-details](travel/grubhub-restaurant-details/) |
@@ -256,5 +256,5 @@ python examples/e-commerce/1688-product-search/example.py
 | [Vrbo Property Details](https://dataguru.cc/apis/vrbo-details/) | $0.0022 | [travel/vrbo-details](travel/vrbo-details/) |
 | [Vrbo Vacation Rentals Search](https://dataguru.cc/apis/vrbo-search/) | $0.0012 | [travel/vrbo-search](travel/vrbo-search/) |
 | [Yelp Business & Restaurant Details](https://dataguru.cc/apis/yelp-details/) | $0.0015 | [travel/yelp-details](travel/yelp-details/) |
-| [Yelp Business Search](https://dataguru.cc/apis/yelp-search/) | $0.014 | [travel/yelp-search](travel/yelp-search/) |
+| [Yelp Business Search](https://dataguru.cc/apis/yelp-search/) | $0.012 | [travel/yelp-search](travel/yelp-search/) |
 | [Yelp Reviews & Owner Replies](https://dataguru.cc/apis/yelp-reviews/) | $0.005 | [travel/yelp-reviews](travel/yelp-reviews/) |

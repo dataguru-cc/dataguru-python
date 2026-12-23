@@ -3,7 +3,7 @@
 Search X (Twitter) posts and accounts by keyword or query.
 
 API page: https://dataguru.cc/apis/x-search/
-Price:    $0.001 per successful request ($1.00 per 1,000)
+Price:    $0.0028 per request ($2.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

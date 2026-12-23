@@ -1,6 +1,6 @@
 """Zillow Property Search API example.
 
-Search homes for sale or rent on Zillow by city, neighborhood, or ZIP code.
+Search homes for sale, for rent or recently sold on Zillow by city, neighborhood, or ZIP code.
 
 API page: https://dataguru.cc/apis/zillow-search/
 Price:    $0.0012 per successful request ($1.20 per 1,000)

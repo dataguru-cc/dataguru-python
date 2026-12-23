@@ -4,7 +4,7 @@ Search 1688.com wholesale offers by keyword and get products with wholesale pric
 transaction volumes, repeat purchase rates, seller locations, and trust badges.
 
 API page: https://dataguru.cc/apis/1688-product-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.008 per request ($8.00 per 1,000)
 
 Run:
     pip install dataguru-sdk

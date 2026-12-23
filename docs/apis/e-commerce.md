@@ -45,7 +45,7 @@ Search 1688.com wholesale offers by keyword and get products with wholesale pric
 
 - API page: [https://dataguru.cc/apis/1688-product-search/](https://dataguru.cc/apis/1688-product-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/1688/products/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.008 per request ($8.00 per 1,000)
 - Example: [examples/e-commerce/1688-product-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/1688-product-search)
 
 ```python
@@ -309,7 +309,7 @@ Get the current Amazon Best Sellers ranking for a category, with rank, title, pr
 
 - API page: [https://dataguru.cc/apis/amazon-bestsellers/](https://dataguru.cc/apis/amazon-bestsellers/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/amazon/bestsellers`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.006 per request ($6.00 per 1,000)
 - Example: [examples/e-commerce/amazon-bestsellers](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/amazon-bestsellers)
 
 ```python
@@ -347,7 +347,7 @@ Search Amazon by keyword and get matching products with titles, prices, ratings 
 
 - API page: [https://dataguru.cc/apis/amazon-keyword-search/](https://dataguru.cc/apis/amazon-keyword-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/amazon/keyword-search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.006 per request ($6.00 per 1,000)
 - Example: [examples/e-commerce/amazon-keyword-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/amazon-keyword-search)
 
 ```python
@@ -532,7 +532,7 @@ Search Etsy by keyword and get matching listings with titles, prices and discoun
 
 - API page: [https://dataguru.cc/apis/etsy-product-search/](https://dataguru.cc/apis/etsy-product-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/etsy/products/search`
-- Price: $0.0032 per successful request ($3.20 per 1,000)
+- Price: $0.015 per request ($15.00 per 1,000)
 - Example: [examples/e-commerce/etsy-product-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/etsy-product-search)
 
 ```python
@@ -792,7 +792,7 @@ Get product details from a Mercado Libre product URL, including price and discou
 
 - API page: [https://dataguru.cc/apis/mercadolibre-product-details/](https://dataguru.cc/apis/mercadolibre-product-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/mercadolibre/products/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0048 per successful request ($4.80 per 1,000)
 - Example: [examples/e-commerce/mercadolibre-product-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/mercadolibre-product-details)
 
 ```python
@@ -828,7 +828,7 @@ Search Mercado Libre by keyword in a Latin American country and get matching lis
 
 - API page: [https://dataguru.cc/apis/mercadolibre-product-search/](https://dataguru.cc/apis/mercadolibre-product-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/mercadolibre/products/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.01 per request ($10.00 per 1,000)
 - Example: [examples/e-commerce/mercadolibre-product-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/mercadolibre-product-search)
 
 ```python
@@ -856,7 +856,7 @@ if __name__ == "__main__":
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `limit` | integer | no | Maximum number of search results to return (up to 50). Default: `24`. |
+| `limit` | integer | no | Maximum number of search results to return (1-50). Default: `24`. |
 | `location` | string | no | Two-letter code of the Mercado Libre country site to search (default AR). One of AR, MX, BR, CO, CL, PE, UY, EC. |
 | `query` | string | yes | Search keywords, e.g. "iphone" |
 
@@ -866,7 +866,7 @@ Get SHEIN product details including price, brand, images, variants, specificatio
 
 - API page: [https://dataguru.cc/apis/shein-product-details/](https://dataguru.cc/apis/shein-product-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/shein/products/details`
-- Price: $0.0053 per successful request ($5.30 per 1,000)
+- Price: $0.0017 per successful request ($1.70 per 1,000)
 - Example: [examples/e-commerce/shein-product-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/shein-product-details)
 
 ```python
@@ -1231,12 +1231,12 @@ Scrape eBay product details, price, condition, seller feedback, specifications, 
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `location` | string | no | Two-letter country code to localise results (e.g. US). Default: `US`. |
+| `location` | string | no | Two-letter country code to localise results (e.g. US, SG). UK is accepted and mapped to GB. Default: `US`. |
 | `product_url` | string | yes | Full eBay Product URL or Item ID (e.g. 168130314813 or https://www.ebay.com/itm/168130314813). |
 
 ## eBay Search API
 
-Scrape eBay search results including listings, prices, sellers, filters, categories, and pagination.
+Scrape eBay search results including listings, prices, conditions, filters, categories, related searches, and pagination. Accepts a keyword or an eBay search or category browse URL.
 
 - API page: [https://dataguru.cc/apis/ebay-search/](https://dataguru.cc/apis/ebay-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/ebay/search`
@@ -1268,5 +1268,6 @@ if __name__ == "__main__":
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `location` | string | no | Two-letter country code to localise results (e.g. US). Default: `US`. |
-| `query` | string | yes | Search query or full eBay search URL (e.g. 'macbook pro' or 'https://www.ebay.com/sch/i.html?_nkw=macbook+pro'). |
+| `limit` | integer | no | Maximum number of listings to return (1-60). One eBay results page holds up to 60. Default: `60`. |
+| `location` | string | no | Two-letter country code to localise results (e.g. US, SG). UK is accepted and mapped to GB. Default: `US`. |
+| `query` | string | yes | Search query or full eBay search/browse URL (e.g. 'macbook pro' or 'https://www.ebay.com/b/...'). |

@@ -165,7 +165,7 @@ Search Booking.com for a destination and stay dates and get matching properties 
 
 - API page: [https://dataguru.cc/apis/booking-hotel-search/](https://dataguru.cc/apis/booking-hotel-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/booking/hotels/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.012 per request ($12.00 per 1,000)
 - Example: [examples/travel/booking-hotel-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/booking-hotel-search)
 
 ```python
@@ -321,7 +321,7 @@ Search Expedia for a destination and stay dates and get matching properties with
 
 - API page: [https://dataguru.cc/apis/expedia-hotel-search/](https://dataguru.cc/apis/expedia-hotel-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/expedia/hotels/search`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.01 per request ($10.00 per 1,000)
 - Example: [examples/travel/expedia-hotel-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/expedia-hotel-search)
 
 ```python
@@ -1290,7 +1290,7 @@ Search local businesses and restaurants on Yelp by keyword and location, extract
 
 - API page: [https://dataguru.cc/apis/yelp-search/](https://dataguru.cc/apis/yelp-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yelp/search`
-- Price: $0.014 per successful request ($14.00 per 1,000)
+- Price: $0.012 per successful request ($12.00 per 1,000)
 - Example: [examples/travel/yelp-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/yelp-search)
 
 ```python

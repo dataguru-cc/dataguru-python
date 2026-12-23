@@ -332,7 +332,7 @@ Scrape Reddit posts, subreddits, user profiles and listing pages with metrics, f
 
 - API page: [https://dataguru.cc/apis/reddit-post/](https://dataguru.cc/apis/reddit-post/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/reddit/post`
-- Price: $0.001 per successful request ($1.00 per 1,000)
+- Price: $0.0088 per request ($8.80 per 1,000)
 - Example: [examples/social-media/reddit-post](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/reddit-post)
 
 ```python
@@ -441,7 +441,7 @@ Search TikTok for videos by keyword or hashtag with metrics, music details, and 
 
 - API page: [https://dataguru.cc/apis/tiktok-search/](https://dataguru.cc/apis/tiktok-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tiktok/search`
-- Price: $0.0009 per successful request ($0.90 per 1,000)
+- Price: $0.0013 per request ($1.30 per 1,000)
 - Example: [examples/social-media/tiktok-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/tiktok-search)
 
 ```python
@@ -619,7 +619,7 @@ Search X (Twitter) posts and accounts by keyword or query.
 
 - API page: [https://dataguru.cc/apis/x-search/](https://dataguru.cc/apis/x-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/x/search`
-- Price: $0.001 per successful request ($1.00 per 1,000)
+- Price: $0.0028 per request ($2.80 per 1,000)
 - Example: [examples/social-media/x-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/x-search)
 
 ```python

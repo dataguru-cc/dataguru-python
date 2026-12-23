@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Mercado Libre Product Search API**, 
 - API page: https://dataguru.cc/apis/mercadolibre-product-search/
 - Documentation: https://dataguru.cc/documentation/mercadolibre-product-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/mercadolibre/products/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.01 per request ($10.00 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 
@@ -23,7 +23,7 @@ See [`example.py`](example.py).
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `limit` | integer | no | Maximum number of search results to return (up to 50). Default: `24`. |
+| `limit` | integer | no | Maximum number of search results to return (1-50). Default: `24`. |
 | `location` | string | no | Two-letter code of the Mercado Libre country site to search (default AR). One of AR, MX, BR, CO, CL, PE, UY, EC. |
 | `query` | string | yes | Search keywords, e.g. "iphone" |
 

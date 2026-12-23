@@ -1,6 +1,6 @@
 # eBay Search API: Python example
 
-Scrape eBay search results including listings, prices, sellers, filters, categories, and pagination.
+Scrape eBay search results including listings, prices, conditions, filters, categories, related searches, and pagination. Accepts a keyword or an eBay search or category browse URL.
 
 A working Python example for the DataGuru **eBay Search API**, a eBay scraper API that returns clean JSON. DataGuru runs the scraping, proxies and retries; you send one request.
 
@@ -23,12 +23,13 @@ See [`example.py`](example.py).
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `location` | string | no | Two-letter country code to localise results (e.g. US). Default: `US`. |
-| `query` | string | yes | Search query or full eBay search URL (e.g. 'macbook pro' or 'https://www.ebay.com/sch/i.html?_nkw=macbook+pro'). |
+| `limit` | integer | no | Maximum number of listings to return (1-60). One eBay results page holds up to 60. Default: `60`. |
+| `location` | string | no | Two-letter country code to localise results (e.g. US, SG). UK is accepted and mapped to GB. Default: `US`. |
+| `query` | string | yes | Search query or full eBay search/browse URL (e.g. 'macbook pro' or 'https://www.ebay.com/b/...'). |
 
 ## Response
 
-Top-level fields: `search_metadata`, `search_information`, `search_results`, `popular_filters`, `categories`, `related_searches`, `inline_results`, `pagination`, plus `_metadata`.
+Top-level fields: `error`, `search_metadata`, `search_information`, `search_results`, `popular_filters`, `categories`, `related_searches`, `inline_results`, `pagination`, plus `_metadata`.
 The shape below comes from the API's published schema. Values are type placeholders, not real data.
 
 ```json

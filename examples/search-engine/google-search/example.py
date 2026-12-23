@@ -3,7 +3,7 @@
 Run a Google web search and get the organic results with titles, links and snippets.
 
 API page: https://dataguru.cc/apis/google-search/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0058 per request ($5.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

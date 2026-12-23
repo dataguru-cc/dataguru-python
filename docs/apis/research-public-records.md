@@ -535,7 +535,7 @@ Search USPTO patents (PPUBS) and/or trademark records (TTABVUE/TSDR raw HTML) by
 
 - API page: [https://dataguru.cc/apis/uspto-search/](https://dataguru.cc/apis/uspto-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/uspto/search`
-- Price: $0.0126 per request ($12.60 per 1,000)
+- Price: $0.0066 per request ($6.60 per 1,000)
 - Example: [examples/research-public-records/uspto-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/uspto-search)
 
 ```python
@@ -612,7 +612,7 @@ Extract full trademark status, owner, goods & services classes, prosecution hist
 
 - API page: [https://dataguru.cc/apis/uspto-trademark-details/](https://dataguru.cc/apis/uspto-trademark-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/uspto/trademark-details`
-- Price: $0.0018 per successful request ($1.80 per 1,000)
+- Price: $0.0015 per successful request ($1.50 per 1,000)
 - Example: [examples/research-public-records/uspto-trademark-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/uspto-trademark-details)
 
 ```python

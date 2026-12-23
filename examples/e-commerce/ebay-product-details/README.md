@@ -25,12 +25,12 @@ See [`example.py`](example.py).
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `location` | string | no | Two-letter country code to localise results (e.g. US). Default: `US`. |
+| `location` | string | no | Two-letter country code to localise results (e.g. US, SG). UK is accepted and mapped to GB. Default: `US`. |
 | `product_url` | string | yes | Full eBay Product URL or Item ID (e.g. 168130314813 or https://www.ebay.com/itm/168130314813). |
 
 ## Response
 
-Top-level fields: `title`, `itemId`, `product_category`, `seller`, `likes`, `price`, `extracted_price`, `listing_lifecycle`, `condition`, `condition_snippet`, `is_buy_it_now`, `buy_it_now_link`, `availability`, `main_image`, `images`, `shipping_details`, `return_details`, `payment_methods`, `extensions`, `specifications`, `upc`, `item_description_from_seller`, `product`, `about_seller`, `sections`, `sold_out`, plus `_metadata`.
+Top-level fields: `error`, `itemId`, `product_url`, `product_results`, plus `_metadata`.
 The shape below comes from the API's published schema. Values are type placeholders, not real data.
 
 ```json

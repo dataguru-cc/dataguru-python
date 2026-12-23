@@ -4,7 +4,7 @@ Search USPTO patents (PPUBS) and/or trademark records (TTABVUE/TSDR raw HTML) by
 or serial/patent number.
 
 API page: https://dataguru.cc/apis/uspto-search/
-Price:    $0.0126 per request ($12.60 per 1,000)
+Price:    $0.0066 per request ($6.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

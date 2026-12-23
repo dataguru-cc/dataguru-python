@@ -4,7 +4,7 @@ Search Etsy by keyword and get matching listings with titles, prices and discoun
 and ratings, badges, free-shipping flags and images.
 
 API page: https://dataguru.cc/apis/etsy-product-search/
-Price:    $0.0032 per successful request ($3.20 per 1,000)
+Price:    $0.015 per request ($15.00 per 1,000)
 
 Run:
     pip install dataguru-sdk

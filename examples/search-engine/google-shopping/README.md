@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Google Shopping API**, a Google Shop
 - API page: https://dataguru.cc/apis/google-shopping/
 - Documentation: https://dataguru.cc/documentation/google-shopping/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/google/shopping`
-- Price: $0.005 per successful request ($5.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.015 per request ($15.00 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

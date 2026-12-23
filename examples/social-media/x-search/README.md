@@ -7,7 +7,7 @@ A working Python example for the DataGuru **X (Twitter) Search API**, a X (Twitt
 - API page: https://dataguru.cc/apis/x-search/
 - Documentation: https://dataguru.cc/documentation/x-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/x/search`
-- Price: $0.001 per successful request ($1.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0028 per request ($2.80 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

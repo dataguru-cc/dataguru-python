@@ -4,7 +4,7 @@ Search PitchBook by company, investor or firm name and get matching profiles wit
 PitchBook ID, profile URL and logo.
 
 API page: https://dataguru.cc/apis/pitchbook-profile-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0244 per request ($24.40 per 1,000)
 
 Run:
     pip install dataguru-sdk
