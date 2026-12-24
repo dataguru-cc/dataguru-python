@@ -4,7 +4,7 @@ Scrape eBay search results including listings, prices, conditions, filters, cate
 searches, and pagination. Accepts a keyword or an eBay search or category browse URL.
 
 API page: https://dataguru.cc/apis/ebay-search/
-Price:    $0.0013 per successful request ($1.30 per 1,000)
+Price:    $0.035 per request ($35.00 per 1,000)
 
 Run:
     pip install dataguru-sdk

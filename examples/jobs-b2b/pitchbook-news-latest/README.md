@@ -7,7 +7,7 @@ A working Python example for the DataGuru **PitchBook Latest News API**, a Pitch
 - API page: https://dataguru.cc/apis/pitchbook-news-latest/
 - Documentation: https://dataguru.cc/documentation/pitchbook-news-latest/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pitchbook/news/latest`
-- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0088 per request ($8.80 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

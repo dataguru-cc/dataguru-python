@@ -464,7 +464,7 @@ Get the latest PitchBook news articles and research reports on venture capital, 
 
 - API page: [https://dataguru.cc/apis/pitchbook-news-latest/](https://dataguru.cc/apis/pitchbook-news-latest/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pitchbook/news/latest`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0088 per request ($8.80 per 1,000)
 - Example: [examples/jobs-b2b/pitchbook-news-latest](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/pitchbook-news-latest)
 
 ```python
@@ -498,7 +498,7 @@ Get a PitchBook news article or report page from its URL, including headline, su
 
 - API page: [https://dataguru.cc/apis/pitchbook-news-details/](https://dataguru.cc/apis/pitchbook-news-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pitchbook/news/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0027 per successful request ($2.70 per 1,000)
 - Example: [examples/jobs-b2b/pitchbook-news-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/pitchbook-news-details)
 
 ```python
@@ -534,7 +534,7 @@ Get a company, investor or fund profile from its PitchBook profile URL, includin
 
 - API page: [https://dataguru.cc/apis/pitchbook-profile-details/](https://dataguru.cc/apis/pitchbook-profile-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pitchbook/profiles/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.005 per successful request ($5.00 per 1,000)
 - Example: [examples/jobs-b2b/pitchbook-profile-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/pitchbook-profile-details)
 
 ```python

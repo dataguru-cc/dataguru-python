@@ -4,7 +4,7 @@ Scrape eBay product details, price, condition, seller feedback, specifications, 
 return policies.
 
 API page: https://dataguru.cc/apis/ebay-product-details/
-Price:    $0.0013 per successful request ($1.30 per 1,000)
+Price:    $0.0044 per successful request ($4.40 per 1,000)
           This example also runs ebay-search first to find a URL, billed separately.
 
 Run:

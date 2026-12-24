@@ -8,7 +8,7 @@ Get maximum detailed wholesale product data from a 1688.com offer URL including 
 
 - API page: [https://dataguru.cc/apis/1688-product-details/](https://dataguru.cc/apis/1688-product-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/1688/products/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0025 per successful request ($2.50 per 1,000)
 - Example: [examples/e-commerce/1688-product-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/1688-product-details)
 
 ```python
@@ -41,11 +41,11 @@ if __name__ == "__main__":
 
 ## 1688 Product Search API
 
-Search 1688.com wholesale offers by keyword and get products with wholesale prices, MOQ, transaction volumes, repeat purchase rates, seller locations, and trust badges.
+Search 1688.com wholesale offers by keyword and get products with wholesale prices, transaction volumes, repeat purchase rates, seller locations, and trust badges.
 
 - API page: [https://dataguru.cc/apis/1688-product-search/](https://dataguru.cc/apis/1688-product-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/1688/products/search`
-- Price: $0.008 per request ($8.00 per 1,000)
+- Price: $0.0027 per request ($2.70 per 1,000)
 - Example: [examples/e-commerce/1688-product-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/1688-product-search)
 
 ```python
@@ -1222,7 +1222,7 @@ Scrape eBay product details, price, condition, seller feedback, specifications, 
 
 - API page: [https://dataguru.cc/apis/ebay-product-details/](https://dataguru.cc/apis/ebay-product-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/ebay/products/details`
-- Price: $0.0013 per successful request ($1.30 per 1,000)
+- Price: $0.0044 per successful request ($4.40 per 1,000)
 - Example: [examples/e-commerce/ebay-product-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/ebay-product-details)
 
 ```python
@@ -1240,7 +1240,7 @@ Scrape eBay search results including listings, prices, conditions, filters, cate
 
 - API page: [https://dataguru.cc/apis/ebay-search/](https://dataguru.cc/apis/ebay-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/ebay/search`
-- Price: $0.0013 per successful request ($1.30 per 1,000)
+- Price: $0.035 per request ($35.00 per 1,000)
 - Example: [examples/e-commerce/ebay-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/ebay-search)
 
 ```python

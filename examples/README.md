@@ -38,8 +38,8 @@ python examples/e-commerce/1688-product-search/example.py
 
 | API | Price | Example |
 | --- | --- | --- |
-| [1688 Product Details](https://dataguru.cc/apis/1688-product-details/) | $0.0022 | [e-commerce/1688-product-details](e-commerce/1688-product-details/) |
-| [1688 Product Search](https://dataguru.cc/apis/1688-product-search/) | $0.008 | [e-commerce/1688-product-search](e-commerce/1688-product-search/) |
+| [1688 Product Details](https://dataguru.cc/apis/1688-product-details/) | $0.0025 | [e-commerce/1688-product-details](e-commerce/1688-product-details/) |
+| [1688 Product Search](https://dataguru.cc/apis/1688-product-search/) | $0.0027 | [e-commerce/1688-product-search](e-commerce/1688-product-search/) |
 | [ASOS Product Details](https://dataguru.cc/apis/asos-product-details/) | $0.0022 | [e-commerce/asos-product-details](e-commerce/asos-product-details/) |
 | [ASOS Product Search](https://dataguru.cc/apis/asos-product-search/) | $0.0012 | [e-commerce/asos-product-search](e-commerce/asos-product-search/) |
 | [AliExpress Product Search](https://dataguru.cc/apis/aliexpress-product-search/) | $0.0018 | [e-commerce/aliexpress-product-search](e-commerce/aliexpress-product-search/) |
@@ -71,8 +71,8 @@ python examples/e-commerce/1688-product-search/example.py
 | [Walmart Search](https://dataguru.cc/apis/walmart-search/) | $0.0018 | [e-commerce/walmart-search](e-commerce/walmart-search/) |
 | [Wayfair Product Details](https://dataguru.cc/apis/wayfair-product-details/) | $0.0032 | [e-commerce/wayfair-product-details](e-commerce/wayfair-product-details/) |
 | [Wayfair Product Search](https://dataguru.cc/apis/wayfair-product-search/) | $0.0032 | [e-commerce/wayfair-product-search](e-commerce/wayfair-product-search/) |
-| [eBay Product Details](https://dataguru.cc/apis/ebay-product-details/) | $0.0013 | [e-commerce/ebay-product-details](e-commerce/ebay-product-details/) |
-| [eBay Search](https://dataguru.cc/apis/ebay-search/) | $0.0013 | [e-commerce/ebay-search](e-commerce/ebay-search/) |
+| [eBay Product Details](https://dataguru.cc/apis/ebay-product-details/) | $0.0044 | [e-commerce/ebay-product-details](e-commerce/ebay-product-details/) |
+| [eBay Search](https://dataguru.cc/apis/ebay-search/) | $0.035 | [e-commerce/ebay-search](e-commerce/ebay-search/) |
 
 ## Finance
 
@@ -114,9 +114,9 @@ python examples/e-commerce/1688-product-search/example.py
 | [LinkedIn Profile](https://dataguru.cc/apis/linkedin-profile/) | $0.0025 | [jobs-b2b/linkedin-profile](jobs-b2b/linkedin-profile/) |
 | [Monster Job Details](https://dataguru.cc/apis/monster-job-details/) | $0.0022 | [jobs-b2b/monster-job-details](jobs-b2b/monster-job-details/) |
 | [Monster Job Search](https://dataguru.cc/apis/monster-job-search/) | $0.02 | [jobs-b2b/monster-job-search](jobs-b2b/monster-job-search/) |
-| [PitchBook Latest News](https://dataguru.cc/apis/pitchbook-news-latest/) | $0.0012 | [jobs-b2b/pitchbook-news-latest](jobs-b2b/pitchbook-news-latest/) |
-| [PitchBook News Article Details](https://dataguru.cc/apis/pitchbook-news-details/) | $0.0022 | [jobs-b2b/pitchbook-news-details](jobs-b2b/pitchbook-news-details/) |
-| [PitchBook Profile Details](https://dataguru.cc/apis/pitchbook-profile-details/) | $0.0022 | [jobs-b2b/pitchbook-profile-details](jobs-b2b/pitchbook-profile-details/) |
+| [PitchBook Latest News](https://dataguru.cc/apis/pitchbook-news-latest/) | $0.0088 | [jobs-b2b/pitchbook-news-latest](jobs-b2b/pitchbook-news-latest/) |
+| [PitchBook News Article Details](https://dataguru.cc/apis/pitchbook-news-details/) | $0.0027 | [jobs-b2b/pitchbook-news-details](jobs-b2b/pitchbook-news-details/) |
+| [PitchBook Profile Details](https://dataguru.cc/apis/pitchbook-profile-details/) | $0.005 | [jobs-b2b/pitchbook-profile-details](jobs-b2b/pitchbook-profile-details/) |
 | [PitchBook Profile Search](https://dataguru.cc/apis/pitchbook-profile-search/) | $0.0244 | [jobs-b2b/pitchbook-profile-search](jobs-b2b/pitchbook-profile-search/) |
 | [Upwork Freelancer Details](https://dataguru.cc/apis/upwork-freelancer-details/) | $0.0022 | [jobs-b2b/upwork-freelancer-details](jobs-b2b/upwork-freelancer-details/) |
 | [Upwork Freelancer Search](https://dataguru.cc/apis/upwork-freelancer-search/) | $0.025 | [jobs-b2b/upwork-freelancer-search](jobs-b2b/upwork-freelancer-search/) |

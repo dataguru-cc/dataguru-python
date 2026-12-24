@@ -7,7 +7,7 @@ A working Python example for the DataGuru **eBay Product Details API**, a eBay s
 - API page: https://dataguru.cc/apis/ebay-product-details/
 - Documentation: https://dataguru.cc/documentation/ebay-product-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/ebay/products/details`
-- Price: $0.0013 per successful request ($1.30 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0044 per successful request ($4.40 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

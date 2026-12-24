@@ -1,13 +1,13 @@
 # 1688 Product Search API: Python example
 
-Search 1688.com wholesale offers by keyword and get products with wholesale prices, MOQ, transaction volumes, repeat purchase rates, seller locations, and trust badges.
+Search 1688.com wholesale offers by keyword and get products with wholesale prices, transaction volumes, repeat purchase rates, seller locations, and trust badges.
 
 A working Python example for the DataGuru **1688 Product Search API**, a 1688 scraper API that returns clean JSON. DataGuru runs the scraping, proxies and retries; you send one request.
 
 - API page: https://dataguru.cc/apis/1688-product-search/
 - Documentation: https://dataguru.cc/documentation/1688-product-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/1688/products/search`
-- Price: $0.008 per request ($8.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0027 per request ($2.70 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 
