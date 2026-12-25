@@ -5,7 +5,7 @@ their profile ids, publication venue, year, snippet, citation count, related and
 and full-text PDF/HTML links.
 
 API page: https://dataguru.cc/apis/googlescholar-article-search/
-Price:    $0.02 per successful request ($20.00 per 1,000)
+Price:    $0.006 per successful request ($6.00 per 1,000)
 
 Run:
     pip install dataguru-sdk

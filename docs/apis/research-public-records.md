@@ -8,7 +8,7 @@ Get a UK company's Companies House record, including status, type, registered of
 
 - API page: [https://dataguru.cc/apis/companieshouse-company-details/](https://dataguru.cc/apis/companieshouse-company-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/companieshouse/companies/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Example: [examples/research-public-records/companieshouse-company-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/companieshouse-company-details)
 
 ```python
@@ -81,7 +81,7 @@ Search CourtListener court opinions by keyword, court, judge, case name or filin
 
 - API page: [https://dataguru.cc/apis/courtlistener-opinion-search/](https://dataguru.cc/apis/courtlistener-opinion-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/courtlistener/opinions/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/research-public-records/courtlistener-opinion-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/courtlistener-opinion-search)
 
 ```python
@@ -124,7 +124,7 @@ Get a patent's full record from its Google Patents URL or publication number, in
 
 - API page: [https://dataguru.cc/apis/googlepatents-patent-details/](https://dataguru.cc/apis/googlepatents-patent-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/googlepatents/patents/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0021 per successful request ($2.10 per 1,000)
 - Example: [examples/research-public-records/googlepatents-patent-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/googlepatents-patent-details)
 
 ```python
@@ -206,7 +206,7 @@ Search Google Scholar by keyword and get matching articles, books and citations 
 
 - API page: [https://dataguru.cc/apis/googlescholar-article-search/](https://dataguru.cc/apis/googlescholar-article-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/googlescholar/articles/search`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.006 per successful request ($6.00 per 1,000)
 - Example: [examples/research-public-records/googlescholar-article-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/googlescholar-article-search)
 
 ```python
@@ -246,7 +246,7 @@ Get a researcher's Google Scholar profile, including affiliation, verified email
 
 - API page: [https://dataguru.cc/apis/googlescholar-author-details/](https://dataguru.cc/apis/googlescholar-author-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/googlescholar/authors/details`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0053 per successful request ($5.30 per 1,000)
 - Example: [examples/research-public-records/googlescholar-author-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/googlescholar-author-details)
 
 ```python
@@ -284,7 +284,7 @@ Get a lawyer's Justia profile, including firm, offices, phone, website, ratings,
 
 - API page: [https://dataguru.cc/apis/justia-lawyer-details/](https://dataguru.cc/apis/justia-lawyer-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/justia/lawyers/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0031 per successful request ($3.10 per 1,000)
 - Example: [examples/research-public-records/justia-lawyer-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/justia-lawyer-details)
 
 ```python
@@ -301,7 +301,7 @@ Search Justia's US lawyer directory by state, city and practice area and get up 
 
 - API page: [https://dataguru.cc/apis/justia-lawyer-search/](https://dataguru.cc/apis/justia-lawyer-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/justia/lawyers/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0036 per successful request ($3.60 per 1,000)
 - Example: [examples/research-public-records/justia-lawyer-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/justia-lawyer-search)
 
 ```python
@@ -341,7 +341,7 @@ Get a company's OpenCorporates record, including number, status, type, jurisdict
 
 - API page: [https://dataguru.cc/apis/opencorporates-company-details/](https://dataguru.cc/apis/opencorporates-company-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/opencorporates/companies/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Example: [examples/research-public-records/opencorporates-company-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/opencorporates-company-details)
 
 ```python
@@ -377,7 +377,7 @@ Get a US federal court docket from PACER records in the free RECAP archive, with
 
 - API page: [https://dataguru.cc/apis/pacer-docket-details/](https://dataguru.cc/apis/pacer-docket-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pacer/dockets/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/research-public-records/pacer-docket-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/pacer-docket-details)
 
 ```python
@@ -413,7 +413,7 @@ Search US federal court filings from PACER records in the free RECAP archive by 
 
 - API page: [https://dataguru.cc/apis/pacer-docket-search/](https://dataguru.cc/apis/pacer-docket-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pacer/dockets/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/research-public-records/pacer-docket-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/pacer-docket-search)
 
 ```python
@@ -458,7 +458,7 @@ Get a PubMed article's full record, including abstract sections, authors with af
 
 - API page: [https://dataguru.cc/apis/pubmed-article-details/](https://dataguru.cc/apis/pubmed-article-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pubmed/articles/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/research-public-records/pubmed-article-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/pubmed-article-details)
 
 ```python
@@ -494,7 +494,7 @@ Search PubMed by keyword and get matching biomedical articles with titles, autho
 
 - API page: [https://dataguru.cc/apis/pubmed-article-search/](https://dataguru.cc/apis/pubmed-article-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pubmed/articles/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/research-public-records/pubmed-article-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/pubmed-article-search)
 
 ```python
@@ -535,7 +535,7 @@ Search USPTO patents (PPUBS) and/or trademark records (TTABVUE/TSDR raw HTML) by
 
 - API page: [https://dataguru.cc/apis/uspto-search/](https://dataguru.cc/apis/uspto-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/uspto/search`
-- Price: $0.0066 per request ($6.60 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Example: [examples/research-public-records/uspto-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/uspto-search)
 
 ```python
@@ -576,7 +576,7 @@ Extract full patent metadata, abstract, claims, description, classifications, an
 
 - API page: [https://dataguru.cc/apis/uspto-patent-details/](https://dataguru.cc/apis/uspto-patent-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/uspto/patent-details`
-- Price: $0.0015 per successful request ($1.50 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Example: [examples/research-public-records/uspto-patent-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/uspto-patent-details)
 
 ```python
@@ -612,7 +612,7 @@ Extract full trademark status, owner, goods & services classes, prosecution hist
 
 - API page: [https://dataguru.cc/apis/uspto-trademark-details/](https://dataguru.cc/apis/uspto-trademark-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/uspto/trademark-details`
-- Price: $0.0015 per successful request ($1.50 per 1,000)
+- Price: $0.0022 per successful request ($2.20 per 1,000)
 - Example: [examples/research-public-records/uspto-trademark-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/uspto-trademark-details)
 
 ```python
@@ -686,7 +686,7 @@ Search WIPO Madrid Monitor international trademarks and WIPO Lex IP legislation,
 
 - API page: [https://dataguru.cc/apis/wipo-search/](https://dataguru.cc/apis/wipo-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/wipo/search`
-- Price: $0.004 per request ($4.00 per 1,000)
+- Price: $0.0018 per successful request ($1.80 per 1,000)
 - Example: [examples/research-public-records/wipo-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/wipo-search)
 
 ```python
@@ -726,7 +726,7 @@ Extract international trademark registration details, designated countries, clas
 
 - API page: [https://dataguru.cc/apis/wipo-trademark-details/](https://dataguru.cc/apis/wipo-trademark-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/wipo/trademark-details`
-- Price: $0.004 per successful request ($4.00 per 1,000)
+- Price: $0.0018 per successful request ($1.80 per 1,000)
 - Example: [examples/research-public-records/wipo-trademark-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/wipo-trademark-details)
 
 ```python
@@ -763,7 +763,7 @@ Get an arXiv paper's full record, including abstract, authors, subjects, submiss
 
 - API page: [https://dataguru.cc/apis/arxiv-paper-details/](https://dataguru.cc/apis/arxiv-paper-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/arxiv/papers/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Example: [examples/research-public-records/arxiv-paper-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/arxiv-paper-details)
 
 ```python
@@ -799,7 +799,7 @@ Search arXiv by keyword and get matching preprints with titles, authors, abstrac
 
 - API page: [https://dataguru.cc/apis/arxiv-paper-search/](https://dataguru.cc/apis/arxiv-paper-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/arxiv/papers/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Example: [examples/research-public-records/arxiv-paper-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/research-public-records/arxiv-paper-search)
 
 ```python

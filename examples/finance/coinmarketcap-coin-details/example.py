@@ -5,7 +5,7 @@ cap, volume, price changes, 24h/52-week/all-time highs and lows, supply, contrac
 links, tags and description.
 
 API page: https://dataguru.cc/apis/coinmarketcap-coin-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

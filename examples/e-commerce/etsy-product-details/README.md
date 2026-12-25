@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Etsy Product Details API**, a Etsy s
 - API page: https://dataguru.cc/apis/etsy-product-details/
 - Documentation: https://dataguru.cc/documentation/etsy-product-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/etsy/products/details`
-- Price: $0.0032 per successful request ($3.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0031 per successful request ($3.10 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

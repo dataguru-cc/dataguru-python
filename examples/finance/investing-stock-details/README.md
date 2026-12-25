@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Investing.com Stock Details API**, a
 - API page: https://dataguru.cc/apis/investing-stock-details/
 - Documentation: https://dataguru.cc/documentation/investing-stock-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/investing/stocks/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0029 per successful request ($2.90 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

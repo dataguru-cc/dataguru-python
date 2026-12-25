@@ -8,7 +8,7 @@ Scrape Apple App Store app metadata, pricing, in-app purchases, ratings, version
 
 - API page: [https://dataguru.cc/apis/applestore-app/](https://dataguru.cc/apis/applestore-app/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/applestore/app`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Example: [examples/apps-software/applestore-app](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/apps-software/applestore-app)
 
 ```python
@@ -46,7 +46,7 @@ Search the Apple App Store by keyword and scrape app results including bundle ID
 
 - API page: [https://dataguru.cc/apis/applestore-search/](https://dataguru.cc/apis/applestore-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/applestore/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Example: [examples/apps-software/applestore-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/apps-software/applestore-search)
 
 ```python
@@ -85,7 +85,7 @@ Get a software product's Capterra profile from its URL, including ratings and ra
 
 - API page: [https://dataguru.cc/apis/capterra-software-details/](https://dataguru.cc/apis/capterra-software-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/capterra/software/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0031 per successful request ($3.10 per 1,000)
 - Example: [examples/apps-software/capterra-software-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/apps-software/capterra-software-details)
 
 ```python
@@ -122,7 +122,7 @@ Search Capterra by keyword or category URL and get the ranked software in the be
 
 - API page: [https://dataguru.cc/apis/capterra-software-search/](https://dataguru.cc/apis/capterra-software-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/capterra/software/search`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0054 per successful request ($5.40 per 1,000)
 - Example: [examples/apps-software/capterra-software-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/apps-software/capterra-software-search)
 
 ```python
@@ -161,7 +161,7 @@ Extract structured documentation sections, code snippets, file trees, and issue 
 
 - API page: [https://dataguru.cc/apis/github-dataset-collection/](https://dataguru.cc/apis/github-dataset-collection/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/github/dataset-collection`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/apps-software/github-dataset-collection](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/apps-software/github-dataset-collection)
 
 ```python
@@ -198,7 +198,7 @@ Scrape GitHub developer profile information for technical recruiting and talent 
 
 - API page: [https://dataguru.cc/apis/github-talent-sourcing/](https://dataguru.cc/apis/github-talent-sourcing/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/github/talent-sourcing`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/apps-software/github-talent-sourcing](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/apps-software/github-talent-sourcing)
 
 ```python
@@ -236,7 +236,7 @@ Scrape comprehensive GitHub repository details including stars, forks, watchers,
 
 - API page: [https://dataguru.cc/apis/github-repo-details/](https://dataguru.cc/apis/github-repo-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/github/repo-details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/apps-software/github-repo-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/apps-software/github-repo-details)
 
 ```python
@@ -273,7 +273,7 @@ Scrape Google Play Store app metadata, developer contact info, pricing, installs
 
 - API page: [https://dataguru.cc/apis/playstore-app/](https://dataguru.cc/apis/playstore-app/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/playstore/app`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0021 per successful request ($2.10 per 1,000)
 - Example: [examples/apps-software/playstore-app](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/apps-software/playstore-app)
 
 ```python
@@ -312,7 +312,7 @@ Search the Google Play Store by keyword and scrape app results including package
 
 - API page: [https://dataguru.cc/apis/playstore-search/](https://dataguru.cc/apis/playstore-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/playstore/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0021 per successful request ($2.10 per 1,000)
 - Example: [examples/apps-software/playstore-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/apps-software/playstore-search)
 
 ```python
@@ -351,7 +351,7 @@ Scrape Product Hunt daily, yesterday, weekly, or monthly top product launches an
 
 - API page: [https://dataguru.cc/apis/producthunt-leaderboard/](https://dataguru.cc/apis/producthunt-leaderboard/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/producthunt/leaderboard`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Example: [examples/apps-software/producthunt-leaderboard](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/apps-software/producthunt-leaderboard)
 
 ```python
@@ -385,7 +385,7 @@ Scrape Product Hunt product launch details, tagline, makers, upvotes, daily rank
 
 - API page: [https://dataguru.cc/apis/producthunt-product/](https://dataguru.cc/apis/producthunt-product/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/producthunt/product`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Example: [examples/apps-software/producthunt-product](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/apps-software/producthunt-product)
 
 ```python
@@ -422,7 +422,7 @@ Scrape developer ecosystem data combining GitHub repository metrics and Stack Ov
 
 - API page: [https://dataguru.cc/apis/stackoverflow-developer-ecosystem/](https://dataguru.cc/apis/stackoverflow-developer-ecosystem/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/stackoverflow/developer-ecosystem`
-- Price: $0.0055 per successful request ($5.50 per 1,000)
+- Price: $0.0047 per successful request ($4.70 per 1,000)
 - Example: [examples/apps-software/stackoverflow-developer-ecosystem](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/apps-software/stackoverflow-developer-ecosystem)
 
 ```python
@@ -460,7 +460,7 @@ Get a software product's TrustRadius profile and reviews from its URL, including
 
 - API page: [https://dataguru.cc/apis/trustradius-software-details/](https://dataguru.cc/apis/trustradius-software-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/trustradius/software/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Example: [examples/apps-software/trustradius-software-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/apps-software/trustradius-software-details)
 
 ```python

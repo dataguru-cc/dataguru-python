@@ -4,7 +4,7 @@ Search Target.com by keyword and get matching products with titles, prices, rati
 counts, images, and specifications.
 
 API page: https://dataguru.cc/apis/target-product-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0008 per successful request ($0.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

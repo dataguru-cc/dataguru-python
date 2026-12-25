@@ -7,7 +7,7 @@ A working Python example for the DataGuru **1688 Product Details API**, a 1688 s
 - API page: https://dataguru.cc/apis/1688-product-details/
 - Documentation: https://dataguru.cc/documentation/1688-product-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/1688/products/details`
-- Price: $0.0025 per successful request ($2.50 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0007 per successful request ($0.70 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

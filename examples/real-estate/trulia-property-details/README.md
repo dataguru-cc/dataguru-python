@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Trulia Property Details API**, a Tru
 - API page: https://dataguru.cc/apis/trulia-property-details/
 - Documentation: https://dataguru.cc/documentation/trulia-property-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/trulia/property-details`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0008 per successful request ($0.80 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

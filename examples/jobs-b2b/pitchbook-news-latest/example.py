@@ -4,7 +4,7 @@ Get the latest PitchBook news articles and research reports on venture capital, 
 M&A and credit, with headlines, topics, dates, summaries and article URLs.
 
 API page: https://dataguru.cc/apis/pitchbook-news-latest/
-Price:    $0.0088 per request ($8.80 per 1,000)
+Price:    $0.0031 per successful request ($3.10 per 1,000)
 
 Run:
     pip install dataguru-sdk

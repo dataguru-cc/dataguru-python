@@ -3,7 +3,7 @@
 Extract UK property details, price, estimates, features, floorplans, and EPC rating on Zoopla.
 
 API page: https://dataguru.cc/apis/zoopla-property-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0018 per successful request ($1.80 per 1,000)
           This example also runs zoopla-search first to find a URL, billed separately.
 
 Run:

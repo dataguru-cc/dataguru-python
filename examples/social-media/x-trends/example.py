@@ -3,7 +3,7 @@
 Get trending hashtags, topics, and discussions on X (Twitter) by country or worldwide.
 
 API page: https://dataguru.cc/apis/x-trends/
-Price:    $0.003 per successful request ($3.00 per 1,000)
+Price:    $0.0165 per successful request ($16.50 per 1,000)
 
 Run:
     pip install dataguru-sdk

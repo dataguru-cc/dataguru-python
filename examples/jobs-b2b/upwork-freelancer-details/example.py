@@ -5,7 +5,7 @@ Job Success Score, rating, hours and jobs worked, skills, agencies, portfolio an
 history with client feedback.
 
 API page: https://dataguru.cc/apis/upwork-freelancer-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0045 per successful request ($4.50 per 1,000)
           This example also runs upwork-freelancer-search first to find a URL, billed separately.
 
 Run:

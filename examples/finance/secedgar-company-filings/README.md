@@ -7,7 +7,7 @@ A working Python example for the DataGuru **SEC EDGAR Company Filings API**, a S
 - API page: https://dataguru.cc/apis/secedgar-company-filings/
 - Documentation: https://dataguru.cc/documentation/secedgar-company-filings/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/secedgar/companies/filings`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0006 per successful request ($0.60 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

@@ -5,7 +5,7 @@ titles, prices in local currency, discounts, installments, ratings, sellers, shi
 images.
 
 API page: https://dataguru.cc/apis/mercadolibre-product-search/
-Price:    $0.01 per request ($10.00 per 1,000)
+Price:    $0.0063 per successful request ($6.30 per 1,000)
 
 Run:
     pip install dataguru-sdk

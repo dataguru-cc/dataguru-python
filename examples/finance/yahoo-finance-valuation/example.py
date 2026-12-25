@@ -4,7 +4,7 @@ Scrape valuation and fundamental metrics from Yahoo Finance including market cap
 trailing/forward P/E, EPS, dividend yield, ex-dividend date, target estimate, and beta.
 
 API page: https://dataguru.cc/apis/yahoo-finance-valuation/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0009 per successful request ($0.90 per 1,000)
 
 Run:
     pip install dataguru-sdk

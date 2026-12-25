@@ -3,7 +3,7 @@
 Search UK properties for sale or to rent on Rightmove.
 
 API page: https://dataguru.cc/apis/rightmove-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0008 per successful request ($0.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

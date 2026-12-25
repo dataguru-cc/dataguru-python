@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Reddit Comments API**, a Reddit scra
 - API page: https://dataguru.cc/apis/reddit-comments/
 - Documentation: https://dataguru.cc/documentation/reddit-comments/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/reddit/comments`
-- Price: $0.001 per successful request ($1.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

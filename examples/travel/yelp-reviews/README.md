@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Yelp Reviews & Owner Replies API**, 
 - API page: https://dataguru.cc/apis/yelp-reviews/
 - Documentation: https://dataguru.cc/documentation/yelp-reviews/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yelp/reviews`
-- Price: $0.005 per successful request ($5.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0038 per successful request ($3.80 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

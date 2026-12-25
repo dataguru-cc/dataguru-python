@@ -7,7 +7,7 @@ A working Python example for the DataGuru **GitHub AI Dataset & Documentation Co
 - API page: https://dataguru.cc/apis/github-dataset-collection/
 - Documentation: https://dataguru.cc/documentation/github-dataset-collection/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/github/dataset-collection`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0006 per successful request ($0.60 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

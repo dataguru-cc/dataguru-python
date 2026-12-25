@@ -4,7 +4,7 @@ Search Monster.com job listings by keyword and location and get matching jobs wi
 companies, locations, salaries, employment types, posting dates, summaries and apply links.
 
 API page: https://dataguru.cc/apis/monster-job-search/
-Price:    $0.02 per successful request ($20.00 per 1,000)
+Price:    $0.0018 per successful request ($1.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

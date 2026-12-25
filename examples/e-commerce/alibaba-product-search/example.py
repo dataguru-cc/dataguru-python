@@ -4,7 +4,7 @@ Search Alibaba by keyword and get matching wholesale products with titles, price
 order quantities, images, and supplier details.
 
 API page: https://dataguru.cc/apis/alibaba-product-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

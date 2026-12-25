@@ -4,7 +4,7 @@ Scrape Reddit posts, subreddits, user profiles and listing pages with metrics, f
 metadata.
 
 API page: https://dataguru.cc/apis/reddit-post/
-Price:    $0.0088 per request ($8.80 per 1,000)
+Price:    $0.0054 per successful request ($5.40 per 1,000)
 
 Run:
     pip install dataguru-sdk

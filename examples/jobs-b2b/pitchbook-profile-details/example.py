@@ -5,7 +5,7 @@ quick facts, website, headquarters, industries and verticals, funding rounds, in
 investments and acquisitions, exits, competitors, subsidiaries, patents, related news and FAQs.
 
 API page: https://dataguru.cc/apis/pitchbook-profile-details/
-Price:    $0.005 per successful request ($5.00 per 1,000)
+Price:    $0.0031 per successful request ($3.10 per 1,000)
 
 Run:
     pip install dataguru-sdk

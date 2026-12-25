@@ -4,7 +4,7 @@ Search flights between origin and destination on Google Flights with prices, air
 schedules, and duration.
 
 API page: https://dataguru.cc/apis/google-flights-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0039 per successful request ($3.90 per 1,000)
 
 Run:
     pip install dataguru-sdk

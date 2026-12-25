@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Hotels.com Deals API**, a Hotels.com
 - API page: https://dataguru.cc/apis/hotels-com-deals/
 - Documentation: https://dataguru.cc/documentation/hotels-com-deals/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/hotels-com/deals`
-- Price: $0.02 per successful request ($20.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0125 per successful request ($12.50 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

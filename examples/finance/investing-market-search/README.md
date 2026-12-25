@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Investing.com Market Search API**, a
 - API page: https://dataguru.cc/apis/investing-market-search/
 - Documentation: https://dataguru.cc/documentation/investing-market-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/investing/markets/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0018 per request ($1.80 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

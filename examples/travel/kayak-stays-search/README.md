@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Kayak Stays Search API**, a Kayak sc
 - API page: https://dataguru.cc/apis/kayak-stays-search/
 - Documentation: https://dataguru.cc/documentation/kayak-stays-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kayak/stays/search`
-- Price: $0.02 per successful request ($20.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0007 per successful request ($0.70 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Flipkart Product Search API**, a Fli
 - API page: https://dataguru.cc/apis/flipkart-product-search/
 - Documentation: https://dataguru.cc/documentation/flipkart-product-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/flipkart/products/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0008 per successful request ($0.80 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

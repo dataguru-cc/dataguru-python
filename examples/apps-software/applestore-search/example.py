@@ -4,7 +4,7 @@ Search the Apple App Store by keyword and scrape app results including bundle ID
 developer, ratings, pricing, screenshots, and promo videos.
 
 API page: https://dataguru.cc/apis/applestore-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0008 per successful request ($0.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

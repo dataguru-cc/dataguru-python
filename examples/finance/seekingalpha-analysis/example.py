@@ -4,7 +4,7 @@ Scrape technical indicator summaries, author opinions, bull vs. bear arguments, 
 call transcripts with executive speaker labels from Seeking Alpha.
 
 API page: https://dataguru.cc/apis/seekingalpha-analysis/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0011 per successful request ($1.10 per 1,000)
 
 Run:
     pip install dataguru-sdk

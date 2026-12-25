@@ -7,7 +7,7 @@ A working Python example for the DataGuru **arXiv Paper Search API**, a arXiv sc
 - API page: https://dataguru.cc/apis/arxiv-paper-search/
 - Documentation: https://dataguru.cc/documentation/arxiv-paper-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/arxiv/papers/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0008 per successful request ($0.80 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

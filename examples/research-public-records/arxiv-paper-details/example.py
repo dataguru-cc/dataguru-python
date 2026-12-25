@@ -5,7 +5,7 @@ dates, version history, comments, journal reference, DOI, license and PDF, HTML 
 links.
 
 API page: https://dataguru.cc/apis/arxiv-paper-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0008 per successful request ($0.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

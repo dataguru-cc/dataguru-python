@@ -5,7 +5,7 @@ incorporation date, accounts and confirmation statement dates, SIC codes, previo
 officers, persons with significant control and recent filing history.
 
 API page: https://dataguru.cc/apis/companieshouse-company-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0012 per successful request ($1.20 per 1,000)
 
 Run:
     pip install dataguru-sdk

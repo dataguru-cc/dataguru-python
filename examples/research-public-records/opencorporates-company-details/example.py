@@ -5,7 +5,7 @@ address, agent, industry codes, previous names, controlling and parent companies
 branches, control statements, trademarks, gazette notices and similarly named companies.
 
 API page: https://dataguru.cc/apis/opencorporates-company-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0008 per successful request ($0.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

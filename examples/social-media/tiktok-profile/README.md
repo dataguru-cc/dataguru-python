@@ -7,7 +7,7 @@ A working Python example for the DataGuru **TikTok Profile API**, a TikTok scrap
 - API page: https://dataguru.cc/apis/tiktok-profile/
 - Documentation: https://dataguru.cc/documentation/tiktok-profile/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tiktok/profile`
-- Price: $0.0009 per successful request ($0.90 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0008 per successful request ($0.80 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

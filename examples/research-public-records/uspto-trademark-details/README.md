@@ -7,7 +7,7 @@ A working Python example for the DataGuru **USPTO Trademark Details API**, a USP
 - API page: https://dataguru.cc/apis/uspto-trademark-details/
 - Documentation: https://dataguru.cc/documentation/uspto-trademark-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/uspto/trademark-details`
-- Price: $0.0015 per successful request ($1.50 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

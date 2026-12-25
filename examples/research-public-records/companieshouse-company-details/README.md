@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Companies House Company Details API*
 - API page: https://dataguru.cc/apis/companieshouse-company-details/
 - Documentation: https://dataguru.cc/documentation/companieshouse-company-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/companieshouse/companies/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

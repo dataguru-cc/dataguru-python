@@ -3,7 +3,7 @@
 Scrape Twitch streamer channel info, follower count, bio, social links, and broadcaster status.
 
 API page: https://dataguru.cc/apis/twitch-profile/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

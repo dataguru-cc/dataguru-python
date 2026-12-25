@@ -4,7 +4,7 @@ Get a PitchBook news article or report page from its URL, including headline, su
 authors, publish date, section, tags, lead image and full article text.
 
 API page: https://dataguru.cc/apis/pitchbook-news-details/
-Price:    $0.0027 per successful request ($2.70 per 1,000)
+Price:    $0.0031 per successful request ($3.10 per 1,000)
 
 Run:
     pip install dataguru-sdk

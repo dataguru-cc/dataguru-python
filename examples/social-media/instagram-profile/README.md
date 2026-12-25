@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Instagram Profile API**, a Instagram
 - API page: https://dataguru.cc/apis/instagram-profile/
 - Documentation: https://dataguru.cc/documentation/instagram-profile/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/instagram/profile`
-- Price: $0.0008 per successful request ($0.80 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0011 per successful request ($1.10 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

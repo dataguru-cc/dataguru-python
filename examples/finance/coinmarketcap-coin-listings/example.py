@@ -4,7 +4,7 @@ Get CoinMarketCap's ranked cryptocurrency list with each coin's price, market ca
 supply and 1h/24h/7d/30d/1y price changes in your chosen currency.
 
 API page: https://dataguru.cc/apis/coinmarketcap-coin-listings/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

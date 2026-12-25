@@ -4,7 +4,7 @@ Search the Google Play Store by keyword and scrape app results including package
 developer, category, ratings, downloads, pricing, screenshots, and promo video.
 
 API page: https://dataguru.cc/apis/playstore-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0021 per successful request ($2.10 per 1,000)
 
 Run:
     pip install dataguru-sdk

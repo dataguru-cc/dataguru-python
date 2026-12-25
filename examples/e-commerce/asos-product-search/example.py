@@ -4,7 +4,7 @@ Search ASOS by keyword and get matching fashion products with titles, brands, pr
 discounts, colours, images and selling-fast flags.
 
 API page: https://dataguru.cc/apis/asos-product-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0018 per successful request ($1.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

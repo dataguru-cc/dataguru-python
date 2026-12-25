@@ -4,7 +4,7 @@ Search WIPO Madrid Monitor international trademarks and WIPO Lex IP legislation,
 judgments by keyword or registration number.
 
 API page: https://dataguru.cc/apis/wipo-search/
-Price:    $0.004 per request ($4.00 per 1,000)
+Price:    $0.0018 per successful request ($1.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

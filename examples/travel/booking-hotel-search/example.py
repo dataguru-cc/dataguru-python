@@ -4,7 +4,7 @@ Search Booking.com for a destination and stay dates and get matching properties 
 the stay, review scores, star ratings, locations, photos, room types and cancellation terms.
 
 API page: https://dataguru.cc/apis/booking-hotel-search/
-Price:    $0.012 per request ($12.00 per 1,000)
+Price:    $0.0029 per request ($2.90 per 1,000)
 
 Run:
     pip install dataguru-sdk

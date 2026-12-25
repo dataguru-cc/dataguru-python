@@ -7,7 +7,7 @@ A working Python example for the DataGuru **TripAdvisor Attraction Search API**,
 - API page: https://dataguru.cc/apis/tripadvisor-attraction-search/
 - Documentation: https://dataguru.cc/documentation/tripadvisor-attraction-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tripadvisor/attractions/search`
-- Price: $0.02 per successful request ($20.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0076 per successful request ($7.60 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

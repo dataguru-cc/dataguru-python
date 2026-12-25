@@ -3,7 +3,7 @@
 Scrape complete nested comment trees and replies from a Reddit post or discussion thread.
 
 API page: https://dataguru.cc/apis/reddit-comments/
-Price:    $0.001 per successful request ($1.00 per 1,000)
+Price:    $0.0012 per successful request ($1.20 per 1,000)
 
 Run:
     pip install dataguru-sdk

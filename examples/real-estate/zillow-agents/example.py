@@ -3,7 +3,7 @@
 Search top real estate agents and brokers on Zillow with ratings and recent sales.
 
 API page: https://dataguru.cc/apis/zillow-agents/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0017 per successful request ($1.70 per 1,000)
 
 Run:
     pip install dataguru-sdk

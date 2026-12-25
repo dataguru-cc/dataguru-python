@@ -5,7 +5,7 @@ homepage, research interests, citation count, h-index and i10-index, citations p
 authors and publications with citation counts.
 
 API page: https://dataguru.cc/apis/googlescholar-author-details/
-Price:    $0.02 per successful request ($20.00 per 1,000)
+Price:    $0.0053 per successful request ($5.30 per 1,000)
 
 Run:
     pip install dataguru-sdk

@@ -4,7 +4,7 @@ Extract Yelp user reviews, ratings, dates, reviewer stats, review highlights, an
 replies.
 
 API page: https://dataguru.cc/apis/yelp-reviews/
-Price:    $0.005 per successful request ($5.00 per 1,000)
+Price:    $0.0038 per successful request ($3.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

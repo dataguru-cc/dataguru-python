@@ -5,7 +5,7 @@ ZoomInfo IDs, profile URLs, websites, logos and headquarters, plus the top match
 job titles and employers.
 
 API page: https://dataguru.cc/apis/zoominfo-company-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0031 per successful request ($3.10 per 1,000)
 
 Run:
     pip install dataguru-sdk

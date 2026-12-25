@@ -5,7 +5,7 @@ difficulty, experience and source breakdowns, interview counts, company profile 
 interview reports.
 
 API page: https://dataguru.cc/apis/glassdoor-company-interviews/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0045 per successful request ($4.50 per 1,000)
 
 Run:
     pip install dataguru-sdk

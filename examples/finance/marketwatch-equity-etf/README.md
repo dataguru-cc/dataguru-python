@@ -7,7 +7,7 @@ A working Python example for the DataGuru **MarketWatch Equity & ETF Quote API**
 - API page: https://dataguru.cc/apis/marketwatch-equity-etf/
 - Documentation: https://dataguru.cc/documentation/marketwatch-equity-etf/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/marketwatch/equity-etf`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

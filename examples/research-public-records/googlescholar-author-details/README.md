@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Google Scholar Author Details API**,
 - API page: https://dataguru.cc/apis/googlescholar-author-details/
 - Documentation: https://dataguru.cc/documentation/googlescholar-author-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/googlescholar/authors/details`
-- Price: $0.02 per successful request ($20.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0053 per successful request ($5.30 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

@@ -4,7 +4,7 @@ Get product details from a Flipkart product URL, including price and MRP, rating
 breakdown, specifications, images, seller, delivery and featured reviews.
 
 API page: https://dataguru.cc/apis/flipkart-product-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0008 per successful request ($0.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

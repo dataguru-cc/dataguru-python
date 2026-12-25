@@ -4,7 +4,7 @@ Scrape equity and ETF quote data from Yahoo Finance including real-time price, c
 ranges, volume, and exchange.
 
 API page: https://dataguru.cc/apis/yahoo-finance-equity-etf/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

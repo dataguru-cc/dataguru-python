@@ -4,7 +4,7 @@ Scrape equity and ETF quote data from MarketWatch including real-time price, cha
 ranges, volume, and exchange.
 
 API page: https://dataguru.cc/apis/marketwatch-equity-etf/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0012 per successful request ($1.20 per 1,000)
 
 Run:
     pip install dataguru-sdk

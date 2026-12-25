@@ -4,7 +4,7 @@ Extract full patent metadata, abstract, claims, description, classifications, an
 citations from USPTO PPUBS.
 
 API page: https://dataguru.cc/apis/uspto-patent-details/
-Price:    $0.0015 per successful request ($1.50 per 1,000)
+Price:    $0.0012 per successful request ($1.20 per 1,000)
 
 Run:
     pip install dataguru-sdk

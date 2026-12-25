@@ -4,7 +4,7 @@ Get specific flight details, airline contacts, emissions, and layover schedules 
 Flights.
 
 API page: https://dataguru.cc/apis/google-flights-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0063 per successful request ($6.30 per 1,000)
 
 Run:
     pip install dataguru-sdk

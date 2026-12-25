@@ -4,7 +4,7 @@ Get product details from a Costco.com product URL, including price, ratings, fea
 specifications and images.
 
 API page: https://dataguru.cc/apis/costco-product-details/
-Price:    $0.0032 per successful request ($3.20 per 1,000)
+Price:    $0.0031 per successful request ($3.10 per 1,000)
 
 Run:
     pip install dataguru-sdk

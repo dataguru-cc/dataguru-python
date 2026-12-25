@@ -7,7 +7,7 @@ A working Python example for the DataGuru **OpenCorporates Company Details API**
 - API page: https://dataguru.cc/apis/opencorporates-company-details/
 - Documentation: https://dataguru.cc/documentation/opencorporates-company-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/opencorporates/companies/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0008 per successful request ($0.80 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

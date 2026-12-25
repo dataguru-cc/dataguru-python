@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Lazada Product Search API**, a Lazad
 - API page: https://dataguru.cc/apis/lazada-product-search/
 - Documentation: https://dataguru.cc/documentation/lazada-product-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/lazada/products/search`
-- Price: $0.0032 per successful request ($3.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.129 per successful request ($129.00 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

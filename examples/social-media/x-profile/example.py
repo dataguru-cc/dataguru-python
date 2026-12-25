@@ -4,7 +4,7 @@ Get a public X (Twitter) profile: name, handle, bio, followers, following, verif
 profile picture.
 
 API page: https://dataguru.cc/apis/x-profile/
-Price:    $0.0025 per successful request ($2.50 per 1,000)
+Price:    $0.0031 per successful request ($3.10 per 1,000)
 
 Run:
     pip install dataguru-sdk

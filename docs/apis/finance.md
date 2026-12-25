@@ -8,7 +8,7 @@ Get a cryptocurrency's details from its CoinGecko page, including price, rank, m
 
 - API page: [https://dataguru.cc/apis/coingecko-coin-details/](https://dataguru.cc/apis/coingecko-coin-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/coingecko/coins/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0018 per successful request ($1.80 per 1,000)
 - Example: [examples/finance/coingecko-coin-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/finance/coingecko-coin-details)
 
 ```python
@@ -81,7 +81,7 @@ Get a cryptocurrency's details from its CoinMarketCap page, including USD price,
 
 - API page: [https://dataguru.cc/apis/coinmarketcap-coin-details/](https://dataguru.cc/apis/coinmarketcap-coin-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/coinmarketcap/coins/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/finance/coinmarketcap-coin-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/finance/coinmarketcap-coin-details)
 
 ```python
@@ -117,7 +117,7 @@ Get CoinMarketCap's ranked cryptocurrency list with each coin's price, market ca
 
 - API page: [https://dataguru.cc/apis/coinmarketcap-coin-listings/](https://dataguru.cc/apis/coinmarketcap-coin-listings/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/coinmarketcap/coins/listings`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/finance/coinmarketcap-coin-listings](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/finance/coinmarketcap-coin-listings)
 
 ```python
@@ -152,7 +152,7 @@ Search Investing.com by company name or ticker and get matching stocks, ETFs, in
 
 - API page: [https://dataguru.cc/apis/investing-market-search/](https://dataguru.cc/apis/investing-market-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/investing/markets/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0018 per request ($1.80 per 1,000)
 - Example: [examples/finance/investing-market-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/finance/investing-market-search)
 
 ```python
@@ -189,7 +189,7 @@ Get a stock's quote from its Investing.com page, including price, change, volume
 
 - API page: [https://dataguru.cc/apis/investing-stock-details/](https://dataguru.cc/apis/investing-stock-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/investing/stocks/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0029 per successful request ($2.90 per 1,000)
 - Example: [examples/finance/investing-stock-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/finance/investing-stock-details)
 
 ```python
@@ -225,7 +225,7 @@ Scrape equity and ETF quote data from MarketWatch including real-time price, cha
 
 - API page: [https://dataguru.cc/apis/marketwatch-equity-etf/](https://dataguru.cc/apis/marketwatch-equity-etf/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/marketwatch/equity-etf`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Example: [examples/finance/marketwatch-equity-etf](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/finance/marketwatch-equity-etf)
 
 ```python
@@ -262,7 +262,7 @@ Get a company's SEC EDGAR profile and filings, including industry, state of inco
 
 - API page: [https://dataguru.cc/apis/secedgar-company-filings/](https://dataguru.cc/apis/secedgar-company-filings/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/secedgar/companies/filings`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/finance/secedgar-company-filings](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/finance/secedgar-company-filings)
 
 ```python
@@ -300,7 +300,7 @@ Search SEC EDGAR by company name, person name or ticker and get matching filers 
 
 - API page: [https://dataguru.cc/apis/secedgar-company-search/](https://dataguru.cc/apis/secedgar-company-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/secedgar/companies/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/finance/secedgar-company-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/finance/secedgar-company-search)
 
 ```python
@@ -337,7 +337,7 @@ Scrape breaking market and stock news from Seeking Alpha including headline, tic
 
 - API page: [https://dataguru.cc/apis/seekingalpha-market-news/](https://dataguru.cc/apis/seekingalpha-market-news/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/seekingalpha/market-news`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Example: [examples/finance/seekingalpha-market-news](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/finance/seekingalpha-market-news)
 
 ```python
@@ -371,7 +371,7 @@ Scrape stock ideas and investment strategies from Seeking Alpha including title,
 
 - API page: [https://dataguru.cc/apis/seekingalpha-stock-ideas/](https://dataguru.cc/apis/seekingalpha-stock-ideas/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/seekingalpha/stock-ideas`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Example: [examples/finance/seekingalpha-stock-ideas](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/finance/seekingalpha-stock-ideas)
 
 ```python
@@ -405,7 +405,7 @@ Scrape technical indicator summaries, author opinions, bull vs. bear arguments, 
 
 - API page: [https://dataguru.cc/apis/seekingalpha-analysis/](https://dataguru.cc/apis/seekingalpha-analysis/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/seekingalpha/analysis`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0011 per successful request ($1.10 per 1,000)
 - Example: [examples/finance/seekingalpha-analysis](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/finance/seekingalpha-analysis)
 
 ```python
@@ -442,7 +442,7 @@ Scrape community custom indicators from TradingView including title, author, bad
 
 - API page: [https://dataguru.cc/apis/tradingview-custom-indicators/](https://dataguru.cc/apis/tradingview-custom-indicators/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tradingview/indicators`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/finance/tradingview-custom-indicators](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/finance/tradingview-custom-indicators)
 
 ```python
@@ -476,7 +476,7 @@ Scrape technical indicator summaries (RSI, MACD, Moving Averages), author opinio
 
 - API page: [https://dataguru.cc/apis/tradingview-technical-analysis/](https://dataguru.cc/apis/tradingview-technical-analysis/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tradingview/analysis`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/finance/tradingview-technical-analysis](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/finance/tradingview-technical-analysis)
 
 ```python
@@ -513,7 +513,7 @@ Scrape community trading strategies from TradingView including title, author, ba
 
 - API page: [https://dataguru.cc/apis/tradingview-trading-strategies/](https://dataguru.cc/apis/tradingview-trading-strategies/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tradingview/strategies`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/finance/tradingview-trading-strategies](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/finance/tradingview-trading-strategies)
 
 ```python
@@ -547,7 +547,7 @@ Scrape equity and ETF quote data from Yahoo Finance including real-time price, c
 
 - API page: [https://dataguru.cc/apis/yahoo-finance-equity-etf/](https://dataguru.cc/apis/yahoo-finance-equity-etf/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yahoo-finance/equity-etf`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/finance/yahoo-finance-equity-etf](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/finance/yahoo-finance-equity-etf)
 
 ```python
@@ -584,7 +584,7 @@ Scrape income statement, balance sheet, and cash flow statement metrics from Yah
 
 - API page: [https://dataguru.cc/apis/yahoo-finance-financials/](https://dataguru.cc/apis/yahoo-finance-financials/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yahoo-finance/financials`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Example: [examples/finance/yahoo-finance-financials](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/finance/yahoo-finance-financials)
 
 ```python
@@ -622,7 +622,7 @@ Scrape valuation and fundamental metrics from Yahoo Finance including market cap
 
 - API page: [https://dataguru.cc/apis/yahoo-finance-valuation/](https://dataguru.cc/apis/yahoo-finance-valuation/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yahoo-finance/valuation`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0009 per successful request ($0.90 per 1,000)
 - Example: [examples/finance/yahoo-finance-valuation](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/finance/yahoo-finance-valuation)
 
 ```python

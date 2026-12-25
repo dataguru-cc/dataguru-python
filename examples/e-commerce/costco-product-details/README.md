@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Costco Product Details API**, a Cost
 - API page: https://dataguru.cc/apis/costco-product-details/
 - Documentation: https://dataguru.cc/documentation/costco-product-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/costco/products/details`
-- Price: $0.0032 per successful request ($3.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0031 per successful request ($3.10 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

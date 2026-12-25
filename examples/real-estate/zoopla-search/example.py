@@ -3,7 +3,7 @@
 Search residential properties for sale or to rent across the UK on Zoopla.
 
 API page: https://dataguru.cc/apis/zoopla-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0018 per successful request ($1.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

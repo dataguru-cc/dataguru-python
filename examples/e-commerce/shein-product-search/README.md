@@ -7,7 +7,7 @@ A working Python example for the DataGuru **SHEIN Product Search API**, a SHEIN 
 - API page: https://dataguru.cc/apis/shein-product-search/
 - Documentation: https://dataguru.cc/documentation/shein-product-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/shein/products/search`
-- Price: $0.005 per request ($5.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0015 per successful request ($1.50 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

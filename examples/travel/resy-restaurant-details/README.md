@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Resy Restaurant Details API**, a Res
 - API page: https://dataguru.cc/apis/resy-restaurant-details/
 - Documentation: https://dataguru.cc/documentation/resy-restaurant-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/resy/restaurants/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0006 per successful request ($0.60 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

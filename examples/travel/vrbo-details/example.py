@@ -4,7 +4,7 @@ Extract Vrbo rental property details, amenities, host badge, house rules, and ro
 configurations.
 
 API page: https://dataguru.cc/apis/vrbo-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0008 per successful request ($0.80 per 1,000)
           This example also runs vrbo-search first to find a URL, billed separately.
 
 Run:

@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Discord Server Search API**, a Disco
 - API page: https://dataguru.cc/apis/discord-search/
 - Documentation: https://dataguru.cc/documentation/discord-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/discord/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0006 per successful request ($0.60 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

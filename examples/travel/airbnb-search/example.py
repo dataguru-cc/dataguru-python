@@ -3,7 +3,7 @@
 Search homes and vacation rentals on Airbnb by location, dates, and guests.
 
 API page: https://dataguru.cc/apis/airbnb-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0008 per successful request ($0.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

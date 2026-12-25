@@ -3,7 +3,7 @@
 Get live rental rate quotes, cleaning fees, service fees, and date availability from Vrbo.
 
 API page: https://dataguru.cc/apis/vrbo-pricing-availability/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0025 per successful request ($2.50 per 1,000)
           This example also runs vrbo-search first to find a URL, billed separately.
 
 Run:

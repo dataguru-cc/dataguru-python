@@ -5,7 +5,7 @@ with cuisine, price band, diner ratings, review counts, neighborhood, address, c
 phone, photos and takeout options.
 
 API page: https://dataguru.cc/apis/opentable-restaurant-search/
-Price:    $0.02 per successful request ($20.00 per 1,000)
+Price:    $0.0059 per request ($5.90 per 1,000)
 
 Run:
     pip install dataguru-sdk

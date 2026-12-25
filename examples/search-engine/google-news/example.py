@@ -3,7 +3,7 @@
 Search Google News articles with headlines, publishers, links, timestamps, and images.
 
 API page: https://dataguru.cc/apis/google-news/
-Price:    $0.005 per successful request ($5.00 per 1,000)
+Price:    $0.0021 per successful request ($2.10 per 1,000)
 
 Run:
     pip install dataguru-sdk

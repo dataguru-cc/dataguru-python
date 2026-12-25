@@ -5,7 +5,7 @@ per page with firms, phone numbers, addresses, ratings, experience, practice are
 schools.
 
 API page: https://dataguru.cc/apis/justia-lawyer-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0036 per successful request ($3.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

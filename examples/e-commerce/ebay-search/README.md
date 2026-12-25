@@ -7,7 +7,7 @@ A working Python example for the DataGuru **eBay Search API**, a eBay scraper AP
 - API page: https://dataguru.cc/apis/ebay-search/
 - Documentation: https://dataguru.cc/documentation/ebay-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/ebay/search`
-- Price: $0.035 per request ($35.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.027 per successful request ($27.00 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

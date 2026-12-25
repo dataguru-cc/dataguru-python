@@ -4,7 +4,7 @@ Get the full details of a Monster.com job posting from its URL, including the jo
 company, locations, salary, employment type, posting and expiry dates, and apply link.
 
 API page: https://dataguru.cc/apis/monster-job-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0018 per successful request ($1.80 per 1,000)
           This example also runs monster-job-search first to find a URL, billed separately.
 
 Run:

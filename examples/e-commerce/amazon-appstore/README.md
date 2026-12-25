@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Amazon Appstore API**, a Amazon scra
 - API page: https://dataguru.cc/apis/amazon-appstore/
 - Documentation: https://dataguru.cc/documentation/amazon-appstore/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/amazon/appstore`
-- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0008 per successful request ($0.80 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

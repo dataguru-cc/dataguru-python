@@ -7,7 +7,7 @@ A working Python example for the DataGuru **CoinMarketCap Coin Listings API**, a
 - API page: https://dataguru.cc/apis/coinmarketcap-coin-listings/
 - Documentation: https://dataguru.cc/documentation/coinmarketcap-coin-listings/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/coinmarketcap/coins/listings`
-- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0006 per successful request ($0.60 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

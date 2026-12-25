@@ -4,7 +4,7 @@ Scrape breaking market and stock news from Seeking Alpha including headline, tic
 timestamp, comments count, and URL.
 
 API page: https://dataguru.cc/apis/seekingalpha-market-news/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0008 per successful request ($0.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

@@ -4,7 +4,7 @@ Search flights between origin and destination on Skyscanner with prices, route s
 airlines, and schedules.
 
 API page: https://dataguru.cc/apis/skyscanner-flights-search/
-Price:    $0.02 per successful request ($20.00 per 1,000)
+Price:    $0.0014 per successful request ($1.40 per 1,000)
 
 Run:
     pip install dataguru-sdk

@@ -4,7 +4,7 @@ Retrieve detailed flight itineraries, route duration, direct operating airlines,
 contact details on Skyscanner.
 
 API page: https://dataguru.cc/apis/skyscanner-flight-details/
-Price:    $0.02 per successful request ($20.00 per 1,000)
+Price:    $0.0016 per successful request ($1.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

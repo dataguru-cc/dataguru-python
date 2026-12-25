@@ -4,7 +4,7 @@ Search PubMed by keyword and get matching biomedical articles with titles, autho
 publication date, abstract, keywords, publication types, DOI and free full-text links.
 
 API page: https://dataguru.cc/apis/pubmed-article-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

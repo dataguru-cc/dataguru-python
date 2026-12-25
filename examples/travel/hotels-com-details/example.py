@@ -4,7 +4,7 @@ Extract full hotel details, street address, coordinates, descriptions, languages
 amenities, highlights, nearby places, policies, room offers, and gallery photos from Hotels.com.
 
 API page: https://dataguru.cc/apis/hotels-com-details/
-Price:    $0.02 per successful request ($20.00 per 1,000)
+Price:    $0.0092 per successful request ($9.20 per 1,000)
           This example also runs hotels-com-search first to find a URL, billed separately.
 
 Run:

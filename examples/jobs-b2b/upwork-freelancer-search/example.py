@@ -4,7 +4,7 @@ Search Upwork freelancers by skill or keyword and get matching talent with names
 rates, Job Success Scores, badges, earnings, locations, skills and profile links.
 
 API page: https://dataguru.cc/apis/upwork-freelancer-search/
-Price:    $0.025 per request ($25.00 per 1,000)
+Price:    $0.004 per request ($4.00 per 1,000)
 
 Run:
     pip install dataguru-sdk

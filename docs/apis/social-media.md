@@ -8,7 +8,7 @@ Scrape Discord server metadata, member counts, online users, description, and in
 
 - API page: [https://dataguru.cc/apis/discord-server/](https://dataguru.cc/apis/discord-server/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/discord/server`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/social-media/discord-server](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/discord-server)
 
 ```python
@@ -44,7 +44,7 @@ Search public Discord servers and communities by keyword.
 
 - API page: [https://dataguru.cc/apis/discord-search/](https://dataguru.cc/apis/discord-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/discord/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/social-media/discord-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/discord-search)
 
 ```python
@@ -81,7 +81,7 @@ Get the public comments on an Instagram post or reel.
 
 - API page: [https://dataguru.cc/apis/instagram-comments/](https://dataguru.cc/apis/instagram-comments/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/instagram/comments`
-- Price: $0.001 per successful request ($1.00 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Example: [examples/social-media/instagram-comments](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/instagram-comments)
 
 ```python
@@ -118,7 +118,7 @@ Get the details of a public Instagram post or reel: caption, hashtags, tagged us
 
 - API page: [https://dataguru.cc/apis/instagram-post/](https://dataguru.cc/apis/instagram-post/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/instagram/post`
-- Price: $0.0008 per successful request ($0.80 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Example: [examples/social-media/instagram-post](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/instagram-post)
 
 ```python
@@ -154,7 +154,7 @@ Get a public Instagram profile: name, bio, link, follower and following counts a
 
 - API page: [https://dataguru.cc/apis/instagram-profile/](https://dataguru.cc/apis/instagram-profile/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/instagram/profile`
-- Price: $0.0008 per successful request ($0.80 per 1,000)
+- Price: $0.0011 per successful request ($1.10 per 1,000)
 - Example: [examples/social-media/instagram-profile](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/instagram-profile)
 
 ```python
@@ -190,7 +190,7 @@ Scrape top live channels, viewer counts, and tags for a specific category on Kic
 
 - API page: [https://dataguru.cc/apis/kick-category/](https://dataguru.cc/apis/kick-category/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kick/category`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/social-media/kick-category](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/kick-category)
 
 ```python
@@ -226,7 +226,7 @@ Scrape live stream status, current viewer count, stream title, category, and pla
 
 - API page: [https://dataguru.cc/apis/kick-stream/](https://dataguru.cc/apis/kick-stream/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kick/stream`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/social-media/kick-stream](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/kick-stream)
 
 ```python
@@ -259,7 +259,7 @@ Scrape Kick streamer profile including bio, follower count, verified badge, avat
 
 - API page: [https://dataguru.cc/apis/kick-profile/](https://dataguru.cc/apis/kick-profile/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kick/profile`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/social-media/kick-profile](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/kick-profile)
 
 ```python
@@ -295,7 +295,7 @@ Scrape complete nested comment trees and replies from a Reddit post or discussio
 
 - API page: [https://dataguru.cc/apis/reddit-comments/](https://dataguru.cc/apis/reddit-comments/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/reddit/comments`
-- Price: $0.001 per successful request ($1.00 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Example: [examples/social-media/reddit-comments](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/reddit-comments)
 
 ```python
@@ -332,7 +332,7 @@ Scrape Reddit posts, subreddits, user profiles and listing pages with metrics, f
 
 - API page: [https://dataguru.cc/apis/reddit-post/](https://dataguru.cc/apis/reddit-post/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/reddit/post`
-- Price: $0.0088 per request ($8.80 per 1,000)
+- Price: $0.0054 per successful request ($5.40 per 1,000)
 - Example: [examples/social-media/reddit-post](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/reddit-post)
 
 ```python
@@ -369,7 +369,7 @@ Get details of a public TikTok post/video: caption, creator, video download link
 
 - API page: [https://dataguru.cc/apis/tiktok-post/](https://dataguru.cc/apis/tiktok-post/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tiktok/post`
-- Price: $0.0009 per successful request ($0.90 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Example: [examples/social-media/tiktok-post](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/tiktok-post)
 
 ```python
@@ -405,7 +405,7 @@ Get a public TikTok profile: username, name, bio, follower and following counts,
 
 - API page: [https://dataguru.cc/apis/tiktok-profile/](https://dataguru.cc/apis/tiktok-profile/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tiktok/profile`
-- Price: $0.0009 per successful request ($0.90 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Example: [examples/social-media/tiktok-profile](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/tiktok-profile)
 
 ```python
@@ -441,7 +441,7 @@ Search TikTok for videos by keyword or hashtag with metrics, music details, and 
 
 - API page: [https://dataguru.cc/apis/tiktok-search/](https://dataguru.cc/apis/tiktok-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tiktok/search`
-- Price: $0.0013 per request ($1.30 per 1,000)
+- Price: $0.0059 per successful request ($5.90 per 1,000)
 - Example: [examples/social-media/tiktok-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/tiktok-search)
 
 ```python
@@ -470,7 +470,7 @@ if __name__ == "__main__":
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
 | `limit` | integer | no | Number of video results to return. Default: `5`. |
-| `query` | string | yes | Search keyword, hashtag or search URL (e.g. cooking or |
+| `query` | string | yes | Search keyword, hashtag or search URL (e.g. cooking or #cooking) |
 
 ## Twitch Channel Profile API
 
@@ -478,7 +478,7 @@ Scrape Twitch streamer channel info, follower count, bio, social links, and broa
 
 - API page: [https://dataguru.cc/apis/twitch-profile/](https://dataguru.cc/apis/twitch-profile/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/twitch/profile`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/social-media/twitch-profile](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/twitch-profile)
 
 ```python
@@ -514,7 +514,7 @@ Scrape active streams, viewers, and channels for a Twitch game or category.
 
 - API page: [https://dataguru.cc/apis/twitch-category/](https://dataguru.cc/apis/twitch-category/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/twitch/category`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/social-media/twitch-category](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/twitch-category)
 
 ```python
@@ -550,7 +550,7 @@ Scrape live stream status, stream title, game/category, viewer count, and uptime
 
 - API page: [https://dataguru.cc/apis/twitch-stream/](https://dataguru.cc/apis/twitch-stream/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/twitch/stream`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/social-media/twitch-stream](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/twitch-stream)
 
 ```python
@@ -583,7 +583,7 @@ Get a public X (Twitter) profile: name, handle, bio, followers, following, verif
 
 - API page: [https://dataguru.cc/apis/x-profile/](https://dataguru.cc/apis/x-profile/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/x/profile`
-- Price: $0.0025 per successful request ($2.50 per 1,000)
+- Price: $0.0031 per successful request ($3.10 per 1,000)
 - Example: [examples/social-media/x-profile](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/x-profile)
 
 ```python
@@ -656,7 +656,7 @@ Get trending hashtags, topics, and discussions on X (Twitter) by country or worl
 
 - API page: [https://dataguru.cc/apis/x-trends/](https://dataguru.cc/apis/x-trends/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/x/trends`
-- Price: $0.003 per successful request ($3.00 per 1,000)
+- Price: $0.0165 per successful request ($16.50 per 1,000)
 - Example: [examples/social-media/x-trends](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/x-trends)
 
 ```python
@@ -692,7 +692,7 @@ Scrape YouTube channel metadata, subscriber count, total video count, descriptio
 
 - API page: [https://dataguru.cc/apis/youtube-channel/](https://dataguru.cc/apis/youtube-channel/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/youtube/channel`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Example: [examples/social-media/youtube-channel](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/youtube-channel)
 
 ```python
@@ -766,7 +766,7 @@ Extract YouTube video details, views, likes, publication date, description, and 
 
 - API page: [https://dataguru.cc/apis/youtube-video/](https://dataguru.cc/apis/youtube-video/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/youtube/video`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Example: [examples/social-media/youtube-video](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/social-media/youtube-video)
 
 ```python

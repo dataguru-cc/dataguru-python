@@ -5,7 +5,7 @@ level, address and coordinates, phone, delivery and pickup hours, fees and order
 full menu with prices and photos, and recent customer reviews.
 
 API page: https://dataguru.cc/apis/grubhub-restaurant-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

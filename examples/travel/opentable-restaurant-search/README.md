@@ -7,7 +7,7 @@ A working Python example for the DataGuru **OpenTable Restaurant Search API**, a
 - API page: https://dataguru.cc/apis/opentable-restaurant-search/
 - Documentation: https://dataguru.cc/documentation/opentable-restaurant-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/opentable/restaurants/search`
-- Price: $0.02 per successful request ($20.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0059 per request ($5.90 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

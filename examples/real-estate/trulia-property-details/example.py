@@ -4,7 +4,7 @@ Extract home details, price, beds, baths, local crime stats, schools, and neighb
 from Trulia.
 
 API page: https://dataguru.cc/apis/trulia-property-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0008 per successful request ($0.80 per 1,000)
           This example also runs trulia-search first to find a URL, billed separately.
 
 Run:

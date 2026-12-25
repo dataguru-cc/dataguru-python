@@ -3,7 +3,7 @@
 Extract YouTube video details, views, likes, publication date, description, and tags.
 
 API page: https://dataguru.cc/apis/youtube-video/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0012 per successful request ($1.20 per 1,000)
 
 Run:
     pip install dataguru-sdk

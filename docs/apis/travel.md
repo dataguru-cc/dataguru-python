@@ -8,7 +8,7 @@ Search boutique and hotel listings on Airbnb with ratings, pricing, and availabi
 
 - API page: [https://dataguru.cc/apis/airbnb-hotels/](https://dataguru.cc/apis/airbnb-hotels/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/airbnb/hotels`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Example: [examples/travel/airbnb-hotels](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/airbnb-hotels)
 
 ```python
@@ -48,7 +48,7 @@ Extract guest reviews, ratings, comments, and reviewer profiles for an Airbnb li
 
 - API page: [https://dataguru.cc/apis/airbnb-reviews/](https://dataguru.cc/apis/airbnb-reviews/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/airbnb/reviews`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0025 per successful request ($2.50 per 1,000)
 - Example: [examples/travel/airbnb-reviews](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/airbnb-reviews)
 
 ```python
@@ -65,7 +65,7 @@ Get detailed listing info for an Airbnb home including title, price, bedrooms, r
 
 - API page: [https://dataguru.cc/apis/airbnb-details/](https://dataguru.cc/apis/airbnb-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/airbnb/details`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0025 per successful request ($2.50 per 1,000)
 - Example: [examples/travel/airbnb-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/airbnb-details)
 
 ```python
@@ -82,7 +82,7 @@ Search homes and vacation rentals on Airbnb by location, dates, and guests.
 
 - API page: [https://dataguru.cc/apis/airbnb-search/](https://dataguru.cc/apis/airbnb-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/airbnb/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Example: [examples/travel/airbnb-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/airbnb-search)
 
 ```python
@@ -121,7 +121,7 @@ Get a Booking.com property from its URL, including description, address, star ra
 
 - API page: [https://dataguru.cc/apis/booking-hotel-details/](https://dataguru.cc/apis/booking-hotel-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/booking/hotels/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Example: [examples/travel/booking-hotel-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/booking-hotel-details)
 
 ```python
@@ -165,7 +165,7 @@ Search Booking.com for a destination and stay dates and get matching properties 
 
 - API page: [https://dataguru.cc/apis/booking-hotel-search/](https://dataguru.cc/apis/booking-hotel-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/booking/hotels/search`
-- Price: $0.012 per request ($12.00 per 1,000)
+- Price: $0.0029 per request ($2.90 per 1,000)
 - Example: [examples/travel/booking-hotel-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/booking-hotel-search)
 
 ```python
@@ -210,7 +210,7 @@ Get a DoorDash restaurant from its URL, including cuisine tags, rating and revie
 
 - API page: [https://dataguru.cc/apis/doordash-restaurant-details/](https://dataguru.cc/apis/doordash-restaurant-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/doordash/restaurants/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Example: [examples/travel/doordash-restaurant-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/doordash-restaurant-details)
 
 ```python
@@ -284,7 +284,7 @@ Get an Expedia property from its URL, including star rating, address and coordin
 
 - API page: [https://dataguru.cc/apis/expedia-hotel-details/](https://dataguru.cc/apis/expedia-hotel-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/expedia/hotels/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0055 per successful request ($5.50 per 1,000)
 - Example: [examples/travel/expedia-hotel-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/expedia-hotel-details)
 
 ```python
@@ -321,7 +321,7 @@ Search Expedia for a destination and stay dates and get matching properties with
 
 - API page: [https://dataguru.cc/apis/expedia-hotel-search/](https://dataguru.cc/apis/expedia-hotel-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/expedia/hotels/search`
-- Price: $0.01 per request ($10.00 per 1,000)
+- Price: $0.053 per successful request ($53.00 per 1,000)
 - Example: [examples/travel/expedia-hotel-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/expedia-hotel-search)
 
 ```python
@@ -362,7 +362,7 @@ Get specific flight details, airline contacts, emissions, and layover schedules 
 
 - API page: [https://dataguru.cc/apis/google-flights-details/](https://dataguru.cc/apis/google-flights-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/google-flights/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0063 per successful request ($6.30 per 1,000)
 - Example: [examples/travel/google-flights-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/google-flights-details)
 
 ```python
@@ -403,7 +403,7 @@ Search flights between origin and destination on Google Flights with prices, air
 
 - API page: [https://dataguru.cc/apis/google-flights-search/](https://dataguru.cc/apis/google-flights-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/google-flights/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0039 per successful request ($3.90 per 1,000)
 - Example: [examples/travel/google-flights-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/google-flights-search)
 
 ```python
@@ -442,7 +442,7 @@ Get a Grubhub restaurant from its URL, including cuisines, rating and rating bre
 
 - API page: [https://dataguru.cc/apis/grubhub-restaurant-details/](https://dataguru.cc/apis/grubhub-restaurant-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/grubhub/restaurants/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/travel/grubhub-restaurant-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/grubhub-restaurant-details)
 
 ```python
@@ -478,7 +478,7 @@ Find Grubhub restaurants delivering to (or offering pickup near) a US address or
 
 - API page: [https://dataguru.cc/apis/grubhub-restaurant-search/](https://dataguru.cc/apis/grubhub-restaurant-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/grubhub/restaurants/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/travel/grubhub-restaurant-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/grubhub-restaurant-search)
 
 ```python
@@ -520,7 +520,7 @@ Scrape discounted hotel deals, member prices, ratings, and nightly rates from Ho
 
 - API page: [https://dataguru.cc/apis/hotels-com-deals/](https://dataguru.cc/apis/hotels-com-deals/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/hotels-com/deals`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0125 per successful request ($12.50 per 1,000)
 - Example: [examples/travel/hotels-com-deals](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/hotels-com-deals)
 
 ```python
@@ -554,7 +554,7 @@ Extract full hotel details, street address, coordinates, descriptions, languages
 
 - API page: [https://dataguru.cc/apis/hotels-com-details/](https://dataguru.cc/apis/hotels-com-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/hotels-com/details`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0092 per successful request ($9.20 per 1,000)
 - Example: [examples/travel/hotels-com-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/hotels-com-details)
 
 ```python
@@ -615,7 +615,7 @@ Scrape car rental deals, vehicle class comparisons, agency reviews, and branches
 
 - API page: [https://dataguru.cc/apis/kayak-cars/](https://dataguru.cc/apis/kayak-cars/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kayak/cars`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0009 per successful request ($0.90 per 1,000)
 - Example: [examples/travel/kayak-cars](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/kayak-cars)
 
 ```python
@@ -651,7 +651,7 @@ Retrieve route details, direct carriers, airline deals, layover insights, and co
 
 - API page: [https://dataguru.cc/apis/kayak-flight-details/](https://dataguru.cc/apis/kayak-flight-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kayak/flights/details`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/travel/kayak-flight-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/kayak-flight-details)
 
 ```python
@@ -690,7 +690,7 @@ Search flight routes, deals, prices, trends, and schedules on Kayak.
 
 - API page: [https://dataguru.cc/apis/kayak-flights-search/](https://dataguru.cc/apis/kayak-flights-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kayak/flights/search`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/travel/kayak-flights-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/kayak-flights-search)
 
 ```python
@@ -728,7 +728,7 @@ Retrieve hotel rooms, amenities, guest reviews, nearby attractions, and policies
 
 - API page: [https://dataguru.cc/apis/kayak-stay-details/](https://dataguru.cc/apis/kayak-stay-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kayak/stays/details`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/travel/kayak-stay-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/kayak-stay-details)
 
 ```python
@@ -745,7 +745,7 @@ Search hotels and stays, nightly rates, ratings, filters, and seasonal prices on
 
 - API page: [https://dataguru.cc/apis/kayak-stays-search/](https://dataguru.cc/apis/kayak-stays-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kayak/stays/search`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0007 per successful request ($0.70 per 1,000)
 - Example: [examples/travel/kayak-stays-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/kayak-stays-search)
 
 ```python
@@ -781,7 +781,7 @@ Get an OpenTable restaurant from its URL, including cuisine, price band, detaile
 
 - API page: [https://dataguru.cc/apis/opentable-restaurant-details/](https://dataguru.cc/apis/opentable-restaurant-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/opentable/restaurants/details`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0047 per successful request ($4.70 per 1,000)
 - Example: [examples/travel/opentable-restaurant-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/opentable-restaurant-details)
 
 ```python
@@ -817,7 +817,7 @@ Search OpenTable restaurants by cuisine, name or keyword in a city and get match
 
 - API page: [https://dataguru.cc/apis/opentable-restaurant-search/](https://dataguru.cc/apis/opentable-restaurant-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/opentable/restaurants/search`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0059 per request ($5.90 per 1,000)
 - Example: [examples/travel/opentable-restaurant-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/opentable-restaurant-search)
 
 ```python
@@ -854,7 +854,7 @@ Get a Resy restaurant from its URL, including cuisine, price band, rating, descr
 
 - API page: [https://dataguru.cc/apis/resy-restaurant-details/](https://dataguru.cc/apis/resy-restaurant-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/resy/restaurants/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/travel/resy-restaurant-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/resy-restaurant-details)
 
 ```python
@@ -892,7 +892,7 @@ Search Resy restaurants in a city, optionally by cuisine, name or keyword, and g
 
 - API page: [https://dataguru.cc/apis/resy-restaurant-search/](https://dataguru.cc/apis/resy-restaurant-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/resy/restaurants/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/travel/resy-restaurant-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/resy-restaurant-search)
 
 ```python
@@ -933,7 +933,7 @@ Scrape airport car hire, pick-and-drop transfer options, vehicle models, daily r
 
 - API page: [https://dataguru.cc/apis/skyscanner-car-service/](https://dataguru.cc/apis/skyscanner-car-service/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/skyscanner/car-service`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0014 per successful request ($1.40 per 1,000)
 - Example: [examples/travel/skyscanner-car-service](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/skyscanner-car-service)
 
 ```python
@@ -969,7 +969,7 @@ Retrieve detailed flight itineraries, route duration, direct operating airlines,
 
 - API page: [https://dataguru.cc/apis/skyscanner-flight-details/](https://dataguru.cc/apis/skyscanner-flight-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/skyscanner/flights/details`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0016 per successful request ($1.60 per 1,000)
 - Example: [examples/travel/skyscanner-flight-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/skyscanner-flight-details)
 
 ```python
@@ -1008,7 +1008,7 @@ Search flights between origin and destination on Skyscanner with prices, route s
 
 - API page: [https://dataguru.cc/apis/skyscanner-flights-search/](https://dataguru.cc/apis/skyscanner-flights-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/skyscanner/flights/search`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0014 per successful request ($1.40 per 1,000)
 - Example: [examples/travel/skyscanner-flights-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/skyscanner-flights-search)
 
 ```python
@@ -1046,7 +1046,7 @@ Get a TripAdvisor attraction from its URL, including rating, review count, ranki
 
 - API page: [https://dataguru.cc/apis/tripadvisor-attraction-details/](https://dataguru.cc/apis/tripadvisor-attraction-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tripadvisor/attractions/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Example: [examples/travel/tripadvisor-attraction-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/tripadvisor-attraction-details)
 
 ```python
@@ -1083,7 +1083,7 @@ Search TripAdvisor for a destination and get its ranked things to do with travel
 
 - API page: [https://dataguru.cc/apis/tripadvisor-attraction-search/](https://dataguru.cc/apis/tripadvisor-attraction-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tripadvisor/attractions/search`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0076 per successful request ($7.60 per 1,000)
 - Example: [examples/travel/tripadvisor-attraction-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/tripadvisor-attraction-search)
 
 ```python
@@ -1121,7 +1121,7 @@ Get an Uber Eats restaurant from its URL, including cuisines, rating and review 
 
 - API page: [https://dataguru.cc/apis/ubereats-restaurant-details/](https://dataguru.cc/apis/ubereats-restaurant-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/ubereats/restaurants/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Example: [examples/travel/ubereats-restaurant-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/ubereats-restaurant-details)
 
 ```python
@@ -1196,7 +1196,7 @@ Get live rental rate quotes, cleaning fees, service fees, and date availability 
 
 - API page: [https://dataguru.cc/apis/vrbo-pricing-availability/](https://dataguru.cc/apis/vrbo-pricing-availability/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/vrbo/pricing-availability`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0025 per successful request ($2.50 per 1,000)
 - Example: [examples/travel/vrbo-pricing-availability](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/vrbo-pricing-availability)
 
 ```python
@@ -1216,7 +1216,7 @@ Extract Vrbo rental property details, amenities, host badge, house rules, and ro
 
 - API page: [https://dataguru.cc/apis/vrbo-details/](https://dataguru.cc/apis/vrbo-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/vrbo/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Example: [examples/travel/vrbo-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/vrbo-details)
 
 ```python
@@ -1233,7 +1233,7 @@ Search vacation rentals, beach houses, and cabins on Vrbo with pricing and photo
 
 - API page: [https://dataguru.cc/apis/vrbo-search/](https://dataguru.cc/apis/vrbo-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/vrbo/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Example: [examples/travel/vrbo-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/vrbo-search)
 
 ```python
@@ -1272,7 +1272,7 @@ Extract full Yelp business details including address, coordinates, phone, websit
 
 - API page: [https://dataguru.cc/apis/yelp-details/](https://dataguru.cc/apis/yelp-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yelp/details`
-- Price: $0.0015 per successful request ($1.50 per 1,000)
+- Price: $0.002 per successful request ($2.00 per 1,000)
 - Example: [examples/travel/yelp-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/yelp-details)
 
 ```python
@@ -1290,7 +1290,7 @@ Search local businesses and restaurants on Yelp by keyword and location, extract
 
 - API page: [https://dataguru.cc/apis/yelp-search/](https://dataguru.cc/apis/yelp-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yelp/search`
-- Price: $0.012 per successful request ($12.00 per 1,000)
+- Price: $0.0018 per successful request ($1.80 per 1,000)
 - Example: [examples/travel/yelp-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/yelp-search)
 
 ```python
@@ -1329,7 +1329,7 @@ Extract Yelp user reviews, ratings, dates, reviewer stats, review highlights, an
 
 - API page: [https://dataguru.cc/apis/yelp-reviews/](https://dataguru.cc/apis/yelp-reviews/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yelp/reviews`
-- Price: $0.005 per successful request ($5.00 per 1,000)
+- Price: $0.0038 per successful request ($3.80 per 1,000)
 - Example: [examples/travel/yelp-reviews](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/travel/yelp-reviews)
 
 ```python

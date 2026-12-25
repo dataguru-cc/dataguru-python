@@ -4,7 +4,7 @@ Scrape Product Hunt daily, yesterday, weekly, or monthly top product launches an
 including rank, upvotes, comments, and topics.
 
 API page: https://dataguru.cc/apis/producthunt-leaderboard/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0008 per successful request ($0.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

@@ -7,7 +7,7 @@ A working Python example for the DataGuru **DoorDash Restaurant Details API**, a
 - API page: https://dataguru.cc/apis/doordash-restaurant-details/
 - Documentation: https://dataguru.cc/documentation/doordash-restaurant-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/doordash/restaurants/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

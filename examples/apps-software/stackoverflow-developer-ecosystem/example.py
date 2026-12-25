@@ -4,7 +4,7 @@ Scrape developer ecosystem data combining GitHub repository metrics and Stack Ov
 Q&A with accepted answers and code blocks.
 
 API page: https://dataguru.cc/apis/stackoverflow-developer-ecosystem/
-Price:    $0.0055 per successful request ($5.50 per 1,000)
+Price:    $0.0047 per successful request ($4.70 per 1,000)
 
 Run:
     pip install dataguru-sdk

@@ -5,7 +5,7 @@ review sentiment, pricing plans, pros and cons, features, integrations, alternat
 and deployment options, reviewer demographics, FAQs and recent reviews.
 
 API page: https://dataguru.cc/apis/capterra-software-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0031 per successful request ($3.10 per 1,000)
 
 Run:
     pip install dataguru-sdk

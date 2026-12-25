@@ -4,7 +4,7 @@ Search SHEIN products by keyword and get titles, prices, ratings, categories, im
 product URLs.
 
 API page: https://dataguru.cc/apis/shein-product-search/
-Price:    $0.005 per request ($5.00 per 1,000)
+Price:    $0.0015 per successful request ($1.50 per 1,000)
 
 Run:
     pip install dataguru-sdk

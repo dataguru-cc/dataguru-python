@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Google News API**, a Google News scr
 - API page: https://dataguru.cc/apis/google-news/
 - Documentation: https://dataguru.cc/documentation/google-news/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/google/news`
-- Price: $0.005 per successful request ($5.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0021 per successful request ($2.10 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

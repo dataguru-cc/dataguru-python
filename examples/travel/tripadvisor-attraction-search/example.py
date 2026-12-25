@@ -4,7 +4,7 @@ Search TripAdvisor for a destination and get its ranked things to do with travel
 review counts, categories, neighborhoods, ticket prices, descriptions and photos.
 
 API page: https://dataguru.cc/apis/tripadvisor-attraction-search/
-Price:    $0.02 per successful request ($20.00 per 1,000)
+Price:    $0.0076 per successful request ($7.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

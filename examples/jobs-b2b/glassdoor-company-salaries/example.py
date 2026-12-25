@@ -4,7 +4,7 @@ Get a company's Glassdoor salary report from its Glassdoor URL, with base and to
 percentiles for its most-reported job titles, salary counts and company profile.
 
 API page: https://dataguru.cc/apis/glassdoor-company-salaries/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0038 per successful request ($3.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

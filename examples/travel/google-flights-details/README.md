@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Google Flights Details API**, a Goog
 - API page: https://dataguru.cc/apis/google-flights-details/
 - Documentation: https://dataguru.cc/documentation/google-flights-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/google-flights/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0063 per successful request ($6.30 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

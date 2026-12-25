@@ -4,7 +4,7 @@ Get listing details from an Etsy product URL, including price and discount, stoc
 ratings and reviews, shipping, materials, images, description and shop information.
 
 API page: https://dataguru.cc/apis/etsy-product-details/
-Price:    $0.0032 per successful request ($3.20 per 1,000)
+Price:    $0.0031 per successful request ($3.10 per 1,000)
 
 Run:
     pip install dataguru-sdk

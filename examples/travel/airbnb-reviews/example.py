@@ -3,7 +3,7 @@
 Extract guest reviews, ratings, comments, and reviewer profiles for an Airbnb listing.
 
 API page: https://dataguru.cc/apis/airbnb-reviews/
-Price:    $0.02 per successful request ($20.00 per 1,000)
+Price:    $0.0025 per successful request ($2.50 per 1,000)
           This example also runs airbnb-search first to find a URL, billed separately.
 
 Run:

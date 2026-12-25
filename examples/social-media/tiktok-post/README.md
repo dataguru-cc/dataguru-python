@@ -7,7 +7,7 @@ A working Python example for the DataGuru **TikTok Post API**, a TikTok scraper 
 - API page: https://dataguru.cc/apis/tiktok-post/
 - Documentation: https://dataguru.cc/documentation/tiktok-post/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tiktok/post`
-- Price: $0.0009 per successful request ($0.90 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0008 per successful request ($0.80 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

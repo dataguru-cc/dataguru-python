@@ -3,7 +3,7 @@
 Retrieve hotel rooms, amenities, guest reviews, nearby attractions, and policies from Kayak.
 
 API page: https://dataguru.cc/apis/kayak-stay-details/
-Price:    $0.02 per successful request ($20.00 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
           This example also runs kayak-stays-search first to find a URL, billed separately.
 
 Run:

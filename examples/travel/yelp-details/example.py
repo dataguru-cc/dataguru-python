@@ -4,7 +4,7 @@ Extract full Yelp business details including address, coordinates, phone, websit
 hours, categories, price range, amenities, and photos.
 
 API page: https://dataguru.cc/apis/yelp-details/
-Price:    $0.0015 per successful request ($1.50 per 1,000)
+Price:    $0.002 per successful request ($2.00 per 1,000)
           This example also runs yelp-search first to find a URL, billed separately.
 
 Run:

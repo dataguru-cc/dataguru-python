@@ -4,7 +4,7 @@ Search Fiverr gigs by keyword and get matching services with titles, starting pr
 times, ratings, review counts, images, attributes and seller details.
 
 API page: https://dataguru.cc/apis/fiverr-gig-search/
-Price:    $0.0094 per request ($9.40 per 1,000)
+Price:    $0.0013 per successful request ($1.30 per 1,000)
 
 Run:
     pip install dataguru-sdk

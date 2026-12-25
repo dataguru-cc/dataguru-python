@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Crunchbase Organization Details API*
 - API page: https://dataguru.cc/apis/crunchbase-organization-details/
 - Documentation: https://dataguru.cc/documentation/crunchbase-organization-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/crunchbase/organizations/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0033 per successful request ($3.30 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

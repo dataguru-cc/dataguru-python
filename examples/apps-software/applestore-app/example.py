@@ -4,7 +4,7 @@ Scrape Apple App Store app metadata, pricing, in-app purchases, ratings, version
 screenshots, video previews, privacy nutrition labels, reviews, and related apps.
 
 API page: https://dataguru.cc/apis/applestore-app/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0008 per successful request ($0.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

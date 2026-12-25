@@ -4,7 +4,7 @@ Extract full trademark status, owner, goods & services classes, prosecution hist
 wrapper documents from USPTO TSDR.
 
 API page: https://dataguru.cc/apis/uspto-trademark-details/
-Price:    $0.0015 per successful request ($1.50 per 1,000)
+Price:    $0.0022 per successful request ($2.20 per 1,000)
 
 Run:
     pip install dataguru-sdk

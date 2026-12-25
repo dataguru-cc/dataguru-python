@@ -7,7 +7,7 @@ A working Python example for the DataGuru **WIPO Trademark & IP Law Search API**
 - API page: https://dataguru.cc/apis/wipo-search/
 - Documentation: https://dataguru.cc/documentation/wipo-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/wipo/search`
-- Price: $0.004 per request ($4.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0018 per successful request ($1.80 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

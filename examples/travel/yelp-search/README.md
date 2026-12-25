@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Yelp Business Search API**, a Yelp s
 - API page: https://dataguru.cc/apis/yelp-search/
 - Documentation: https://dataguru.cc/documentation/yelp-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yelp/search`
-- Price: $0.012 per successful request ($12.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0018 per successful request ($1.80 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

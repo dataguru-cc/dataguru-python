@@ -7,7 +7,7 @@ A working Python example for the DataGuru **USPTO Patent Details API**, a USPTO 
 - API page: https://dataguru.cc/apis/uspto-patent-details/
 - Documentation: https://dataguru.cc/documentation/uspto-patent-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/uspto/patent-details`
-- Price: $0.0015 per successful request ($1.50 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

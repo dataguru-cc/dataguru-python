@@ -5,7 +5,7 @@ volume, price changes from 1h to 1y, 24h and all-time highs and lows, supply, co
 addresses, links, categories and description.
 
 API page: https://dataguru.cc/apis/coingecko-coin-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0018 per successful request ($1.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

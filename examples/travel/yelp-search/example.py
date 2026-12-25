@@ -5,7 +5,7 @@ ratings, review counts, price tiers, categories, status, snippets and photos fro
 of results.
 
 API page: https://dataguru.cc/apis/yelp-search/
-Price:    $0.012 per successful request ($12.00 per 1,000)
+Price:    $0.0018 per successful request ($1.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

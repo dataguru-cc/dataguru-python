@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Yelp Business & Restaurant Details A
 - API page: https://dataguru.cc/apis/yelp-details/
 - Documentation: https://dataguru.cc/documentation/yelp-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yelp/details`
-- Price: $0.0015 per successful request ($1.50 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.002 per successful request ($2.00 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

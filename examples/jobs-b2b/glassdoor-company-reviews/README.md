@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Glassdoor Company Reviews API**, a G
 - API page: https://dataguru.cc/apis/glassdoor-company-reviews/
 - Documentation: https://dataguru.cc/documentation/glassdoor-company-reviews/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/glassdoor/companies/reviews`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0031 per successful request ($3.10 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

@@ -4,7 +4,7 @@ Get a Fiverr gig from its URL, including description, packages with prices and d
 gallery, FAQ, tags, rating breakdown, recent reviews and the seller's profile.
 
 API page: https://dataguru.cc/apis/fiverr-gig-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0011 per successful request ($1.10 per 1,000)
 
 Run:
     pip install dataguru-sdk

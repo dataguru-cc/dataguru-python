@@ -4,7 +4,7 @@ Scrape discounted hotel deals, member prices, ratings, and nightly rates from Ho
 pages.
 
 API page: https://dataguru.cc/apis/hotels-com-deals/
-Price:    $0.02 per successful request ($20.00 per 1,000)
+Price:    $0.0125 per successful request ($12.50 per 1,000)
 
 Run:
     pip install dataguru-sdk

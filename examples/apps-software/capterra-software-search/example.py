@@ -5,7 +5,7 @@ category with ratings, review counts, rating breakdowns, vendors, descriptions, 
 trial flags, and related categories.
 
 API page: https://dataguru.cc/apis/capterra-software-search/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0054 per successful request ($5.40 per 1,000)
 
 Run:
     pip install dataguru-sdk

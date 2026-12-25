@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Kayak Car Rentals API**, a Kayak scr
 - API page: https://dataguru.cc/apis/kayak-cars/
 - Documentation: https://dataguru.cc/documentation/kayak-cars/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kayak/cars`
-- Price: $0.02 per successful request ($20.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0009 per successful request ($0.90 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

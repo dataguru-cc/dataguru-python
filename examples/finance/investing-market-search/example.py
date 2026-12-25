@@ -4,7 +4,7 @@ Search Investing.com by company name or ticker and get matching stocks, ETFs, in
 bonds, currencies, commodities and crypto with their symbol, exchange, country and page URL.
 
 API page: https://dataguru.cc/apis/investing-market-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0018 per request ($1.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

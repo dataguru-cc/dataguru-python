@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Google Scholar Article Search API**,
 - API page: https://dataguru.cc/apis/googlescholar-article-search/
 - Documentation: https://dataguru.cc/documentation/googlescholar-article-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/googlescholar/articles/search`
-- Price: $0.02 per successful request ($20.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.006 per successful request ($6.00 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

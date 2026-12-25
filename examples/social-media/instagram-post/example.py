@@ -4,7 +4,7 @@ Get the details of a public Instagram post or reel: caption, hashtags, tagged us
 engagement.
 
 API page: https://dataguru.cc/apis/instagram-post/
-Price:    $0.0008 per successful request ($0.80 per 1,000)
+Price:    $0.0012 per successful request ($1.20 per 1,000)
 
 Run:
     pip install dataguru-sdk

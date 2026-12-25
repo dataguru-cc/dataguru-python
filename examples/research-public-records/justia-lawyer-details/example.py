@@ -4,7 +4,7 @@ Get a lawyer's Justia profile, including firm, offices, phone, website, ratings,
 bar admissions, education, experience, awards, associations, languages and fees.
 
 API page: https://dataguru.cc/apis/justia-lawyer-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0031 per successful request ($3.10 per 1,000)
           This example also runs justia-lawyer-search first to find a URL, billed separately.
 
 Run:

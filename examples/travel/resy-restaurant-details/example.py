@@ -5,7 +5,7 @@ booking notes, address and coordinates, phone, website, social links, party size
 features in, photos and the open reservation times for a date and party size.
 
 API page: https://dataguru.cc/apis/resy-restaurant-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

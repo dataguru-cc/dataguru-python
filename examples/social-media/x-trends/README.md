@@ -7,7 +7,7 @@ A working Python example for the DataGuru **X (Twitter) Trends API**, a X (Twitt
 - API page: https://dataguru.cc/apis/x-trends/
 - Documentation: https://dataguru.cc/documentation/x-trends/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/x/trends`
-- Price: $0.003 per successful request ($3.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0165 per successful request ($16.50 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

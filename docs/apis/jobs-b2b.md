@@ -8,7 +8,7 @@ Get a company's Crunchbase profile from its Crunchbase organization URL, includi
 
 - API page: [https://dataguru.cc/apis/crunchbase-organization-details/](https://dataguru.cc/apis/crunchbase-organization-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/crunchbase/organizations/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0033 per successful request ($3.30 per 1,000)
 - Example: [examples/jobs-b2b/crunchbase-organization-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/crunchbase-organization-details)
 
 ```python
@@ -44,7 +44,7 @@ Search Crunchbase by company name or keyword and get matching organizations with
 
 - API page: [https://dataguru.cc/apis/crunchbase-organization-search/](https://dataguru.cc/apis/crunchbase-organization-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/crunchbase/organizations/search`
-- Price: $0.0272 per request ($27.20 per 1,000)
+- Price: $0.0033 per successful request ($3.30 per 1,000)
 - Example: [examples/jobs-b2b/crunchbase-organization-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/crunchbase-organization-search)
 
 ```python
@@ -81,7 +81,7 @@ Get a Fiverr gig from its URL, including description, packages with prices and d
 
 - API page: [https://dataguru.cc/apis/fiverr-gig-details/](https://dataguru.cc/apis/fiverr-gig-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/fiverr/gigs/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0011 per successful request ($1.10 per 1,000)
 - Example: [examples/jobs-b2b/fiverr-gig-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/fiverr-gig-details)
 
 ```python
@@ -117,7 +117,7 @@ Search Fiverr gigs by keyword and get matching services with titles, starting pr
 
 - API page: [https://dataguru.cc/apis/fiverr-gig-search/](https://dataguru.cc/apis/fiverr-gig-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/fiverr/gigs/search`
-- Price: $0.0094 per request ($9.40 per 1,000)
+- Price: $0.0013 per successful request ($1.30 per 1,000)
 - Example: [examples/jobs-b2b/fiverr-gig-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/fiverr-gig-search)
 
 ```python
@@ -154,7 +154,7 @@ Get a company's Glassdoor interview insights from its Glassdoor URL, including a
 
 - API page: [https://dataguru.cc/apis/glassdoor-company-interviews/](https://dataguru.cc/apis/glassdoor-company-interviews/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/glassdoor/companies/interviews`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0045 per successful request ($4.50 per 1,000)
 - Example: [examples/jobs-b2b/glassdoor-company-interviews](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/glassdoor-company-interviews)
 
 ```python
@@ -190,7 +190,7 @@ Get a company's Glassdoor employee ratings from its Glassdoor URL, including ove
 
 - API page: [https://dataguru.cc/apis/glassdoor-company-reviews/](https://dataguru.cc/apis/glassdoor-company-reviews/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/glassdoor/companies/reviews`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0031 per successful request ($3.10 per 1,000)
 - Example: [examples/jobs-b2b/glassdoor-company-reviews](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/glassdoor-company-reviews)
 
 ```python
@@ -226,7 +226,7 @@ Get a company's Glassdoor salary report from its Glassdoor URL, with base and to
 
 - API page: [https://dataguru.cc/apis/glassdoor-company-salaries/](https://dataguru.cc/apis/glassdoor-company-salaries/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/glassdoor/companies/salaries`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0038 per successful request ($3.80 per 1,000)
 - Example: [examples/jobs-b2b/glassdoor-company-salaries](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/glassdoor-company-salaries)
 
 ```python
@@ -409,7 +409,7 @@ Get the full details of a Monster.com job posting from its URL, including the jo
 
 - API page: [https://dataguru.cc/apis/monster-job-details/](https://dataguru.cc/apis/monster-job-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/monster/jobs/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0018 per successful request ($1.80 per 1,000)
 - Example: [examples/jobs-b2b/monster-job-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/monster-job-details)
 
 ```python
@@ -426,7 +426,7 @@ Search Monster.com job listings by keyword and location and get matching jobs wi
 
 - API page: [https://dataguru.cc/apis/monster-job-search/](https://dataguru.cc/apis/monster-job-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/monster/jobs/search`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0018 per successful request ($1.80 per 1,000)
 - Example: [examples/jobs-b2b/monster-job-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/monster-job-search)
 
 ```python
@@ -464,7 +464,7 @@ Get the latest PitchBook news articles and research reports on venture capital, 
 
 - API page: [https://dataguru.cc/apis/pitchbook-news-latest/](https://dataguru.cc/apis/pitchbook-news-latest/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pitchbook/news/latest`
-- Price: $0.0088 per request ($8.80 per 1,000)
+- Price: $0.0031 per successful request ($3.10 per 1,000)
 - Example: [examples/jobs-b2b/pitchbook-news-latest](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/pitchbook-news-latest)
 
 ```python
@@ -498,7 +498,7 @@ Get a PitchBook news article or report page from its URL, including headline, su
 
 - API page: [https://dataguru.cc/apis/pitchbook-news-details/](https://dataguru.cc/apis/pitchbook-news-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pitchbook/news/details`
-- Price: $0.0027 per successful request ($2.70 per 1,000)
+- Price: $0.0031 per successful request ($3.10 per 1,000)
 - Example: [examples/jobs-b2b/pitchbook-news-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/pitchbook-news-details)
 
 ```python
@@ -534,7 +534,7 @@ Get a company, investor or fund profile from its PitchBook profile URL, includin
 
 - API page: [https://dataguru.cc/apis/pitchbook-profile-details/](https://dataguru.cc/apis/pitchbook-profile-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pitchbook/profiles/details`
-- Price: $0.005 per successful request ($5.00 per 1,000)
+- Price: $0.0031 per successful request ($3.10 per 1,000)
 - Example: [examples/jobs-b2b/pitchbook-profile-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/pitchbook-profile-details)
 
 ```python
@@ -570,7 +570,7 @@ Search PitchBook by company, investor or firm name and get matching profiles wit
 
 - API page: [https://dataguru.cc/apis/pitchbook-profile-search/](https://dataguru.cc/apis/pitchbook-profile-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pitchbook/profiles/search`
-- Price: $0.0244 per request ($24.40 per 1,000)
+- Price: $0.0031 per successful request ($3.10 per 1,000)
 - Example: [examples/jobs-b2b/pitchbook-profile-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/pitchbook-profile-search)
 
 ```python
@@ -608,7 +608,7 @@ Get an Upwork freelancer's public profile from its URL, including title, overvie
 
 - API page: [https://dataguru.cc/apis/upwork-freelancer-details/](https://dataguru.cc/apis/upwork-freelancer-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/upwork/freelancers/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0045 per successful request ($4.50 per 1,000)
 - Example: [examples/jobs-b2b/upwork-freelancer-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/upwork-freelancer-details)
 
 ```python
@@ -625,7 +625,7 @@ Search Upwork freelancers by skill or keyword and get matching talent with names
 
 - API page: [https://dataguru.cc/apis/upwork-freelancer-search/](https://dataguru.cc/apis/upwork-freelancer-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/upwork/freelancers/search`
-- Price: $0.025 per request ($25.00 per 1,000)
+- Price: $0.004 per request ($4.00 per 1,000)
 - Example: [examples/jobs-b2b/upwork-freelancer-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/upwork-freelancer-search)
 
 ```python
@@ -662,7 +662,7 @@ Search ZoomInfo by company name or keyword and get the top matching companies wi
 
 - API page: [https://dataguru.cc/apis/zoominfo-company-search/](https://dataguru.cc/apis/zoominfo-company-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/zoominfo/companies/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0031 per successful request ($3.10 per 1,000)
 - Example: [examples/jobs-b2b/zoominfo-company-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/jobs-b2b/zoominfo-company-search)
 
 ```python

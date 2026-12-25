@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Capterra Software Search API**, a Ca
 - API page: https://dataguru.cc/apis/capterra-software-search/
 - Documentation: https://dataguru.cc/documentation/capterra-software-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/capterra/software/search`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0054 per successful request ($5.40 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

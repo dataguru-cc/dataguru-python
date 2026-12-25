@@ -5,7 +5,7 @@ category ratings, rating distributions, CEO approval, review counts, company pro
 featured employee reviews with pros and cons.
 
 API page: https://dataguru.cc/apis/glassdoor-company-reviews/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0031 per successful request ($3.10 per 1,000)
 
 Run:
     pip install dataguru-sdk

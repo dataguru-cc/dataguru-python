@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Fiverr Gig Details API**, a Fiverr s
 - API page: https://dataguru.cc/apis/fiverr-gig-details/
 - Documentation: https://dataguru.cc/documentation/fiverr-gig-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/fiverr/gigs/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0011 per successful request ($1.10 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

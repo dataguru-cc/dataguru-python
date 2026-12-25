@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Justia Lawyer Search API**, a Justia
 - API page: https://dataguru.cc/apis/justia-lawyer-search/
 - Documentation: https://dataguru.cc/documentation/justia-lawyer-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/justia/lawyers/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0036 per successful request ($3.60 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

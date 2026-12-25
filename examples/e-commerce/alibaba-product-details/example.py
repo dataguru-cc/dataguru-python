@@ -4,7 +4,7 @@ Get product details from an Alibaba product URL, including quantity-based prices
 specifications, purchase options, images and supplier information.
 
 API page: https://dataguru.cc/apis/alibaba-product-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

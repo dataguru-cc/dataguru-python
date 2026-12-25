@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Amazon Product Search API**, a Amazo
 - API page: https://dataguru.cc/apis/amazon-products-search/
 - Documentation: https://dataguru.cc/documentation/amazon-products-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/amazon/products/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0009 per successful request ($0.90 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

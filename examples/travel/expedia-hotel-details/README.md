@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Expedia Hotel Details API**, a Exped
 - API page: https://dataguru.cc/apis/expedia-hotel-details/
 - Documentation: https://dataguru.cc/documentation/expedia-hotel-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/expedia/hotels/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0055 per successful request ($5.50 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

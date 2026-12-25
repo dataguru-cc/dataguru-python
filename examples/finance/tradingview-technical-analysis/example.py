@@ -4,7 +4,7 @@ Scrape technical indicator summaries (RSI, MACD, Moving Averages), author opinio
 bear arguments, and earnings call transcripts with executive speaker labels.
 
 API page: https://dataguru.cc/apis/tradingview-technical-analysis/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

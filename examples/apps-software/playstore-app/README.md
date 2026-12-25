@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Google Play Store App Details API**,
 - API page: https://dataguru.cc/apis/playstore-app/
 - Documentation: https://dataguru.cc/documentation/playstore-app/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/playstore/app`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0021 per successful request ($2.10 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

@@ -3,7 +3,7 @@
 Search for products on Amazon with prices, ratings, and reviews.
 
 API page: https://dataguru.cc/apis/amazon-products-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0009 per successful request ($0.90 per 1,000)
 
 Run:
     pip install dataguru-sdk

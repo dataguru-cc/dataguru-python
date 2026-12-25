@@ -4,7 +4,7 @@ Scrape live stream status, current viewer count, stream title, category, and pla
 Kick.
 
 API page: https://dataguru.cc/apis/kick-stream/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

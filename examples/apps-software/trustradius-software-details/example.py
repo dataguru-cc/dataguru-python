@@ -5,7 +5,7 @@ and review counts, star distribution, vendor, categories, review insights with p
 reviewer breakdowns, installations by industry and a page of reviews with reviewer details.
 
 API page: https://dataguru.cc/apis/trustradius-software-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0008 per successful request ($0.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

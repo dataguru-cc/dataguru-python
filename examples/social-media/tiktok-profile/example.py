@@ -4,7 +4,7 @@ Get a public TikTok profile: username, name, bio, follower and following counts,
 verification, stats and profile photo.
 
 API page: https://dataguru.cc/apis/tiktok-profile/
-Price:    $0.0009 per successful request ($0.90 per 1,000)
+Price:    $0.0008 per successful request ($0.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

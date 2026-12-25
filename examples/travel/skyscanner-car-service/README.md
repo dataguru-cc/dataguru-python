@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Skyscanner Car Service & Airport Tra
 - API page: https://dataguru.cc/apis/skyscanner-car-service/
 - Documentation: https://dataguru.cc/documentation/skyscanner-car-service/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/skyscanner/car-service`
-- Price: $0.02 per successful request ($20.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0014 per successful request ($1.40 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

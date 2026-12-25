@@ -4,7 +4,7 @@ Scrape Walmart product details, pricing, stock, local store pickup, aisle locati
 info.
 
 API page: https://dataguru.cc/apis/walmart-products-details/
-Price:    $0.0018 per successful request ($1.80 per 1,000)
+Price:    $0.0019 per successful request ($1.90 per 1,000)
 
 Run:
     pip install dataguru-sdk

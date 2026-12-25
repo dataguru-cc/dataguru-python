@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Trulia Real Estate Search API**, a T
 - API page: https://dataguru.cc/apis/trulia-search/
 - Documentation: https://dataguru.cc/documentation/trulia-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/trulia/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0008 per successful request ($0.80 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

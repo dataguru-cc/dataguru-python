@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Glassdoor Company Interviews API**, 
 - API page: https://dataguru.cc/apis/glassdoor-company-interviews/
 - Documentation: https://dataguru.cc/documentation/glassdoor-company-interviews/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/glassdoor/companies/interviews`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0045 per successful request ($4.50 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

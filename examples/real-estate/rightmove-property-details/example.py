@@ -4,7 +4,7 @@ Extract property details, price, tenure, council tax band, EPC rating, agent inf
 floorplans on Rightmove.
 
 API page: https://dataguru.cc/apis/rightmove-property-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0008 per successful request ($0.80 per 1,000)
           This example also runs rightmove-search first to find a URL, billed separately.
 
 Run:

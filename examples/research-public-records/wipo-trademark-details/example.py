@@ -4,7 +4,7 @@ Extract international trademark registration details, designated countries, clas
 time transaction history from WIPO Madrid Monitor.
 
 API page: https://dataguru.cc/apis/wipo-trademark-details/
-Price:    $0.004 per successful request ($4.00 per 1,000)
+Price:    $0.0018 per successful request ($1.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

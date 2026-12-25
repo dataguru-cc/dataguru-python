@@ -5,7 +5,7 @@ optionally for a cuisine, dish or name, with ratings, price level, cuisines, add
 coordinates, distance, delivery time, fees and order minimum.
 
 API page: https://dataguru.cc/apis/grubhub-restaurant-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

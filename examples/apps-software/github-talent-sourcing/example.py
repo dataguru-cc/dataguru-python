@@ -4,7 +4,7 @@ Scrape GitHub developer profile information for technical recruiting and talent 
 including contact links, company, location, followers, and pinned repositories with stars.
 
 API page: https://dataguru.cc/apis/github-talent-sourcing/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

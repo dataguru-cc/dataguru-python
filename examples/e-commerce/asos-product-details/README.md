@@ -7,7 +7,7 @@ A working Python example for the DataGuru **ASOS Product Details API**, a ASOS s
 - API page: https://dataguru.cc/apis/asos-product-details/
 - Documentation: https://dataguru.cc/documentation/asos-product-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/asos/products/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0018 per successful request ($1.80 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

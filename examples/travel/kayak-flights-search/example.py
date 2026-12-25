@@ -3,7 +3,7 @@
 Search flight routes, deals, prices, trends, and schedules on Kayak.
 
 API page: https://dataguru.cc/apis/kayak-flights-search/
-Price:    $0.02 per successful request ($20.00 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

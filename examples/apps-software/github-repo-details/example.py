@@ -4,7 +4,7 @@ Scrape comprehensive GitHub repository details including stars, forks, watchers,
 counts, topics, license, default branch, creation date, and description.
 
 API page: https://dataguru.cc/apis/github-repo-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

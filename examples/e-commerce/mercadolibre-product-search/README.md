@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Mercado Libre Product Search API**, 
 - API page: https://dataguru.cc/apis/mercadolibre-product-search/
 - Documentation: https://dataguru.cc/documentation/mercadolibre-product-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/mercadolibre/products/search`
-- Price: $0.01 per request ($10.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0063 per successful request ($6.30 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

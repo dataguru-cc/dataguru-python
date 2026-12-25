@@ -4,7 +4,7 @@ Scrape an Amazon Appstore (MAS) app listing for title, price, developer info, pe
 screenshots and technical details.
 
 API page: https://dataguru.cc/apis/amazon-appstore/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0008 per successful request ($0.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

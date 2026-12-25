@@ -5,7 +5,7 @@ rating and review count, description, amenities by category, policies and fees, 
 FAQs and photos.
 
 API page: https://dataguru.cc/apis/expedia-hotel-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0055 per successful request ($5.50 per 1,000)
 
 Run:
     pip install dataguru-sdk

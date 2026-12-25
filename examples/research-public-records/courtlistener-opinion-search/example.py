@@ -4,7 +4,7 @@ Search CourtListener court opinions by keyword, court, judge, case name or filin
 up to 20 of the newest matches with case names, courts, filing dates, text excerpts and links.
 
 API page: https://dataguru.cc/apis/courtlistener-opinion-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

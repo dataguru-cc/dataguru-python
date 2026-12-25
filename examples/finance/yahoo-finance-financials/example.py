@@ -3,7 +3,7 @@
 Scrape income statement, balance sheet, and cash flow statement metrics from Yahoo Finance.
 
 API page: https://dataguru.cc/apis/yahoo-finance-financials/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0012 per successful request ($1.20 per 1,000)
 
 Run:
     pip install dataguru-sdk

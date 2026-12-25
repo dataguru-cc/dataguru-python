@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Target Product Search API**, a Targe
 - API page: https://dataguru.cc/apis/target-product-search/
 - Documentation: https://dataguru.cc/documentation/target-product-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/target/products/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0008 per successful request ($0.80 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

@@ -5,7 +5,7 @@ description, address and coordinates, contact details, opening hours, suggested 
 reviews, tickets and tours, and nearby places.
 
 API page: https://dataguru.cc/apis/tripadvisor-attraction-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0012 per successful request ($1.20 per 1,000)
 
 Run:
     pip install dataguru-sdk

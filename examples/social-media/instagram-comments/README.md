@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Instagram Comments API**, a Instagra
 - API page: https://dataguru.cc/apis/instagram-comments/
 - Documentation: https://dataguru.cc/documentation/instagram-comments/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/instagram/comments`
-- Price: $0.001 per successful request ($1.00 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

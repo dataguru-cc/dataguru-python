@@ -3,7 +3,7 @@
 Scrape car rental deals, vehicle class comparisons, agency reviews, and branches from Kayak.
 
 API page: https://dataguru.cc/apis/kayak-cars/
-Price:    $0.02 per successful request ($20.00 per 1,000)
+Price:    $0.0009 per successful request ($0.90 per 1,000)
 
 Run:
     pip install dataguru-sdk

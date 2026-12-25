@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Alibaba Product Search API**, a Alib
 - API page: https://dataguru.cc/apis/alibaba-product-search/
 - Documentation: https://dataguru.cc/documentation/alibaba-product-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/alibaba/products/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0006 per successful request ($0.60 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

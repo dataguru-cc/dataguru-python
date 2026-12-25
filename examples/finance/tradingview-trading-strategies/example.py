@@ -4,7 +4,7 @@ Scrape community trading strategies from TradingView including title, author, ba
 description, publish date, boosts, and preview image.
 
 API page: https://dataguru.cc/apis/tradingview-trading-strategies/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

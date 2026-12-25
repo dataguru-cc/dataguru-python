@@ -7,7 +7,7 @@ A working Python example for the DataGuru **X (Twitter) Profile API**, a X (Twit
 - API page: https://dataguru.cc/apis/x-profile/
 - Documentation: https://dataguru.cc/documentation/x-profile/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/x/profile`
-- Price: $0.0025 per successful request ($2.50 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0031 per successful request ($3.10 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

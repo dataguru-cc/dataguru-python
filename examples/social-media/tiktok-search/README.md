@@ -7,7 +7,7 @@ A working Python example for the DataGuru **TikTok Search API**, a TikTok scrape
 - API page: https://dataguru.cc/apis/tiktok-search/
 - Documentation: https://dataguru.cc/documentation/tiktok-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tiktok/search`
-- Price: $0.0013 per request ($1.30 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0059 per successful request ($5.90 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 
@@ -24,7 +24,7 @@ See [`example.py`](example.py).
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
 | `limit` | integer | no | Number of video results to return. Default: `5`. |
-| `query` | string | yes | Search keyword, hashtag or search URL (e.g. cooking or |
+| `query` | string | yes | Search keyword, hashtag or search URL (e.g. cooking or #cooking) |
 
 ## Response
 

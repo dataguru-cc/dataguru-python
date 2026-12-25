@@ -5,7 +5,7 @@ fiscal year end, addresses and former names, plus each filing's form type, dates
 and document links.
 
 API page: https://dataguru.cc/apis/secedgar-company-filings/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

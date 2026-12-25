@@ -5,7 +5,7 @@ restaurants with cuisine, price band, ratings, neighborhood, coordinates, phone,
 open reservation times for a date and party size.
 
 API page: https://dataguru.cc/apis/resy-restaurant-search/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0006 per successful request ($0.60 per 1,000)
 
 Run:
     pip install dataguru-sdk

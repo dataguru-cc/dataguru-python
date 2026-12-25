@@ -3,7 +3,7 @@
 Directory of local real estate agents on Trulia with ratings and past sales.
 
 API page: https://dataguru.cc/apis/trulia-agents/
-Price:    $0.0012 per successful request ($1.20 per 1,000)
+Price:    $0.0008 per successful request ($0.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

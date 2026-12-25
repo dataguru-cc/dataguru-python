@@ -5,7 +5,7 @@ colour, description, fit and care information, materials, ratings and recent rev
 images.
 
 API page: https://dataguru.cc/apis/asos-product-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0018 per successful request ($1.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

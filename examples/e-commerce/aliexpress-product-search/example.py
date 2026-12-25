@@ -4,7 +4,7 @@ Search AliExpress by keyword and get matching products with titles, prices, disc
 units sold, images, and shipping details.
 
 API page: https://dataguru.cc/apis/aliexpress-product-search/
-Price:    $0.0018 per successful request ($1.80 per 1,000)
+Price:    $0.0008 per successful request ($0.80 per 1,000)
 
 Run:
     pip install dataguru-sdk

@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Stack Overflow & GitHub Developer Ec
 - API page: https://dataguru.cc/apis/stackoverflow-developer-ecosystem/
 - Documentation: https://dataguru.cc/documentation/stackoverflow-developer-ecosystem/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/stackoverflow/developer-ecosystem`
-- Price: $0.0055 per successful request ($5.50 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0047 per successful request ($4.70 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

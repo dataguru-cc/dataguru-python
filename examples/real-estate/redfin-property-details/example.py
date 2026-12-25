@@ -4,7 +4,7 @@ Scrape complete Redfin property details, Redfin Estimate, HOA fees, schools, tax
 price history.
 
 API page: https://dataguru.cc/apis/redfin-property-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0018 per successful request ($1.80 per 1,000)
           This example also runs redfin-search first to find a URL, billed separately.
 
 Run:

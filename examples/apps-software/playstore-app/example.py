@@ -5,7 +5,7 @@ release notes, screenshots, promo video, Data Safety privacy labels, permissions
 related apps.
 
 API page: https://dataguru.cc/apis/playstore-app/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0021 per successful request ($2.10 per 1,000)
 
 Run:
     pip install dataguru-sdk

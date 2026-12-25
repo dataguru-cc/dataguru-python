@@ -4,7 +4,7 @@ Get detailed listing info for an Airbnb home including title, price, bedrooms, r
 amenities.
 
 API page: https://dataguru.cc/apis/airbnb-details/
-Price:    $0.02 per successful request ($20.00 per 1,000)
+Price:    $0.0025 per successful request ($2.50 per 1,000)
           This example also runs airbnb-search first to find a URL, billed separately.
 
 Run:

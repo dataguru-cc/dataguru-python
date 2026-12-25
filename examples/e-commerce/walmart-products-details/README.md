@@ -7,7 +7,7 @@ A working Python example for the DataGuru **Walmart Product Details API**, a Wal
 - API page: https://dataguru.cc/apis/walmart-products-details/
 - Documentation: https://dataguru.cc/documentation/walmart-products-details/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/walmart/products/details`
-- Price: $0.0018 per successful request ($1.80 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0019 per successful request ($1.90 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 
