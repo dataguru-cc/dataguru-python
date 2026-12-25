@@ -1,6 +1,6 @@
 # DataGuru API examples
 
-Runnable Python examples for all 196 DataGuru APIs, generated from the live catalog by [`scripts/generate_examples.py`](../scripts/generate_examples.py). Each folder has an `example.py` and a README with the parameters, response shape, price and a cURL equivalent.
+Runnable Python examples for all 197 DataGuru APIs, generated from the live catalog by [`scripts/generate_examples.py`](../scripts/generate_examples.py). Each folder has an `example.py` and a README with the parameters, response shape, price and a cURL equivalent.
 
 ```bash
 pip install dataguru-sdk
@@ -64,6 +64,7 @@ python examples/e-commerce/1688-product-search/example.py
 | [SHEIN Product Details](https://dataguru.cc/apis/shein-product-details/) | $0.0047 | [e-commerce/shein-product-details](e-commerce/shein-product-details/) |
 | [SHEIN Product Search](https://dataguru.cc/apis/shein-product-search/) | $0.0015 | [e-commerce/shein-product-search](e-commerce/shein-product-search/) |
 | [Shopee Product Details](https://dataguru.cc/apis/shopee-product-details/) | $0.0022 | [e-commerce/shopee-product-details](e-commerce/shopee-product-details/) |
+| [Shopee Product Search](https://dataguru.cc/apis/shopee-product-search/) | $0.0012 | [e-commerce/shopee-product-search](e-commerce/shopee-product-search/) |
 | [Target Product Details](https://dataguru.cc/apis/target-product-details/) | $0.0006 | [e-commerce/target-product-details](e-commerce/target-product-details/) |
 | [Target Product Search](https://dataguru.cc/apis/target-product-search/) | $0.0008 | [e-commerce/target-product-search](e-commerce/target-product-search/) |
 | [TikTok Shop](https://dataguru.cc/apis/tiktok-shop/) | $0.0008 | [e-commerce/tiktok-shop](e-commerce/tiktok-shop/) |

@@ -953,6 +953,45 @@ if __name__ == "__main__":
 | `product_url` | string | yes | Full Shopee product URL (e.g. https://shopee.sg/product-name-i.12345678.9876543210). |
 | `region` | string | no | Two-letter country/region code (default SG). |
 
+## Shopee Product Search API
+
+Search Shopee products by keyword across Southeast Asia and global regional markets (Singapore, Malaysia, Philippines, etc.) and get items with titles, prices, ratings, discount rates, seller locations, and high-resolution images.
+
+- API page: [https://dataguru.cc/apis/shopee-product-search/](https://dataguru.cc/apis/shopee-product-search/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/shopee/products/search`
+- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Example: [examples/e-commerce/shopee-product-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/shopee-product-search)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "shopee-product-search",
+            query="wireless earbuds",
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `limit` | integer | no | Maximum number of search results to return. Default: `20`. |
+| `page` | integer | no | Page number for pagination. Default: `1`. |
+| `query` | string | yes | Search keywords, e.g. "wireless earbuds" or "mechanical keyboard" |
+| `region` | string | no | Two-letter country/region code (SG, MY, PH, ID, VN, TH, TW, BR). Default: `SG`. |
+
 ## Target Product Details API
 
 Get product details from a Target.com product URL, including price, ratings, specifications, images and availability.
