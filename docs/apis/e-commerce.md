@@ -489,6 +489,61 @@ if __name__ == "__main__":
 | `location` | string | no | Two-letter country code (default US). |
 | `product_url` | string | yes | Full Costco product URL (e.g. https://www.costco.com/p/-/costco-shop-card/10024438). |
 
+## DirectMacro Product Details API
+
+Scrape DirectMacro product details from a product URL or manufacturer part number, including price, condition, stock, specifications, images, and identifiers.
+
+- API page: [https://dataguru.cc/apis/directmacro-product-details/](https://dataguru.cc/apis/directmacro-product-details/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/directmacro/products/details`
+- Price: $0.0011 per successful request ($1.10 per 1,000)
+- Example: [examples/e-commerce/directmacro-product-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/directmacro-product-details)
+
+```python
+# See the linked example: it runs a search first to find a URL.
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `product_url` | string | yes | Full DirectMacro product URL or manufacturer part number. |
+
+## DirectMacro Search API
+
+Search DirectMacro by keyword, part number, search URL, or category URL and get matching IT hardware listings with SKU, price, and product URL.
+
+- API page: [https://dataguru.cc/apis/directmacro-search/](https://dataguru.cc/apis/directmacro-search/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/directmacro/search`
+- Price: $0.0008 per successful request ($0.80 per 1,000)
+- Example: [examples/e-commerce/directmacro-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/directmacro-search)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "directmacro-search",
+            query="ssd",
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `limit` | integer | no | Maximum number of listings to return (1-45). Default: `10`. |
+| `page` | integer | no | Page number of search results. A page holds 5, 10, 15, 20, 25 or 45 products, the smallest size that fits `limit`; use one of these as `limit` when paging. Default: `1`. |
+| `query` | string | yes | Search keyword, manufacturer part number, or a DirectMacro search/category URL. |
+
 ## Etsy Product Details API
 
 Get listing details from an Etsy product URL, including price and discount, stock, variations, ratings and reviews, shipping, materials, images, description and shop information.

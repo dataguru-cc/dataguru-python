@@ -1,6 +1,6 @@
 # DataGuru API examples
 
-Runnable Python examples for all 197 DataGuru APIs, generated from the live catalog by [`scripts/generate_examples.py`](../scripts/generate_examples.py). Each folder has an `example.py` and a README with the parameters, response shape, price and a cURL equivalent.
+Runnable Python examples for all 199 DataGuru APIs, generated from the live catalog by [`scripts/generate_examples.py`](../scripts/generate_examples.py). Each folder has an `example.py` and a README with the parameters, response shape, price and a cURL equivalent.
 
 ```bash
 pip install dataguru-sdk
@@ -51,6 +51,8 @@ python examples/e-commerce/1688-product-search/example.py
 | [Amazon Product Search](https://dataguru.cc/apis/amazon-products-search/) | $0.0009 | [e-commerce/amazon-products-search](e-commerce/amazon-products-search/) |
 | [Best Buy Product Details](https://dataguru.cc/apis/bestbuy-product-details/) | $0.02 | [e-commerce/bestbuy-product-details](e-commerce/bestbuy-product-details/) |
 | [Costco Product Details](https://dataguru.cc/apis/costco-product-details/) | $0.0031 | [e-commerce/costco-product-details](e-commerce/costco-product-details/) |
+| [DirectMacro Product Details](https://dataguru.cc/apis/directmacro-product-details/) | $0.0011 | [e-commerce/directmacro-product-details](e-commerce/directmacro-product-details/) |
+| [DirectMacro Search](https://dataguru.cc/apis/directmacro-search/) | $0.0008 | [e-commerce/directmacro-search](e-commerce/directmacro-search/) |
 | [Etsy Product Details](https://dataguru.cc/apis/etsy-product-details/) | $0.0031 | [e-commerce/etsy-product-details](e-commerce/etsy-product-details/) |
 | [Etsy Product Search](https://dataguru.cc/apis/etsy-product-search/) | $0.0031 | [e-commerce/etsy-product-search](e-commerce/etsy-product-search/) |
 | [Flipkart Product Details](https://dataguru.cc/apis/flipkart-product-details/) | $0.0008 | [e-commerce/flipkart-product-details](e-commerce/flipkart-product-details/) |

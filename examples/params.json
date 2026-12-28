@@ -223,6 +223,23 @@
    "query": "stripe"
   }
  },
+ "directmacro-product-details": {
+  "brand": "Direct Macro",
+  "chain": {
+   "api": "directmacro-search",
+   "params": {
+    "query": "ssd"
+   },
+   "match": "https?://[\\w%./?=&~:+#-]*(?:directmacro\\.com/[\\w%-]+\\.html)[\\w%./?=&~:+#-]*",
+   "param": "product_url"
+  }
+ },
+ "directmacro-search": {
+  "brand": "Direct Macro",
+  "params": {
+   "query": "ssd"
+  }
+ },
  "discord-search": {
   "brand": "Discord",
   "params": {
