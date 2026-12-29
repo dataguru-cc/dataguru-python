@@ -57,7 +57,7 @@ curl -X POST "https://api.dataguru.cc/api/v1/documents/resume-parser/jobs" \
 ## Related APIs
 
 - [PDF to JSON](../../document-processing/pdf-parser/) (https://dataguru.cc/apis/pdf-parser/)
-- [Amazon Product Search](../../e-commerce/amazon-products-search/) (https://dataguru.cc/apis/amazon-products-search/)
+- [Amazon Product Details](../../e-commerce/amazon-products-search/) (https://dataguru.cc/apis/amazon-products-search/)
 - [Amazon Keyword Search](../../e-commerce/amazon-keyword-search/) (https://dataguru.cc/apis/amazon-keyword-search/)
 - [Amazon Best Sellers](../../e-commerce/amazon-bestsellers/) (https://dataguru.cc/apis/amazon-bestsellers/)
 - [Google Search](../../search-engine/google-search/) (https://dataguru.cc/apis/google-search/)

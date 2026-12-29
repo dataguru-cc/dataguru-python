@@ -1,13 +1,13 @@
-# Amazon Product Search API: Python example
+# Amazon Product Details API: Python example
 
-Search for products on Amazon with prices, ratings, and reviews.
+Get product details from an Amazon product URL, including price, availability, ratings, reviews, images and seller.
 
-A working Python example for the DataGuru **Amazon Product Search API**, a Amazon scraper API that returns clean JSON. DataGuru runs the scraping, proxies and retries; you send one request.
+A working Python example for the DataGuru **Amazon Product Details API**, a Amazon scraper API that returns clean JSON. DataGuru runs the scraping, proxies and retries; you send one request.
 
 - API page: https://dataguru.cc/apis/amazon-products-search/
 - Documentation: https://dataguru.cc/documentation/amazon-products-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/amazon/products/search`
-- Price: $0.0009 per successful request ($0.90 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.003 per successful request ($3.00 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 
@@ -174,7 +174,7 @@ The shape below comes from the API's published schema. Values are type placehold
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
-    "endpoint": "Amazon Product Search",
+    "endpoint": "Amazon Product Details",
     "mode": "live",
     "format": "json",
     "timestamp": "2026-01-01T12:00:00+00:00"

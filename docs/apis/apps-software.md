@@ -498,7 +498,7 @@ Search TrustRadius by keyword and get matching business software with star score
 
 - API page: [https://dataguru.cc/apis/trustradius-software-search/](https://dataguru.cc/apis/trustradius-software-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/trustradius/software/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.012 per successful request ($12.00 per 1,000)
 - Example: [examples/apps-software/trustradius-software-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/apps-software/trustradius-software-search)
 
 ```python

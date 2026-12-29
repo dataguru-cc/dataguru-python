@@ -25,7 +25,7 @@ python examples/e-commerce/1688-product-search/example.py
 | [Product Hunt Product Launch & Details](https://dataguru.cc/apis/producthunt-product/) | $0.0008 | [apps-software/producthunt-product](apps-software/producthunt-product/) |
 | [Stack Overflow & GitHub Developer Ecosystem](https://dataguru.cc/apis/stackoverflow-developer-ecosystem/) | $0.0047 | [apps-software/stackoverflow-developer-ecosystem](apps-software/stackoverflow-developer-ecosystem/) |
 | [TrustRadius Software Details](https://dataguru.cc/apis/trustradius-software-details/) | $0.0008 | [apps-software/trustradius-software-details](apps-software/trustradius-software-details/) |
-| [TrustRadius Software Search](https://dataguru.cc/apis/trustradius-software-search/) | $0.0012 | [apps-software/trustradius-software-search](apps-software/trustradius-software-search/) |
+| [TrustRadius Software Search](https://dataguru.cc/apis/trustradius-software-search/) | $0.012 | [apps-software/trustradius-software-search](apps-software/trustradius-software-search/) |
 
 ## Document Processing
 
@@ -48,7 +48,7 @@ python examples/e-commerce/1688-product-search/example.py
 | [Amazon Appstore](https://dataguru.cc/apis/amazon-appstore/) | $0.0008 | [e-commerce/amazon-appstore](e-commerce/amazon-appstore/) |
 | [Amazon Best Sellers](https://dataguru.cc/apis/amazon-bestsellers/) | $0.0008 | [e-commerce/amazon-bestsellers](e-commerce/amazon-bestsellers/) |
 | [Amazon Keyword Search](https://dataguru.cc/apis/amazon-keyword-search/) | $0.0008 | [e-commerce/amazon-keyword-search](e-commerce/amazon-keyword-search/) |
-| [Amazon Product Search](https://dataguru.cc/apis/amazon-products-search/) | $0.0009 | [e-commerce/amazon-products-search](e-commerce/amazon-products-search/) |
+| [Amazon Product Details](https://dataguru.cc/apis/amazon-products-search/) | $0.003 | [e-commerce/amazon-products-search](e-commerce/amazon-products-search/) |
 | [Best Buy Product Details](https://dataguru.cc/apis/bestbuy-product-details/) | $0.02 | [e-commerce/bestbuy-product-details](e-commerce/bestbuy-product-details/) |
 | [Costco Product Details](https://dataguru.cc/apis/costco-product-details/) | $0.0031 | [e-commerce/costco-product-details](e-commerce/costco-product-details/) |
 | [DirectMacro Product Details](https://dataguru.cc/apis/directmacro-product-details/) | $0.0011 | [e-commerce/directmacro-product-details](e-commerce/directmacro-product-details/) |
@@ -59,23 +59,23 @@ python examples/e-commerce/1688-product-search/example.py
 | [Flipkart Product Search](https://dataguru.cc/apis/flipkart-product-search/) | $0.0008 | [e-commerce/flipkart-product-search](e-commerce/flipkart-product-search/) |
 | [Home Depot Product Details](https://dataguru.cc/apis/homedepot-product-details/) | $0.0022 | [e-commerce/homedepot-product-details](e-commerce/homedepot-product-details/) |
 | [Home Depot Product Search](https://dataguru.cc/apis/homedepot-product-search/) | $0.0012 | [e-commerce/homedepot-product-search](e-commerce/homedepot-product-search/) |
-| [Lazada Product Details](https://dataguru.cc/apis/lazada-product-details/) | $0.0032 | [e-commerce/lazada-product-details](e-commerce/lazada-product-details/) |
-| [Lazada Product Search](https://dataguru.cc/apis/lazada-product-search/) | $0.129 | [e-commerce/lazada-product-search](e-commerce/lazada-product-search/) |
+| [Lazada Product Details](https://dataguru.cc/apis/lazada-product-details/) | $0.0059 | [e-commerce/lazada-product-details](e-commerce/lazada-product-details/) |
+| [Lazada Product Search](https://dataguru.cc/apis/lazada-product-search/) | $0.012 | [e-commerce/lazada-product-search](e-commerce/lazada-product-search/) |
 | [Mercado Libre Product Details](https://dataguru.cc/apis/mercadolibre-product-details/) | $0.0062 | [e-commerce/mercadolibre-product-details](e-commerce/mercadolibre-product-details/) |
 | [Mercado Libre Product Search](https://dataguru.cc/apis/mercadolibre-product-search/) | $0.0063 | [e-commerce/mercadolibre-product-search](e-commerce/mercadolibre-product-search/) |
 | [SHEIN Product Details](https://dataguru.cc/apis/shein-product-details/) | $0.0047 | [e-commerce/shein-product-details](e-commerce/shein-product-details/) |
 | [SHEIN Product Search](https://dataguru.cc/apis/shein-product-search/) | $0.0015 | [e-commerce/shein-product-search](e-commerce/shein-product-search/) |
-| [Shopee Product Details](https://dataguru.cc/apis/shopee-product-details/) | $0.0022 | [e-commerce/shopee-product-details](e-commerce/shopee-product-details/) |
+| [Shopee Product Details](https://dataguru.cc/apis/shopee-product-details/) | $0.0021 | [e-commerce/shopee-product-details](e-commerce/shopee-product-details/) |
 | [Shopee Product Search](https://dataguru.cc/apis/shopee-product-search/) | $0.0012 | [e-commerce/shopee-product-search](e-commerce/shopee-product-search/) |
 | [Target Product Details](https://dataguru.cc/apis/target-product-details/) | $0.0006 | [e-commerce/target-product-details](e-commerce/target-product-details/) |
 | [Target Product Search](https://dataguru.cc/apis/target-product-search/) | $0.0008 | [e-commerce/target-product-search](e-commerce/target-product-search/) |
-| [TikTok Shop](https://dataguru.cc/apis/tiktok-shop/) | $0.0008 | [e-commerce/tiktok-shop](e-commerce/tiktok-shop/) |
+| [TikTok Shop](https://dataguru.cc/apis/tiktok-shop/) | $0.0035 | [e-commerce/tiktok-shop](e-commerce/tiktok-shop/) |
 | [Walmart Product Details](https://dataguru.cc/apis/walmart-products-details/) | $0.0019 | [e-commerce/walmart-products-details](e-commerce/walmart-products-details/) |
-| [Walmart Search](https://dataguru.cc/apis/walmart-search/) | $0.0019 | [e-commerce/walmart-search](e-commerce/walmart-search/) |
+| [Walmart Search](https://dataguru.cc/apis/walmart-search/) | $0.0036 | [e-commerce/walmart-search](e-commerce/walmart-search/) |
 | [Wayfair Product Details](https://dataguru.cc/apis/wayfair-product-details/) | $0.0032 | [e-commerce/wayfair-product-details](e-commerce/wayfair-product-details/) |
 | [Wayfair Product Search](https://dataguru.cc/apis/wayfair-product-search/) | $0.0032 | [e-commerce/wayfair-product-search](e-commerce/wayfair-product-search/) |
-| [eBay Product Details](https://dataguru.cc/apis/ebay-product-details/) | $0.0036 | [e-commerce/ebay-product-details](e-commerce/ebay-product-details/) |
-| [eBay Search](https://dataguru.cc/apis/ebay-search/) | $0.027 | [e-commerce/ebay-search](e-commerce/ebay-search/) |
+| [eBay Product Details](https://dataguru.cc/apis/ebay-product-details/) | $0.0012 | [e-commerce/ebay-product-details](e-commerce/ebay-product-details/) |
+| [eBay Search](https://dataguru.cc/apis/ebay-search/) | $0.0026 | [e-commerce/ebay-search](e-commerce/ebay-search/) |
 
 ## Finance
 

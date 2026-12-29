@@ -7,7 +7,7 @@ A working Python example for the DataGuru **TrustRadius Software Search API**, a
 - API page: https://dataguru.cc/apis/trustradius-software-search/
 - Documentation: https://dataguru.cc/documentation/trustradius-software-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/trustradius/software/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.012 per successful request ($12.00 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 

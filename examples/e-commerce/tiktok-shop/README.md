@@ -7,7 +7,7 @@ A working Python example for the DataGuru **TikTok Shop API**, a TikTok Shop scr
 - API page: https://dataguru.cc/apis/tiktok-shop/
 - Documentation: https://dataguru.cc/documentation/tiktok-shop/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tiktok/shop`
-- Price: $0.0008 per successful request ($0.80 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0035 per successful request ($3.50 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 
@@ -228,7 +228,7 @@ curl -X POST "https://api.dataguru.cc/api/v1/tiktok/shop" \
 
 ## Related APIs
 
-- [Amazon Product Search](../../e-commerce/amazon-products-search/) (https://dataguru.cc/apis/amazon-products-search/)
+- [Amazon Product Details](../../e-commerce/amazon-products-search/) (https://dataguru.cc/apis/amazon-products-search/)
 - [Amazon Keyword Search](../../e-commerce/amazon-keyword-search/) (https://dataguru.cc/apis/amazon-keyword-search/)
 - [Amazon Best Sellers](../../e-commerce/amazon-bestsellers/) (https://dataguru.cc/apis/amazon-bestsellers/)
 - [Walmart Product Details](../../e-commerce/walmart-products-details/) (https://dataguru.cc/apis/walmart-products-details/)

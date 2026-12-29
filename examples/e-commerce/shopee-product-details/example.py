@@ -4,7 +4,7 @@ Get maximum detailed product data from a Shopee product URL including full speci
 pricing, ratings, high-res images, seller location, promotional badges, and parsed features.
 
 API page: https://dataguru.cc/apis/shopee-product-details/
-Price:    $0.0022 per successful request ($2.20 per 1,000)
+Price:    $0.0021 per successful request ($2.10 per 1,000)
 
 Run:
     pip install dataguru-sdk

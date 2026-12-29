@@ -4,7 +4,7 @@ Get product details from a Lazada product URL, including price, discount, rating
 options, specifications, images, seller and delivery information.
 
 API page: https://dataguru.cc/apis/lazada-product-details/
-Price:    $0.0032 per successful request ($3.20 per 1,000)
+Price:    $0.0059 per successful request ($5.90 per 1,000)
 
 Run:
     pip install dataguru-sdk

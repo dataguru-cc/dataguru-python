@@ -99,4 +99,4 @@ curl -X POST "https://api.dataguru.cc/api/v1/brave/search" \
 - [Google Images](../../search-engine/google-images/) (https://dataguru.cc/apis/google-images/)
 - [Google News](../../search-engine/google-news/) (https://dataguru.cc/apis/google-news/)
 - [Google Shopping](../../search-engine/google-shopping/) (https://dataguru.cc/apis/google-shopping/)
-- [Amazon Product Search](../../e-commerce/amazon-products-search/) (https://dataguru.cc/apis/amazon-products-search/)
+- [Amazon Product Details](../../e-commerce/amazon-products-search/) (https://dataguru.cc/apis/amazon-products-search/)

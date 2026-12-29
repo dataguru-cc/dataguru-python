@@ -1,9 +1,10 @@
-"""Amazon Product Search API example.
+"""Amazon Product Details API example.
 
-Search for products on Amazon with prices, ratings, and reviews.
+Get product details from an Amazon product URL, including price, availability, ratings, reviews,
+images and seller.
 
 API page: https://dataguru.cc/apis/amazon-products-search/
-Price:    $0.0009 per successful request ($0.90 per 1,000)
+Price:    $0.003 per successful request ($3.00 per 1,000)
 
 Run:
     pip install dataguru-sdk

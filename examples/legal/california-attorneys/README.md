@@ -209,4 +209,4 @@ curl "https://api.dataguru.cc/api/v1/california/attorneys?last_name=Smith&city=S
 - [Florida Attorneys](../../legal/florida-attorneys/) (https://dataguru.cc/apis/florida-attorneys/)
 - [Texas Attorneys](../../legal/texas-attorneys/) (https://dataguru.cc/apis/texas-attorneys/)
 - [Pennsylvania Attorneys](../../legal/pennsylvania-attorneys/) (https://dataguru.cc/apis/pennsylvania-attorneys/)
-- [Amazon Product Search](../../e-commerce/amazon-products-search/) (https://dataguru.cc/apis/amazon-products-search/)
+- [Amazon Product Details](../../e-commerce/amazon-products-search/) (https://dataguru.cc/apis/amazon-products-search/)

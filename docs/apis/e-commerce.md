@@ -379,13 +379,13 @@ if __name__ == "__main__":
 | `location` | string | no | Two-letter country code to localise results (e.g. US, GB, DE). Default: `US`. |
 | `query` | string | yes | Search keywords, e.g. "wireless mouse". |
 
-## Amazon Product Search API
+## Amazon Product Details API
 
-Search for products on Amazon with prices, ratings, and reviews.
+Get product details from an Amazon product URL, including price, availability, ratings, reviews, images and seller.
 
 - API page: [https://dataguru.cc/apis/amazon-products-search/](https://dataguru.cc/apis/amazon-products-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/amazon/products/search`
-- Price: $0.0009 per successful request ($0.90 per 1,000)
+- Price: $0.003 per successful request ($3.00 per 1,000)
 - Example: [examples/e-commerce/amazon-products-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/amazon-products-search)
 
 ```python
@@ -773,7 +773,7 @@ Get product details from a Lazada product URL, including price, discount, rating
 
 - API page: [https://dataguru.cc/apis/lazada-product-details/](https://dataguru.cc/apis/lazada-product-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/lazada/products/details`
-- Price: $0.0032 per successful request ($3.20 per 1,000)
+- Price: $0.0059 per successful request ($5.90 per 1,000)
 - Example: [examples/e-commerce/lazada-product-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/lazada-product-details)
 
 ```python
@@ -809,7 +809,7 @@ Search Lazada in Singapore, Malaysia, the Philippines, Thailand, Vietnam or Indo
 
 - API page: [https://dataguru.cc/apis/lazada-product-search/](https://dataguru.cc/apis/lazada-product-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/lazada/products/search`
-- Price: $0.129 per successful request ($129.00 per 1,000)
+- Price: $0.012 per successful request ($12.00 per 1,000)
 - Example: [examples/e-commerce/lazada-product-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/lazada-product-search)
 
 ```python
@@ -977,7 +977,7 @@ Get maximum detailed product data from a Shopee product URL including full speci
 
 - API page: [https://dataguru.cc/apis/shopee-product-details/](https://dataguru.cc/apis/shopee-product-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/shopee/products/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0021 per successful request ($2.10 per 1,000)
 - Example: [examples/e-commerce/shopee-product-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/shopee-product-details)
 
 ```python
@@ -1128,7 +1128,7 @@ Scrape TikTok Shop product details, sale price, sales count, creator commission 
 
 - API page: [https://dataguru.cc/apis/tiktok-shop/](https://dataguru.cc/apis/tiktok-shop/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/tiktok/shop`
-- Price: $0.0008 per successful request ($0.80 per 1,000)
+- Price: $0.0035 per successful request ($3.50 per 1,000)
 - Example: [examples/e-commerce/tiktok-shop](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/tiktok-shop)
 
 ```python
@@ -1203,7 +1203,7 @@ Search Walmart by keyword or search URL and get matching products, seller detail
 
 - API page: [https://dataguru.cc/apis/walmart-search/](https://dataguru.cc/apis/walmart-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/walmart/search`
-- Price: $0.0019 per successful request ($1.90 per 1,000)
+- Price: $0.0036 per successful request ($3.60 per 1,000)
 - Example: [examples/e-commerce/walmart-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/walmart-search)
 
 ```python
@@ -1316,7 +1316,7 @@ Scrape eBay product details, price, condition, seller feedback, specifications, 
 
 - API page: [https://dataguru.cc/apis/ebay-product-details/](https://dataguru.cc/apis/ebay-product-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/ebay/products/details`
-- Price: $0.0036 per successful request ($3.60 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Example: [examples/e-commerce/ebay-product-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/ebay-product-details)
 
 ```python
@@ -1334,7 +1334,7 @@ Scrape eBay search results including listings, prices, conditions, filters, cate
 
 - API page: [https://dataguru.cc/apis/ebay-search/](https://dataguru.cc/apis/ebay-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/ebay/search`
-- Price: $0.027 per successful request ($27.00 per 1,000)
+- Price: $0.0026 per successful request ($2.60 per 1,000)
 - Example: [examples/e-commerce/ebay-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/ebay-search)
 
 ```python

@@ -5,7 +5,7 @@ and get matching products with titles, prices, discounts, ratings, units sold, i
 sellers.
 
 API page: https://dataguru.cc/apis/lazada-product-search/
-Price:    $0.129 per successful request ($129.00 per 1,000)
+Price:    $0.012 per successful request ($12.00 per 1,000)
 
 Run:
     pip install dataguru-sdk
