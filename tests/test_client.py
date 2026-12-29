@@ -191,3 +191,21 @@ def test_billed_call_retries_only_dataguru_rate_limit(dg, monkeypatch):
     with pytest.raises(RateLimitError):  # wait too long to sleep on
         dg.call("amazon-products-search", product_url="u")
     assert route.call_count == 4
+
+
+def test_billed_call_collects_a_slow_result(dg, monkeypatch):
+    slept = []
+    monkeypatch.setattr("time.sleep", slept.append)
+    running = {"success": False, "error": {"code": "STILL_PROCESSING", "message": "Still working on this request."}}
+    other = {"success": False, "error": {"code": "PROVIDER_UNAVAILABLE", "message": "maintenance"}}
+    route = dg._mock.post("/api/v1/amazon/products/search").mock(side_effect=[
+        httpx.Response(503, json=running, headers={"Retry-After": "15"}),
+        httpx.Response(503, json=running, headers={"Retry-After": "15"}),
+        httpx.Response(200, json={"title": "ok"}),
+        httpx.Response(503, json=other, headers={"Retry-After": "15"}),
+    ])
+    assert dg.call("amazon-products-search", product_url="u") == {"title": "ok"}
+    assert slept == [15.0, 15.0] and route.call_count == 3
+    with pytest.raises(DataGuruError):  # any other 503 isn't retried
+        dg.call("amazon-products-search", product_url="u")
+    assert route.call_count == 4

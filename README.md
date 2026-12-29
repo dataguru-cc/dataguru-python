@@ -105,7 +105,7 @@ except ValidationError as e:
     print(e.details)
 ```
 
-The client retries read requests (catalog lookups, job and batch status) on 429, 5xx and connection errors. A billed request is retried only when nothing ran: the connection failed before it was sent, or DataGuru's rate limiter turned it away (the client waits for `Retry-After`, up to 60 s). A retry never charges you twice. A 429 passed through from the target site is raised as `RateLimitError` and is not retried.
+The client retries read requests (catalog lookups, job and batch status) on 429, 5xx and connection errors. A billed request is retried only when nothing ran: the connection failed before it was sent, or DataGuru's rate limiter turned it away (the client waits for `Retry-After`, up to 60 s). It also retries when a slow request is still running after 90 seconds (`STILL_PROCESSING`): the retry collects the result, and you are charged only when it is delivered. A retry never charges you twice. A 429 passed through from the target site is raised as `RateLimitError` and is not retried.
 
 ## Configuration
 

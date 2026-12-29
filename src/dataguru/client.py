@@ -35,7 +35,8 @@ class DataGuru:
         max_retries: How many times to retry reads (catalog, job and batch status) on 429, 5xx and
             connection errors. Billed calls (``call``, ``jobs.submit``, ``batches.create``) are only
             retried when nothing ran: the connection failed before sending, or DataGuru's rate limiter
-            turned the request away (honouring ``Retry-After``). You are never charged twice.
+            turned the request away (honouring ``Retry-After``), and when a slow scrape is still running (the
+            retry collects its result). You are never charged twice.
 
     Example::
 
@@ -188,6 +189,9 @@ class DataGuru:
                 wait = None
                 if not billed and response.status_code in (429, 502, 503, 504):
                     wait = min(_retry_after(response) or _backoff(attempt + 1), 30.0)
+                elif billed and _still_processing(response, stream):
+                    # The scrape is slow and carries on: the same request again collects it, and is charged then.
+                    wait = _retry_after(response)
                 elif billed and _rejected_by_rate_limiter(response, stream):
                     # DataGuru's own rate limiter answers before anything runs, so nothing was charged.
                     # A 429 relayed from the target site (PROVIDER_RATE_LIMITED) may be billed: not retried.
@@ -463,7 +467,15 @@ def _retry_after(response: httpx.Response) -> Optional[float]:
 
 
 def _rejected_by_rate_limiter(response: httpx.Response, stream: bool) -> bool:
-    if response.status_code != 429 or _retry_after(response) is None:
+    return _uncharged_retry(response, stream, 429, "RATE_LIMIT_EXCEEDED")
+
+
+def _still_processing(response: httpx.Response, stream: bool) -> bool:
+    return _uncharged_retry(response, stream, 503, "STILL_PROCESSING")
+
+
+def _uncharged_retry(response: httpx.Response, stream: bool, status: int, code: str) -> bool:
+    if response.status_code != status or _retry_after(response) is None:
         return False
     if stream:
         response.read()
@@ -471,7 +483,7 @@ def _rejected_by_rate_limiter(response: httpx.Response, stream: bool) -> bool:
         err = response.json().get("error")
     except (ValueError, AttributeError):
         return False
-    return isinstance(err, dict) and err.get("code") == "RATE_LIMIT_EXCEEDED"
+    return isinstance(err, dict) and err.get("code") == code
 
 
 def _backoff(attempt: int) -> float:
