@@ -919,6 +919,45 @@
    "target": "huggingface/transformers"
   }
  },
+ "taobao-category-directory": {
+  "brand": "Taobao",
+  "params": {
+   "location": "SG"
+  }
+ },
+ "taobao-category-listings": {
+  "brand": "Taobao",
+  "params": {
+   "category": "50043364",
+   "limit": 10
+  }
+ },
+ "taobao-product-details": {
+  "brand": "Taobao",
+  "chain": {
+   "api": "taobao-product-search",
+   "params": {
+    "query": "蓝牙耳机",
+    "limit": 10
+   },
+   "match": "https?://[\\w%./?=&~:+#-]*(?:taobao\\.com/list/item/[\\w+=]+\\.htm)[\\w%./?=&~:+#-]*",
+   "param": "product_url"
+  }
+ },
+ "taobao-product-search": {
+  "brand": "Taobao",
+  "params": {
+   "query": "蓝牙耳机",
+   "limit": 10
+  }
+ },
+ "taobao-shop-listings": {
+  "brand": "Taobao",
+  "params": {
+   "shop": "235362957",
+   "limit": 10
+  }
+ },
  "target-product-details": {
   "brand": "Target",
   "params": {

@@ -1,7 +1,9 @@
 """Shopee Product Details API example.
 
-Get maximum detailed product data from a Shopee product URL including full specifications,
-pricing, ratings, high-res images, seller location, promotional badges, and parsed features.
+Get detailed product data from a Shopee product URL, including title, description, all images,
+variations with stock status, attributes, specifications, ratings and seller location. Prices
+are not included because Shopee shows them only to logged-in shoppers, so the price fields are
+usually null.
 
 API page: https://dataguru.cc/apis/shopee-product-details/
 Price:    $0.0021 per successful request ($2.10 per 1,000)

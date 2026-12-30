@@ -973,7 +973,7 @@ if __name__ == "__main__":
 
 ## Shopee Product Details API
 
-Get maximum detailed product data from a Shopee product URL including full specifications, pricing, ratings, high-res images, seller location, promotional badges, and parsed features.
+Get detailed product data from a Shopee product URL, including title, description, all images, variations with stock status, attributes, specifications, ratings and seller location. Prices are not included because Shopee shows them only to logged-in shoppers, so the price fields are usually null.
 
 - API page: [https://dataguru.cc/apis/shopee-product-details/](https://dataguru.cc/apis/shopee-product-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/shopee/products/details`
@@ -1046,6 +1046,174 @@ if __name__ == "__main__":
 | `page` | integer | no | Page number for pagination. Default: `1`. |
 | `query` | string | yes | Search keywords, e.g. "wireless earbuds" or "mechanical keyboard" |
 | `region` | string | no | Two-letter country/region code (SG, MY, PH, ID, VN, TH, TW, BR). Default: `SG`. |
+
+## Taobao Category Directory API
+
+Get the public Taobao category directory from the overseas homepage, with category ids, names, and catalogue URLs.
+
+- API page: [https://dataguru.cc/apis/taobao-category-directory/](https://dataguru.cc/apis/taobao-category-directory/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/taobao/categories`
+- Price: $0.0005 per successful request ($0.50 per 1,000)
+- Example: [examples/e-commerce/taobao-category-directory](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/taobao-category-directory)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "taobao-category-directory",
+            location="SG",
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `location` | string | no | Country homepage to read the directory from. Default: `SG`. |
+
+## Taobao Category Listings API
+
+List Taobao and Tmall products in a catalogue category from a category id or category URL, with titles, prices, ratings, shop names, and item URLs.
+
+- API page: [https://dataguru.cc/apis/taobao-category-listings/](https://dataguru.cc/apis/taobao-category-listings/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/taobao/categories/listings`
+- Price: $0.0005 per successful request ($0.50 per 1,000)
+- Example: [examples/e-commerce/taobao-category-listings](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/taobao-category-listings)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "taobao-category-listings",
+            category="50043364",
+            limit=10,
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `category` | string | yes | Numeric category id or catalogue category URL such as https://www.taobao.com/list/category/50043364.htm. |
+| `limit` | integer | no | Number of products to return (1-20). Default: `20`. |
+
+## Taobao Product Details API
+
+Get Taobao or Tmall product details from a catalogue item URL or item key, including price, main image, shop scores, location, breadcrumbs, and a sample review. The site often shortens the title here; the search and listing endpoints return it in full.
+
+- API page: [https://dataguru.cc/apis/taobao-product-details/](https://dataguru.cc/apis/taobao-product-details/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/taobao/products/details`
+- Price: $0.0005 per successful request ($0.50 per 1,000)
+- Example: [examples/e-commerce/taobao-product-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/taobao-product-details)
+
+```python
+# See the linked example: it runs a search first to find a URL.
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `product_url` | string | yes | Catalogue item URL or item key from the search or listing endpoints (e.g. https://www.taobao.com/list/item/azNURlI0Q1BlYlJxNFNxQW9RS1ZZQT09.htm). Numeric item ids are not supported. |
+
+## Taobao Product Search API
+
+Search Taobao and Tmall by keyword or catalogue search URL and get the first 20 products with full titles, prices, ratings, shop names, images, and catalogue URLs. Chinese keywords give the best coverage; a keyword without a page in the public catalogue returns an empty list.
+
+- API page: [https://dataguru.cc/apis/taobao-product-search/](https://dataguru.cc/apis/taobao-product-search/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/taobao/products/search`
+- Price: $0.0007 per successful request ($0.70 per 1,000)
+- Example: [examples/e-commerce/taobao-product-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/taobao-product-search)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "taobao-product-search",
+            query="蓝牙耳机",
+            limit=10,
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `limit` | integer | no | Number of products to return (1-20). Default: `20`. |
+| `location` | string | no | Country catalogue to search. It sets the currency of the local price. Default: `SG`. |
+| `query` | string | yes | Search keywords, or a Taobao catalogue search URL such as https://sg.world.taobao.com/product/esp32.htm. |
+
+## Taobao Shop Listings API
+
+Get a Taobao or Tmall shop profile and its catalogue products from a shop id or shop URL, including shop scores, titles, prices, and item URLs.
+
+- API page: [https://dataguru.cc/apis/taobao-shop-listings/](https://dataguru.cc/apis/taobao-shop-listings/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/taobao/shops/listings`
+- Price: $0.0005 per successful request ($0.50 per 1,000)
+- Example: [examples/e-commerce/taobao-shop-listings](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/taobao-shop-listings)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "taobao-shop-listings",
+            shop="235362957",
+            limit=10,
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `limit` | integer | no | Number of products to return (1-60). Default: `20`. |
+| `shop` | string | yes | Numeric shop id or catalogue shop URL such as https://www.taobao.com/list/dianpu/235362957.htm. |
 
 ## Target Product Details API
 

@@ -1,6 +1,6 @@
 # Shopee Product Details API: Python example
 
-Get maximum detailed product data from a Shopee product URL including full specifications, pricing, ratings, high-res images, seller location, promotional badges, and parsed features.
+Get detailed product data from a Shopee product URL, including title, description, all images, variations with stock status, attributes, specifications, ratings and seller location. Prices are not included because Shopee shows them only to logged-in shoppers, so the price fields are usually null.
 
 A working Python example for the DataGuru **Shopee Product Details API**, a Shopee scraper API that returns clean JSON. DataGuru runs the scraping, proxies and retries; you send one request.
 
@@ -28,7 +28,7 @@ See [`example.py`](example.py).
 
 ## Response
 
-Top-level fields: `item_id`, `shop_id`, `product_url`, `title`, `brand`, `model`, `description`, `highlights`, `pricing`, `rating`, `seller`, `shipping`, `availability`, `warranty`, `specifications`, `features`, `image`, `images`, `badges`, `region`, `domain`, `error`, plus `_metadata`.
+Top-level fields: `item_id`, `shop_id`, `product_url`, `title`, `brand`, `model`, `description`, `highlights`, `pricing`, `rating`, `seller`, `shipping`, `availability`, `warranty`, `specifications`, `features`, `image`, `images`, `variation_options`, `variations`, `attributes`, `badges`, `region`, `domain`, `error`, plus `_metadata`.
 The shape below comes from the API's published schema. Values are type placeholders, not real data.
 
 ```json
@@ -37,8 +37,8 @@ The shape below comes from the API's published schema. Values are type placehold
   "shop_id": "520130789",
   "product_url": "https://shopee.sg/🔥ready-stock🔥-Wireless-Mouse-2.4Ghz-Receiver-Optical-Adjustable-Silent-led-usb-Rechargeable-for-Laptop-notebook-鼠标-i.520130789.12815045869",
   "title": "🔥ready stock🔥 Wireless Mouse 2.4Ghz Receiver Optical Adjustable Silent led usb Rechargeable for Laptop notebook 鼠标",
-  "brand": "OEM",
-  "model": "2.4GHz Wireless Edition",
+  "brand": null,
+  "model": "2.4GHz/ 2.4GHz + Bluetooth",
   "description": "🎉 Welcome to our shop! 1️⃣ We are a local seller. 24 hours shipping, 1-2 days delivery! 2️⃣ All products are in stock, you can order directly. 3️⃣ Follow our shop for free vouchers! 4️⃣ Welcome distribution/resale/wholesale/agent! 📌 If you have any questions, please contact us. We will try our best to solve your problem. 💖 We hope you can have a pleasant shopping experience in our shop! 【𝙋𝙧𝙤𝙙𝙪𝙘𝙩…",
   "highlights": [
     "1 ★ Wireless receiver",
@@ -48,23 +48,23 @@ The shape below comes from the API's published schema. Values are type placehold
     "3️⃣ Follow our shop for free vouchers! 4️⃣ Welcome distribution/resale/wholesale/agent! 📌 If you have any questions, please contact us"
   ],
   "pricing": {
-    "price": 9.9,
-    "original_price": 13.37,
+    "price": null,
+    "original_price": null,
     "currency": "SGD",
     "currency_symbol": "$",
-    "discount_percentage": 26,
-    "discount_label": "-26%"
+    "discount_percentage": 60,
+    "discount_label": null
   },
   "rating": {
-    "average_rating": 4.9
+    "average_rating": 4.83
   },
   "seller": {
     "shop_id": "520130789",
-    "location": "Singapore",
+    "location": "SG",
     "shop_url": "https://shopee.sg/shop/520130789"
   },
   "shipping": {
-    "ships_from": "Singapore",
+    "ships_from": "SG",
     "is_local_delivery": true,
     "is_free_shipping": false
   },
@@ -72,10 +72,11 @@ The shape below comes from the API's published schema. Values are type placehold
     "is_in_stock": true,
     "status": "IN_STOCK"
   },
-  "warranty": "Shopee 15-Day Return Guarantee & Buyer Protection",
+  "warranty": null,
   "specifications": {
     "Product name": "2.4G + Bluetooth wireless mouse",
-    "Battery capacity": "500mAh Model: 2.4GHz/ 2.4GHz + Bluetooth",
+    "Battery capacity": "500mAh",
+    "Model": "2.4GHz/ 2.4GHz + Bluetooth",
     "Buttons": "4 buttons",
     "DPI value": "800-1200-1600",
     "Power supply mode": "rechargeable lithium battery",
@@ -105,13 +106,70 @@ The shape below comes from the API's published schema. Values are type placehold
   "image": "https://down-sg.img.susercontent.com/file/sg-11134207-7rdyf-lzsvvtriunqv7e",
   "images": [
     "https://down-sg.img.susercontent.com/file/sg-11134207-7rdyf-lzsvvtriunqv7e",
-    "https://down-sg.img.susercontent.com/file/sg-11134207-7rdyf-lzsvvtriunqv7e@resize_w640_nl.webp"
+    "https://down-sg.img.susercontent.com/file/acf5991e0eab8ddefbf8b759be65cac0",
+    "https://down-sg.img.susercontent.com/file/c57b2fe1f309b44fe6fe951cad7fad3a",
+    "https://down-sg.img.susercontent.com/file/daf349cdeda1a8676799ac8dd369ebc3",
+    "https://down-sg.img.susercontent.com/file/980f49af43e593da6f7028982ab575a8"
   ],
-  "badges": [
-    "Shopee Guarantee",
-    "Verified Seller",
-    "Fast Dispatch"
+  "variation_options": [
+    {
+      "name": "Type",
+      "values": [
+        {
+          "value": "2.4G+BT5.2 Back",
+          "image": "https://down-sg.img.susercontent.com/file/sg-11134207-23020-cmoc8m9x81nv40"
+        },
+        {
+          "value": "2.4G+BT5.2 Grey",
+          "image": "https://down-sg.img.susercontent.com/file/sg-11134207-23020-dbkz6g6x81nve2"
+        }
+      ]
+    }
   ],
+  "variations": [
+    {
+      "variation_id": "267874649745",
+      "name": "USB Keyboard Light",
+      "options": {
+        "Type": "USB Keyboard Light"
+      },
+      "in_stock": true,
+      "image": "https://down-sg.img.susercontent.com/file/sg-11134201-825af-mrv31qp67htz54"
+    },
+    {
+      "variation_id": "95001386040",
+      "name": "Mousepad Grey",
+      "options": {
+        "Type": "Mousepad Grey"
+      },
+      "in_stock": true,
+      "image": "https://down-sg.img.susercontent.com/file/777ba7065e6d18fcf06f3dc4a5d97b15"
+    },
+    {
+      "variation_id": "95001386039",
+      "name": "Mousepad Black",
+      "options": {
+        "Type": "Mousepad Black"
+      },
+      "in_stock": true,
+      "image": "https://down-sg.img.susercontent.com/file/3bb2a3c4e0993335722bf31f276eb1ff"
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Connection Type",
+      "value": "Wireless"
+    },
+    {
+      "name": "Gaming Focused",
+      "value": "No"
+    },
+    {
+      "name": "Bundle Set",
+      "value": "No"
+    }
+  ],
+  "badges": [],
   "region": "SG",
   "domain": "shopee.sg",
   "_metadata": {
