@@ -75,6 +75,17 @@
    "category": "electronics"
   }
  },
+ "amazon-category-directory": {
+  "brand": "Amazon",
+  "params": {}
+ },
+ "amazon-category-listings": {
+  "brand": "Amazon",
+  "params": {
+   "category": "172282",
+   "limit": 10
+  }
+ },
  "amazon-keyword-search": {
   "brand": "Amazon",
   "params": {
@@ -85,6 +96,19 @@
   "brand": "Amazon",
   "params": {
    "product_url": "https://www.amazon.com/Logitech-Wireless-Mouse-M185-Swift/dp/B004YAVF8I/ref=sr_1_1?dib=eyJ2IjoiMSJ9.0P4JRjoVwDFJUHZ3_u9cSo_V4-jIdvCoPNXHypowr5O9-zUqgykAycFSZ1yfRT88jlFn4I084fPzsvDCu0IIMVLziVY368NBA1lGyKAG7hK4bl34clMOuh4MSmZh1OF8Ip0pwslRtJrG7vwSpfCydTgUSDAKCUl_lgsrS1EhXRI_FeyTegbQVdeGq-hnR60SSn3TKwn1mEz5ibY2uAXFrJPTxlq-9O_KJYeij8xc7Rk.JoAR_4SslfT9bcafqePe5JVvppGjTf-wNvteZBPWUDQ&dib_tag=se&keywords=wireless+mouse&qid=1795005554&sr=8-1"
+  }
+ },
+ "amazon-shop-listings": {
+  "brand": "Amazon",
+  "params": {
+   "shop": "ATVPDKIKX0DER",
+   "limit": 10
+  }
+ },
+ "amazon-todays-deals": {
+  "brand": "Amazon",
+  "params": {
+   "limit": 10
   }
  },
  "applestore-app": {

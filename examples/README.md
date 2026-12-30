@@ -1,6 +1,6 @@
 # DataGuru API examples
 
-Runnable Python examples for all 204 DataGuru APIs, generated from the live catalog by [`scripts/generate_examples.py`](../scripts/generate_examples.py). Each folder has an `example.py` and a README with the parameters, response shape, price and a cURL equivalent.
+Runnable Python examples for all 208 DataGuru APIs, generated from the live catalog by [`scripts/generate_examples.py`](../scripts/generate_examples.py). Each folder has an `example.py` and a README with the parameters, response shape, price and a cURL equivalent.
 
 ```bash
 pip install dataguru-sdk
@@ -47,8 +47,12 @@ python examples/e-commerce/1688-product-search/example.py
 | [Alibaba Product Search](https://dataguru.cc/apis/alibaba-product-search/) | $0.0006 | [e-commerce/alibaba-product-search](e-commerce/alibaba-product-search/) |
 | [Amazon Appstore](https://dataguru.cc/apis/amazon-appstore/) | $0.0008 | [e-commerce/amazon-appstore](e-commerce/amazon-appstore/) |
 | [Amazon Best Sellers](https://dataguru.cc/apis/amazon-bestsellers/) | $0.0008 | [e-commerce/amazon-bestsellers](e-commerce/amazon-bestsellers/) |
+| [Amazon Category Directory](https://dataguru.cc/apis/amazon-category-directory/) | $0.0008 | [e-commerce/amazon-category-directory](e-commerce/amazon-category-directory/) |
+| [Amazon Category Listings](https://dataguru.cc/apis/amazon-category-listings/) | $0.0008 | [e-commerce/amazon-category-listings](e-commerce/amazon-category-listings/) |
 | [Amazon Keyword Search](https://dataguru.cc/apis/amazon-keyword-search/) | $0.0008 | [e-commerce/amazon-keyword-search](e-commerce/amazon-keyword-search/) |
 | [Amazon Product Details](https://dataguru.cc/apis/amazon-products-search/) | $0.003 | [e-commerce/amazon-products-search](e-commerce/amazon-products-search/) |
+| [Amazon Seller Listings](https://dataguru.cc/apis/amazon-shop-listings/) | $0.0008 | [e-commerce/amazon-shop-listings](e-commerce/amazon-shop-listings/) |
+| [Amazon Today's Deals](https://dataguru.cc/apis/amazon-todays-deals/) | $0.0008 | [e-commerce/amazon-todays-deals](e-commerce/amazon-todays-deals/) |
 | [Best Buy Product Details](https://dataguru.cc/apis/bestbuy-product-details/) | $0.02 | [e-commerce/bestbuy-product-details](e-commerce/bestbuy-product-details/) |
 | [Costco Product Details](https://dataguru.cc/apis/costco-product-details/) | $0.0031 | [e-commerce/costco-product-details](e-commerce/costco-product-details/) |
 | [DirectMacro Product Details](https://dataguru.cc/apis/directmacro-product-details/) | $0.0011 | [e-commerce/directmacro-product-details](e-commerce/directmacro-product-details/) |

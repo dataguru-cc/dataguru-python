@@ -341,6 +341,75 @@ if __name__ == "__main__":
 | `limit` | integer | no | Maximum number of ranked products to return (1-50). Default: `10`. |
 | `location` | string | no | Two-letter country code to localise results (e.g. US, GB, DE). Default: `US`. |
 
+## Amazon Category Directory API
+
+Get the Amazon department directory with names, slugs, Best Sellers URLs, and browse node ids where Amazon links them.
+
+- API page: [https://dataguru.cc/apis/amazon-category-directory/](https://dataguru.cc/apis/amazon-category-directory/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/amazon/categories`
+- Price: $0.0008 per successful request ($0.80 per 1,000)
+- Example: [examples/e-commerce/amazon-category-directory](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/amazon-category-directory)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call("amazon-category-directory")
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+This API takes no parameters.
+
+## Amazon Category Listings API
+
+List the products Amazon features on a category page from a browse node id or category URL, with ASINs, titles, prices, ratings, images and product URLs.
+
+- API page: [https://dataguru.cc/apis/amazon-category-listings/](https://dataguru.cc/apis/amazon-category-listings/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/amazon/categories/listings`
+- Price: $0.0008 per successful request ($0.80 per 1,000)
+- Example: [examples/e-commerce/amazon-category-listings](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/amazon-category-listings)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "amazon-category-listings",
+            category="172282",
+            limit=10,
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `category` | string | yes | Browse node id (e.g. 172282) or amazon.com category URL such as https://www.amazon.com/gp/browse.html?node=172282. |
+| `limit` | integer | no | Maximum number of products to return (1-50). Default: `10`. |
+
 ## Amazon Keyword Search API
 
 Search Amazon by keyword and get matching products with titles, prices, ratings and review counts.
@@ -414,6 +483,80 @@ if __name__ == "__main__":
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
 | `product_url` | string | yes | Provide the full Amazon Product URL to scrape |
+
+## Amazon Seller Listings API
+
+Get products sold by an Amazon seller from a seller id or seller storefront URL, with ASINs, titles, prices, ratings, images, and product URLs.
+
+- API page: [https://dataguru.cc/apis/amazon-shop-listings/](https://dataguru.cc/apis/amazon-shop-listings/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/amazon/shops/listings`
+- Price: $0.0008 per successful request ($0.80 per 1,000)
+- Example: [examples/e-commerce/amazon-shop-listings](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/amazon-shop-listings)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "amazon-shop-listings",
+            shop="ATVPDKIKX0DER",
+            limit=10,
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `limit` | integer | no | Maximum number of products to return (1-48). Default: `10`. |
+| `shop` | string | yes | Amazon seller id or storefront URL such as https://www.amazon.com/s?me=ATVPDKIKX0DER. |
+
+## Amazon Today's Deals API
+
+Get current Amazon Today's Deals, including deal price, list price, discount, badge, ASINs, titles, images and product URLs.
+
+- API page: [https://dataguru.cc/apis/amazon-todays-deals/](https://dataguru.cc/apis/amazon-todays-deals/)
+- Endpoint: `POST https://api.dataguru.cc/api/v1/amazon/deals`
+- Price: $0.0008 per successful request ($0.80 per 1,000)
+- Example: [examples/e-commerce/amazon-todays-deals](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/amazon-todays-deals)
+
+```python
+import json
+import sys
+
+from dataguru import DataGuru, DataGuruError
+
+
+def main():
+    with DataGuru() as dg:  # reads DATAGURU_API_KEY
+        data = dg.call(
+            "amazon-todays-deals",
+            limit=10,
+        )
+    print(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except DataGuruError as error:
+        sys.exit(f"DataGuru error: {error}")
+```
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `limit` | integer | no | Maximum number of deals to return (1-50). Default: `10`. |
 
 ## Best Buy Product Details API
 
