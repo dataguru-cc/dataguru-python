@@ -8,7 +8,7 @@ Get maximum detailed wholesale product data from a 1688.com offer URL including 
 
 - API page: [https://dataguru.cc/apis/1688-product-details/](https://dataguru.cc/apis/1688-product-details/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/1688/products/details`
-- Price: $0.0007 per successful request ($0.70 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Example: [examples/e-commerce/1688-product-details](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/1688-product-details)
 
 ```python
@@ -45,7 +45,7 @@ Search 1688.com wholesale offers by keyword and get products with wholesale pric
 
 - API page: [https://dataguru.cc/apis/1688-product-search/](https://dataguru.cc/apis/1688-product-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/1688/products/search`
-- Price: $0.0007 per request ($0.70 per 1,000)
+- Price: $0.0006 per request ($0.60 per 1,000)
 - Example: [examples/e-commerce/1688-product-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/1688-product-search)
 
 ```python
