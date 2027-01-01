@@ -159,7 +159,7 @@ Search AliExpress by keyword and get matching products with titles, prices, disc
 
 - API page: [https://dataguru.cc/apis/aliexpress-product-search/](https://dataguru.cc/apis/aliexpress-product-search/)
 - Endpoint: `POST https://api.dataguru.cc/api/v1/aliexpress/products/search`
-- Price: $0.0008 per successful request ($0.80 per 1,000)
+- Price: $0.0009 per successful request ($0.90 per 1,000)
 - Example: [examples/e-commerce/aliexpress-product-search](https://github.com/dataguru-cc/dataguru-python/tree/main/examples/e-commerce/aliexpress-product-search)
 
 ```python
@@ -188,7 +188,7 @@ if __name__ == "__main__":
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
 | `limit` | integer | no | Maximum number of search results to return (up to 60). Default: `24`. |
-| `location` | string | no | Two-letter country code (default US). Prices and currency follow this country. |
+| `location` | string | no | Two-letter country code (default US). Prices, currency and title language follow this country. |
 | `query` | string | yes | Search keywords, e.g. "bluetooth headphones" |
 
 ## Alibaba Product Details API

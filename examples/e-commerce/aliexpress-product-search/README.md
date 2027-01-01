@@ -7,7 +7,7 @@ A working Python example for the DataGuru **AliExpress Product Search API**, a A
 - API page: https://dataguru.cc/apis/aliexpress-product-search/
 - Documentation: https://dataguru.cc/documentation/aliexpress-product-search/
 - Endpoint: `POST https://api.dataguru.cc/api/v1/aliexpress/products/search`
-- Price: $0.0008 per successful request ($0.80 per 1,000). New accounts get $1.00 of free credit.
+- Price: $0.0009 per successful request ($0.90 per 1,000). New accounts get $1.00 of free credit.
 
 ## Run it
 
@@ -24,12 +24,12 @@ See [`example.py`](example.py).
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
 | `limit` | integer | no | Maximum number of search results to return (up to 60). Default: `24`. |
-| `location` | string | no | Two-letter country code (default US). Prices and currency follow this country. |
+| `location` | string | no | Two-letter country code (default US). Prices, currency and title language follow this country. |
 | `query` | string | yes | Search keywords, e.g. "bluetooth headphones" |
 
 ## Response
 
-Top-level fields: `query`, `total_results`, `returned_results`, `related_searches`, `results`, plus `_metadata`.
+Top-level fields: `query`, `total_results`, `returned_results`, `result_type`, `related_searches`, `results`, plus `_metadata`.
 The shape below comes from the API's published schema. Values are type placeholders, not real data.
 
 ```json

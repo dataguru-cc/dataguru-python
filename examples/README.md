@@ -42,7 +42,7 @@ python examples/e-commerce/1688-product-search/example.py
 | [1688 Product Search](https://dataguru.cc/apis/1688-product-search/) | $0.0006 | [e-commerce/1688-product-search](e-commerce/1688-product-search/) |
 | [ASOS Product Details](https://dataguru.cc/apis/asos-product-details/) | $0.0018 | [e-commerce/asos-product-details](e-commerce/asos-product-details/) |
 | [ASOS Product Search](https://dataguru.cc/apis/asos-product-search/) | $0.0018 | [e-commerce/asos-product-search](e-commerce/asos-product-search/) |
-| [AliExpress Product Search](https://dataguru.cc/apis/aliexpress-product-search/) | $0.0008 | [e-commerce/aliexpress-product-search](e-commerce/aliexpress-product-search/) |
+| [AliExpress Product Search](https://dataguru.cc/apis/aliexpress-product-search/) | $0.0009 | [e-commerce/aliexpress-product-search](e-commerce/aliexpress-product-search/) |
 | [Alibaba Product Details](https://dataguru.cc/apis/alibaba-product-details/) | $0.0006 | [e-commerce/alibaba-product-details](e-commerce/alibaba-product-details/) |
 | [Alibaba Product Search](https://dataguru.cc/apis/alibaba-product-search/) | $0.0006 | [e-commerce/alibaba-product-search](e-commerce/alibaba-product-search/) |
 | [Amazon Appstore](https://dataguru.cc/apis/amazon-appstore/) | $0.0008 | [e-commerce/amazon-appstore](e-commerce/amazon-appstore/) |
